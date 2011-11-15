@@ -2,7 +2,7 @@
 ## Adding a Plugin which doesn't depend on other Plugins
 
 ### Use case
-adding `entando-plugin-jpsurvey`, previously known as `jpsurvey`
+Adding `entando-plugin-jpsurvey`, previously known as `jpsurvey`
 
 1. Stop your servlet container of choice (Tomcat, JBoss, Jetty, ...)
 2. Add `entando-plugin-jpsurvey` as a maven dependency
@@ -54,7 +54,8 @@ The Plugin will be there.
 
 ## Adding a Plugin which depends on other Plugins
 ### Use case
-adding `entando-plugin-jpaddressbook`, previously known as `jpaddressbook`
+Adding `entando-plugin-jpaddressbook`, previously known as `jpaddressbook`
 
 Same as above, and the dependencies will be resolved and installed automatically.
+
 Easy and FTW!
