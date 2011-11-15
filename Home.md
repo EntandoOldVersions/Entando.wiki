@@ -1,4 +1,4 @@
-# Welcome to the Entando wiki!
+# Welcome to the Entando wiki on GitHub!
 ## _(work in progess)_
 
 Here you should find some useful guides about the development cycle of a software based on Entando.
