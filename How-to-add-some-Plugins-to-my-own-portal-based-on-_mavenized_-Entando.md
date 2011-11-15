@@ -1,20 +1,21 @@
 # How to add some Plugins to my own portal based on _mavenized_ Entando
+## Adding a Plugin which doesn't depend on other Plugins
 
-h3. Adding a Plugin which doesn't depend on other Plugins
+### Use case
+adding `entando-plugin-jpsurvey`, previously known as `jpsurvey`
 
-*Use case*: adding @entando-plugin-jpsurvey@, previously known as @jpsurvey@
+1. Stop your servlet container of choice (Tomcat, JBoss, Jetty, ...)
+2. Add `entando-plugin-jpsurvey` as a maven dependency
+    * `groupId` : `org.entando.entando.plugins`
+    * `artifactId` : `entando-plugin-jpsurvey`
+    * `type` : `war`
+3. Then add it again, with:
+   * `type` : `zip`
+   * `classifier` : `misc`
 
-* If you use Eclipse Indigo, have Tomcat down.
-* Add @entando-plugin-jpsurvey@ as a maven dependency
-** @groupId@ : @org.entando.entando.plugins@
-** @artifactId@ : @entando-plugin-jpsurvey@
-** @type@ : @war@
-** The add it again, with:
-   @type@ : @zip@
-   @classifier@ : @misc@
-** Just like this:
+Just like this:
 
-<pre><code class="xml">
+```xml
 <!--
      The Plugin, with all its files and 
      entando-plugin-jpsurvey.jar in WEB-INF/lib
@@ -36,17 +37,20 @@ h3. Adding a Plugin which doesn't depend on other Plugins
 	<type>zip</type>
 	<classifier>misc</classifier>
 </dependency>
-</code></pre>
+```
+4. Almost done: you have to execute the queries for the database.
+    * Take them from `src/main/sql/postgresql/*.sql` and execute them with _pgAdmin3_ or _psql_
+    * Or you can use the brand new ant target `PG-db-restore-plugins`:
+        * Install `ant-contrib` in your system (Ubuntu: `sudo apt-get install ant-contrib` . Others: <http://ant-contrib.sourceforge.net/>)
+        * Check where you put the jar, and edit in `buildProperties.xml`, the property `ant-contrib.jar.path` . (Ubuntu: no need for configuration)
+        * Launch @PG-db-restore-plugins@
 
-* Almost done. You have to execute the queries for the database.
-** Take them from @src/main/sql/postgresql/*.sql@ and execute them with _pgAdmin3_ or _psql_
-** Or you can use the brand new ant target @PG-db-restore-plugins@:
-*** Install @ant-contrib@ in your system (Ubuntu: @sudo apt-get install ant-contrib@ . Others: http://ant-contrib.sourceforge.net/)
-*** Check where you put the jar, and edit in @buildProperties.xml@, the property @ant-contrib.jar.path@. (Ubuntu: no need for configuration)
-*** Launch @PG-db-restore-plugins@
+Done. You can:
 
-Done. 
-You can @mvn package@ to get the war, or @Run As --> Run on Server@ if you use Eclipse Indigo.
+* `mvn package` to get the war
+* or `Run As --> Run on Server` if you use Eclipse Indigo
+* or `mvn jetty:run` if you prefer Jetty
+
 The Plugin will be there.
 
 h3. Adding a Plugin which depends on other Plugins
