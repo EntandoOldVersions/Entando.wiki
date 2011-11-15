@@ -4,5 +4,5 @@
 Here you should find some useful guides about the development cycle of a software based on Entando.
 
 ## Some quick links:
-* [How to start my own portal based on _mavenized_ Entando](MavenPortalNewHowTo)
+* [How to start my own portal based on _mavenized_ Entando](How-to-start-my-own-portal-based-on-_mavenized_-Entando)
 * [How to add some Plugins to my own portal based on _mavenized_ Entando](MavenPortalPluginsAddHowTo)
