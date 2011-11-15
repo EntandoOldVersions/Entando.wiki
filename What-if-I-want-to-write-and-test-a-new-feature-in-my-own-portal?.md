@@ -1,3 +1,4 @@
+(work in progess... porting from redmine)
 h2. What if I want to write and test a new feature in my own portal?
 
 h3. Writing and testing a feature which isn't using any Plugin
