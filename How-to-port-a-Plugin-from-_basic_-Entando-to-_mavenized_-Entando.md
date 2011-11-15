@@ -1,28 +1,30 @@
-h2. How to port a Plugin from _basic_ Entando to _mavenized_ Entando
+# How to port a Plugin from _basic_ Entando to _mavenized_ Entando
+## Use case
+Port `jpuserreg` to _mavenized_ `jpuserreg` 
 
-*Use case*: port @jpuserreg@ to _mavenized_ @jpuserreg@ 
+1. Have the project `entando-plugins-parent`
+2. Check the dependencies: if `jpuserreg` depends on another Plugin which is _yet-to-be-ported_, port that other Plugin first.
+3. Create a new maven module project under `entando-plugins-parent`
+    * Call it `entando-plugin-jppuserreg`
+    * Use the `entando-archetype-plugin-generic` archetype
+    * `groupId` : `org.entando.entando.plugins`
+    * `artifactId` : `entando-plugin-jpuserreg`
+    * `package` : `com.agiletec.plugins.jpuserreg`
+    * Configure the two additional properties:
+        * `pluginCode` : `jpuserreg`
+        * `pluginName` : `User Registration`
 
-* Have the project @entando-plugins-parent@
-* Check dependencies: if @jpuserreg@ depends on another Plugin yet-to-be-ported, port that other Plugin first.
-* Create a new maven module project under @entando-plugins-parent@
-** Call it @entando-plugin-jppuserreg@
-** Use the @entando-archetype-plugin-generic@ archetype
-** @groupId@ : @org.entando.entando.plugins@
-** @artifactId@ : @entando-plugin-jpuserreg@
-** @package@ : @com.agiletec.plugins.jpuserreg@
-** Configure the two additional properties:
-*** @pluginCode@ : @jpuserreg@
-*** @pluginName@ : @User Registration@
+    * Under Eclipse there can be an error message at this point, stating that your new plugin cannot be found.    
+      Well, if you see the plugin there in its place, just refresh `entando-plugins-parent` and all goes fine.
+4. Place all the files from the _basic_ Entando Plugin, into the proper places of the _mavenized_ one, and do some minor adjustments:
 
-Under Eclipse there can be an error message at this point, stating that your new plugin can not be found.
-Well, if you see it there, just refresh entando-plugins-parent and all goes fine.
-
-* Place all the files from the _basic_ Entando Plugin, into the proper places of the _mavenized_ one, and do some minor adjustments:
-
-|*@src/main/java/com/agiletec/plugins/jpuserreg@*|@src/com/agiletec/plugins/jpuserreg/**@|
-|*@src/main/resources/japs-struts-plugin.xml@*|the contents of @src/jpuserreg_japs-struts-plugin.xml@| 
-|*@src/main/resources/api/plugins/jpuserreg/aps@*|@WebContent/WEB-INF/plugins/jpuserreg/aps/api/apiMethods.xml@|
-|*@src/main/resources/shortcuts/plugins/jpuserreg/apsadmin@*|@WebContent/WEB-INF/plugins/jpuserreg/apsadmin/shortcuts.xml@|
+<table>
+    <tr><th>Place here</th><th>This</th></tr>
+    <tr><td><code>src/main/java/com/agiletec/plugins/jpuserreg</code></td><td><code>src/com/agiletec/plugins/jpuserreg/**</code></td></tr>
+    <tr><td><code>src/main/resources/japs-struts-plugin.xml</code></td><td>the contents of <code>src/jpuserreg_japs-struts-plugin.xml</code></td></tr>
+   <tr><td><code>src/main/resources/api/plugins/jpuserreg/aps</code></td><td><code>WebContent/WEB-INF/plugins/jpuserreg/aps/api/apiMethods.xml</code></td></tr>
+   <tr><td><code>src/main/resources/shortcuts/plugins/jpuserreg/apsadmin</code></td><td><code>WebContent/WEB-INF/plugins/jpuserreg/apsadmin/shortcuts.xml</code></td></tr>
+</table>
 |*@src/main/resources/spring/plugins/jpuserreg/aps/@*|@WebContent/WEB-INF/plugins/jpuserreg/conf/**@|
 |*@src/main/resources/spring/plugins/jpuserreg/apsadmin@*|@WebContent/WEB-INF/plugins/jpuserreg/apsadmin/conf/**@|
 |*@src/main/sql/mysql/port.sql@*|the contents of @docs/jpuserreg/sql/mysql/portScript.sql@|
