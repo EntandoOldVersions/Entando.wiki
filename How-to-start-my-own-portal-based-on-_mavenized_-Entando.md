@@ -1,7 +1,9 @@
 # How to start my own portal based on _mavenized_ Entando
 ## Use case
 I work at _My Company_, whose website is <http://www.mycompany.com/>
+
 Before Entando v2.4.0, I was able to instantiate a portal `myNewPortal` from jAPS 2.0 entando. 
+
 Now I want to do it with _mavenized_ Entando.
 
 1. Create a new maven project
@@ -13,6 +15,7 @@ Now I want to do it with _mavenized_ Entando.
 3. check and edit `buildProperties.xml`
 
 Done. You can:
+
 * `mvn package` to get the war
 * or `Run As --> Run on Server` if you use Eclipse Indigo
 * or `mvn jetty:run` if you prefer Jetty
