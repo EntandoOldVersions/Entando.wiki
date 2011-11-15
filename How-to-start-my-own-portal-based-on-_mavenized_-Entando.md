@@ -5,7 +5,7 @@ Before Entando v2.4.0, I was able to instantiate a portal `myNewPortal` from jAP
 Now I want to do it with _mavenized_ Entando.
 
 1. Create a new maven project
-    * Use the `entando-archetype-portal-generic' archetype
+    * Use the `entando-archetype-portal-generic` archetype
     * `groupId` : `com.mycompany.projects`
     * `artifactId` : `myNewPortal`
     * `package` : `com.mycompany.projects.myNewPortal`
