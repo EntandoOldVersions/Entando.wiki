@@ -13,9 +13,24 @@ Port `jpuserreg` to _mavenized_ `jpuserreg`
     * Configure the two additional properties:
         * `pluginCode` : `jpuserreg`
         * `pluginName` : `User Registration`
-
-    * Under Eclipse there can be an error message at this point, stating that your new plugin cannot be found.    
-      Well, if you see the plugin there in its place, just refresh `entando-plugins-parent` and all goes fine.
+    * `jpuserreg` is an official Plugin, so you have to move it under `entando-plugins-parent/entando-plugins-official`
+    * Now update the `entando-plugins-parent/pom.xml`.       
+      Find:       
+```xml
+<modules>
+.....
+     <module>entando-plugin-jpuserreg</module>
+.....
+</modules>
+```
+     and add the new path:      
+```xml
+<modules>
+.....
+     <module>entando-plugins-official/entando-plugin-jpuserreg</module>
+.....
+</modules>
+```
 4. Place all the files from the _basic_ Entando Plugin, into the proper places of the _mavenized_ one, and do some minor adjustments:    
 <table>
     <tr><th>Place here</th><th>This</th></tr>
