@@ -2,7 +2,7 @@
 ## Use case
 I want to start a brand new Plugin: `entando-plugin-jpmyspecialthingy`
 
-1. Have the project `entando-plugins-parent`
+1. Have the project [entando-plugins-parent](https://github.com/entando/entando-plugins-parent)
 2. We will assume that `entando-plugin-jpmyspecialthingy` doesn't need any other Plugin to get its job done
 3. Create a new maven module project under `entando-plugins-parent`
     * Call it `entando-plugin-jpmyspecialthingy`
