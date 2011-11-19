@@ -2,7 +2,7 @@
 ## Use case
 Port `jpuserreg` to _mavenized_ `jpuserreg` 
 
-1. Have the project `entando-plugins-parent`
+1. Have the project [entando-plugins-parent](https://github.com/entando/entando-plugins-parent)
 2. Check the dependencies: if `jpuserreg` depends on another Plugin which is _yet-to-be-ported_, port that other Plugin first.
 3. Create a new maven module project under `entando-plugins-parent`
     * Call it `entando-plugin-jppuserreg`
