@@ -38,9 +38,11 @@ Thus, the main concern regards the inclusion in a real portal. And this takes us
 * Dependencies in the POM of the to-be-plugin
 * Go straight and try to create a new plugin
 * Add it under the sources of the staged tag of entando-plugins-parent
+
 ### From the parent
 * ```Test-init```
 * ```mvn clean install```
+
 ### From the new plugin
 * ```mvn clean install```
 
