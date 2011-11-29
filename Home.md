@@ -9,3 +9,4 @@ Here you should find some useful guides about the development cycle of a softwar
 * [What if I want to write and test a new feature in my own portal?](wiki/What-if-I-want-to-write-and-test-a-new-feature-in-my-own-portal%3F)
 * [How to port a Plugin from _basic_ Entando to _mavenized_ Entando](wiki/How-to-port-a-Plugin-from-_basic_-Entando-to-_mavenized_-Entando)
 * [How to start a brand new Plugin](wiki/How-to-start-a-brand-new-Plugin)
+* [Checks performed before the release of a new version](wiki/Checks-performed-before-the-release-of-a-new-version)
