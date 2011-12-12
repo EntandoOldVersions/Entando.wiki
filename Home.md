@@ -6,7 +6,7 @@ Here you should find some useful guides about the development cycle of a softwar
 ## Old but somehow still useful documentation:
 http://dev.japsportal.org/
 
-## Some quick links:
+## Some quick links and use cases:
 * [How to start my own portal based on _mavenized_ Entando](wiki/How-to-start-my-own-portal-based-on-_mavenized_-Entando)
 * [How to add some Plugins to my own portal based on _mavenized_ Entando](wiki/How-to-add-some-Plugins-to-my-own-portal-based-on-_mavenized_-Entando)
 * [What if I want to write and test a new feature in my own portal?](wiki/What-if-I-want-to-write-and-test-a-new-feature-in-my-own-portal%3F)
