@@ -55,11 +55,11 @@ Thus, the main concern regards the inclusion in a real portal. And this takes us
 * ```ant PG-db-full-update```
 * ```mvn clean jetty:run```
 * ```ant WAR-build```
-** deploy the target/<artifactId>.war to a local tomcat 
-** check if it works
+ * deploy the target/<artifactId>.war to a local tomcat 
+ * check if it works
 * ```ant WAR-build-standalone```
-** ```cd target```
-** ```java -jar <standalone-jar-name> -httpPort=8080 -resetExtract```
-** check if it works
+ * ```cd target```
+ * ```java -jar <standalone-jar-name> -httpPort=8080 -resetExtract```
+ * check if it works
 
 ## More to come....
