@@ -38,6 +38,7 @@ Adding `entando-plugin-jpsurvey`, previously known as `jpsurvey`
 </dependency>
 ```
 4. Almost done: you have to execute the queries for the database
+    * Ask Maven to provide the necessary from the plugin dependencies: ```mvn clean process-classes```. Or let the IDE do it automatically.
     * Take them from `src/main/sql/postgresql/*.sql` and execute them with _pgAdmin3_ or _psql_
     * Or you can use the brand new ant target `PG-db-restore-plugins`:
         * Install `ant-contrib` in your system (Ubuntu: `sudo apt-get install ant-contrib` . Others: <http://ant-contrib.sourceforge.net/>)
