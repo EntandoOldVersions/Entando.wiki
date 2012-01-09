@@ -8,6 +8,11 @@ If you want to do the testing in your IDE, just run `mvn clean process-test-clas
 
 Else, you can run `mvn clean test` or `ant Test` .
 
+Anyway, if you need to add some tables or custom data to your test database, just do it.
+Then, you can backup it in tar format using `ant PG-db-backup`, or in plain text using `ant PG-db-export-SQL`.
+
+If it finds a tar db backup or custom plain test db backup, `ant Test-init` will use it instead of the usual test db backup coming from `entando-core-engine.`
+
 ## Writing and testing a feature wich does use one or more Plugins
 Same as above, but you have to add some dependencies as well.
 
