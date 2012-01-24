@@ -11,8 +11,9 @@ Now I want to do it with _mavenized_ Entando.
     * `groupId` : `com.mycompany.projects`
     * `artifactId` : `myNewPortal`
     * `package` : `com.mycompany.projects.myNewPortal`
-2. check and edit `src/main/filters/filter-development.properties`
-3. check and edit `buildProperties.xml`
+2. Check and edit `src/main/filters/filter-development.properties`
+3. Check and edit `buildProperties.xml`
+4. As always, restore / create your databases with `ant PG-db-full-update`
 
 Done. You can:
 
