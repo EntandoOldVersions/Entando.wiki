@@ -13,21 +13,12 @@ Port `jpuserreg` to _mavenized_ `jpuserreg`
     * Configure the two additional properties:
         * `pluginCode` : `jpuserreg`
         * `pluginName` : `User Registration`
-    * `jpuserreg` is an official Plugin, so you have to move it under `entando-plugins-parent/entando-plugins-official`
-    * Now update the `entando-plugins-parent/pom.xml`.       
+    * Now check the `entando-plugins-parent/pom.xml`.       
       Find:       
 ```xml
 <modules>
 .....
      <module>entando-plugin-jpuserreg</module>
-.....
-</modules>
-```
-     and add the new path:      
-```xml
-<modules>
-.....
-     <module>entando-plugins-official/entando-plugin-jpuserreg</module>
 .....
 </modules>
 ```
