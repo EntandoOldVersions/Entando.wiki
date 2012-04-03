@@ -13,22 +13,12 @@ I want to start a brand new Plugin: `entando-plugin-jpmyspecialthingy`
     * Configure the two additional properties:
         * `pluginCode` : `jpmyspecialthingy`
         * `pluginName` : `My Special Thingy`
-    * `entando-plugin-jpmyspecialthingy` is a Community Plugin, so you have to move it under `entando-plugins-parent/entando-plugins-community`.      
-       That's because Official Plugins are produced and released by [Tzente Srl](http://www.tzente.com/) or by former maintainer [Agiletec Srl](http://www.agiletec.it/).
-    * Now update the `entando-plugins-parent/pom.xml`.       
+    * Now check the `entando-plugins-parent/pom.xml`.       
       Find:       
 ```xml
 <modules>
 .....
      <module>entando-plugin-jpmyspecialthingy</module>
-.....
-</modules>
-```
-     and add the new path:      
-```xml
-<modules>
-.....
-     <module>entando-plugins-official/entando-plugin-jpmyspecialthingy</module>
 .....
 </modules>
 ```
