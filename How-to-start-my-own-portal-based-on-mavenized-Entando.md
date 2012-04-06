@@ -19,6 +19,6 @@ Done. You can:
 
 * `mvn package` to get the war
 * or `Run As --> Run on Server` if you use Eclipse Indigo
-* or `mvn jetty:run` if you prefer Jetty
+* or `mvn clean jetty:run` if you prefer Jetty
 
 When you are ready to deploy, check and edit `src/main/filters/filter-production.properties` and launch `ant WAR-build`.
