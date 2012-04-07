@@ -71,7 +71,7 @@ Plus, if there are any old paths buried somewhere in the sources, change them ac
 <dependency>
 	<groupId>org.entando.entando.plugins</groupId>
 	<artifactId>entando-plugin-jpmail</artifactId>
-	<version>0.0.1-SNAPSHOT</version>
+	<version>0.0.1-SNAPSHOT</version><!-- version. Don't remove this comment. -->
 	<type>war</type>
 </dependency>
 
@@ -82,7 +82,7 @@ Plus, if there are any old paths buried somewhere in the sources, change them ac
 <dependency>
 	<groupId>org.entando.entando.plugins</groupId>
 	<artifactId>entando-plugin-jpmail</artifactId>
-	<version>0.0.1-SNAPSHOT</version>
+	<version>0.0.1-SNAPSHOT</version><!-- version. Don't remove this comment. -->
 	<type>jar</type>
 	<classifier>classes</classifier>
 	<scope>provided</scope>
@@ -96,7 +96,7 @@ Plus, if there are any old paths buried somewhere in the sources, change them ac
 <dependency>
 	<groupId>org.entando.entando.plugins</groupId>
 	<artifactId>entando-plugin-jpmail</artifactId>
-	<version>0.0.1-SNAPSHOT</version>
+	<version>0.0.1-SNAPSHOT</version><!-- version. Don't remove this comment. -->
 	<type>zip</type>
 	<classifier>misc</classifier>
 </dependency>		
@@ -107,7 +107,7 @@ Plus, if there are any old paths buried somewhere in the sources, change them ac
 <dependency>
 	<groupId>org.entando.entando.plugins</groupId>
 	<artifactId>entando-plugin-jpmail</artifactId>
-	<version>0.0.1-SNAPSHOT</version>
+	<version>0.0.1-SNAPSHOT</version><!-- version. Don't remove this comment. -->
 	<type>jar</type>
 	<classifier>tests</classifier>
 	<scope>test</scope>
@@ -120,7 +120,7 @@ Plus, if there are any old paths buried somewhere in the sources, change them ac
 <dependency>
 	<groupId>org.entando.entando.plugins</groupId>
 	<artifactId>entando-plugin-jpmail</artifactId>
-	<version>0.0.1-SNAPSHOT</version>
+	<version>0.0.1-SNAPSHOT</version><!-- version. Don't remove this comment. -->
 	<type>zip</type>
 	<classifier>misc-test</classifier>
 	<scope>test</scope>
