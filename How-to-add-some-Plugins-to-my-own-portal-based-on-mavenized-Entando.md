@@ -46,6 +46,8 @@ Adding `entando-plugin-jpsurvey`, previously known as `jpsurvey`
         * Check where you put the jar, and edit in `buildProperties.xml`, the property `ant-contrib.jar.path` . (Ubuntu: no need for configuration)
         * Launch `PG-db-restore-plugins`
 
+__IMPORTANT! READ THIS [ISSUE ABOUT SOME TYPES OF PLUGINS](https://github.com/entando/entando-plugins-parent/issues/3)__
+
 Done. You can:
 
 * `mvn package` to get the war
