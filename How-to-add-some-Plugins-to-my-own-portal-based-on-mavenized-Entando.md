@@ -12,8 +12,8 @@ Adding `entando-plugin-jpsurvey`, previously known as `jpsurvey`
 3. Then add it again, with:
     * `type` : `zip`
     * `classifier` : `misc`
-
     * Just like this:
+
 ```xml
 <!--
      The Plugin, with all its files and 
@@ -37,6 +37,7 @@ Adding `entando-plugin-jpsurvey`, previously known as `jpsurvey`
 	<classifier>misc</classifier>
 </dependency>
 ```
+
 4. Almost done: you have to execute the queries for the database
     * Ask Maven to provide the necessary from the plugin dependencies: ```mvn clean process-resources```. Or let the IDE do it automatically.
     * Take them from `src/main/sql/postgresql/*.sql` and execute them with _pgAdmin3_ or _psql_
