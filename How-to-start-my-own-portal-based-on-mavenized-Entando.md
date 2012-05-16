@@ -17,7 +17,7 @@ Now I want to do it with _mavenized_ Entando.
 
 Done. You can:
 
-* `mvn package` to get the war
+* `mvn package` to get the war in development mode
 * or `Run As --> Run on Server` if you use Eclipse Indigo
 * or `mvn clean jetty:run` if you prefer Jetty
 
