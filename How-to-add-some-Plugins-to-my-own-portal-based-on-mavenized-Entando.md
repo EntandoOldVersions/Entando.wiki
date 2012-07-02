@@ -22,7 +22,7 @@ Adding `entando-plugin-jpsurvey`, previously known as `jpsurvey`
 <dependency>
 	<groupId>org.entando.entando.plugins</groupId>
 	<artifactId>entando-plugin-jpsurvey</artifactId>
-	<version>0.0.1-SNAPSHOT</version>
+	<version>${entando.version}</version>
 	<type>war</type>
 </dependency>
 
@@ -32,7 +32,7 @@ Adding `entando-plugin-jpsurvey`, previously known as `jpsurvey`
 <dependency>
 	<groupId>org.entando.entando.plugins</groupId>
 	<artifactId>entando-plugin-jpsurvey</artifactId>
-	<version>0.0.1-SNAPSHOT</version>
+	<version>${entando.version}</version>
 	<type>zip</type>
 	<classifier>misc</classifier>
 </dependency>
