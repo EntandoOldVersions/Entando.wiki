@@ -1,10 +1,5 @@
 # Welcome to the Entando wiki on GitHub!
-## _(work in progess)_
-
 Here you should find some useful guides about the development cycle of a software based on Entando.
-
-## Old but somehow still useful documentation:
-http://dev.japsportal.org/
 
 ## Some quick links and use cases:
 * [[How to start my own portal based on _mavenized_ Entando|How to start my own portal based on mavenized Entando]]
