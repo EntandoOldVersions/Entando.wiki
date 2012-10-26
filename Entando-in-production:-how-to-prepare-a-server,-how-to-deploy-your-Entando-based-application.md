@@ -87,13 +87,20 @@ When Ant and Maven finish their job and exit without errors, you're done.
 
 ### Deploying the WAR
 This is the way I do it:  
-* `sudo service tomcat6 stop` stop tomcat
-* `sudo -u tomcat6 ant WAR-deploy` copy the WAR in `/var/lib/tomcat6/webapps`
-* `cd /var/lib/tomcat6/webapps` enter in tomcat land
-* `sudo -u tomcat6 unzip myportal.war -d myportal` unzip the WAR to get rid of some strange tomcat behaviours about having WARs sticking around, or removing them while it's up and running...
-* `sudo -u tomcat6 rm myportal.war` delete the WAR
-* `cd /var/lib/tomcat6` go up one level
-* `sudo service tomcat6 start && sudo -u tomcat6 tail -f logs/catalina.out` start tomcat and lurk the logs for problems
+* stop tomcat  
+`sudo service tomcat6 stop`
+* copy the WAR in `/var/lib/tomcat6/webapps`  
+`sudo -u tomcat6 ant WAR-deploy`
+* enter in tomcat land  
+`cd /var/lib/tomcat6/webapps`
+* unzip the WAR to get rid of some strange tomcat behaviours about having WARs sticking around, or removing them while it's up and running...  
+`sudo -u tomcat6 unzip myportal.war -d myportal`
+* delete the WAR  
+`sudo -u tomcat6 rm myportal.war`
+* go up one level  
+`cd /var/lib/tomcat6`
+* start tomcat and lurk the logs for problems  
+`sudo service tomcat6 start && sudo -u tomcat6 tail -f logs/catalina.out`
 * Beer!
 
 ## Part 3: how to update your Entando based application
