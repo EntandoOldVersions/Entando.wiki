@@ -95,3 +95,6 @@ This is the way I do it:
 * `cd /var/lib/tomcat6` go up one level
 * `sudo service tomcat6 start && sudo -u tomcat6 tail -f logs/catalina.out` start tomcat and lurk the logs for problems
 * Beer!
+
+## Part 3: how to update your Entando based application
+(work in progress)
