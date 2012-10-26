@@ -82,7 +82,7 @@ __BTW, please understand that this command is destructive, will replace any exis
 ```
 $> ant WAR-build
 ```
-If its the first time you use Maven on this machine, this could start the downloading of a half ton files... but it's perfectly fine and supposed to happen.  
+If it is the first time you use Maven on this machine, this could start the downloading of half a ton files... but it's perfectly fine and supposed to happen.  
 When Ant and Maven finish their job and exit without errors, you're done.
 
 ### Deploying the WAR
