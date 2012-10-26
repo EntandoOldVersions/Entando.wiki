@@ -5,21 +5,93 @@ This guide is aimed at a well defined environment:
 
 * Ubuntu 12.04 LTS - Server - @32bit
 * Fresh install, no additions but openssh-server
+* Application based on Entando 3.0.0
 
 BTW, we'll be very glad to review any proposed addition for different environments (and bug fixes for this environment, of course)!
 
 ### Conventions
 * `myportal` will be the name of our fictional Entando based application
-* `www.myportal.com` will be the [FQDN](http://en.wikipedia.org/wiki/Fully_qualified_domain_name) (minus the trailing dot) where our fictional Entando based application will be deployed at
+* `www.mydomain.com` will be the [FQDN](http://en.wikipedia.org/wiki/Fully_qualified_domain_name) (minus the trailing dot) where our fictional Entando based application will be deployed at
 
 ## Part 1: how to prepare a server
 (Work in progress, check back in a few days)
 
 ## Part 2: how to deploy your Entando based application
-This is the official recommended way to deploy an Entando based application in production. 
+This is the official recommended way to deploy an Entando based application in production.
+
 You may find slightly to very different from your own best practices, and your are free to proceed as you wish.
 
 Nonetheless, this way has been tested throughly in a number of deploys and proved itself to be well suited and sometimes also the smartest way to deploy an Entando based application.
 
 ### Gettin Ready
-Put the sources of 
+Put the sources of `myportal` in a proper place, like `~/Work/Deploy`, resulting in something like:
+```
+$> pwd
+/home/trumbitta/Work/Deploy/myportal
+$> ls
+buildProperties.xml  buildTasks.xml  build.xml  pom.xml  src
+```
+
+Now edit a few simple configuration files.  
+The values in the following examples must of course be adapted to your environment:
+#### 1. `buildProperties.xml`  
+```xml
+[... ignorable snippet ...]
+        <property name="postgres.hostname" value="localhost" />
+        <property name="postgres.port" value="5432" />
+        <property name="postgres.username" value="myuser" />
+        <property name="postgres.password" value="mypassword" />
+[... ignorable snippet ...]
+       <property name="tomcat.home.path" value="/var/lib/tomcat6" />
+[... ignorable snippet ...]
+```
+#### 2. `src/main/filters/filter-production.properties`  
+```properties
+# [... ignorable snippet ...]
+profile.application.baseurl.hostname=www.mydomain.com
+profile.application.baseurl.port=
+profile.application.baseurl.port.separator=
+# [... ignorable snippet ...]
+profile.tomcat.home=/var/lib/tomcat6
+# [... ignorable snippet ...]
+```
+
+#### 3. (Bonus) `src/main/config/systemParams.properties`
+If you need it (ok, this is actually pretty much inevitable), you can make Entando use [ImageMagick](http://www.imagemagick.org/) for its image processing routines.
+```properties
+# [... ignorable snippet ...]
+
+#
+# set this parameter to true if imagemagick is installed on the system and you need to use it
+#
+imagemagick.enabled=true
+
+# [... ignorable snippet ...]
+```
+
+### Preparing the databases
+```
+$> ant PG-db-full-update
+```
+Done.  
+No really, it's done.
+
+__BTW, please understand that this command is destructive, will replace any existing databases with fresh new ones, and then will proceed to populate them with the data stored in__ `src/main/db/tar`.
+
+### Preparing the WAR
+```
+$> ant WAR-build
+```
+If its the first time you use Maven on this machine, this could start the downloading of a half ton files... but it's perfectly fine and supposed to happen.  
+When Ant and Maven finish their job and exit without errors, you're done.
+
+### Deploying the WAR
+This is the way I do it:  
+* `sudo service tomcat6 stop` stop tomcat
+* `sudo -u tomcat6 ant WAR-deploy` copy the WAR in `/var/lib/tomcat6/webapps`
+* `cd /var/lib/tomcat6/webapps` enter in tomcat land
+* `sudo -u tomcat6 unzip myportal.war -d myportal` unzip the WAR to get rid of some strange tomcat behaviours about having WARs sticking around, or removing them while it's up and running...
+* `sudo -u tomcat6 rm myportal.war` delete the WAR
+* `cd /var/lib/tomcat6` go up one level
+* `sudo service tomcat6 start && sudo -u tomcat6 tail -f logs/catalina.out` start tomcat and lurk the logs for problems
+* Beer!
