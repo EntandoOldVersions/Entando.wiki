@@ -9,6 +9,9 @@ This guide is aimed at a well defined environment:
 
 BTW, we'll be very glad to review any proposed addition for different environments (and bug fixes for this environment, of course)!
 
+Also, be aware that the configurations you'll find here are more or less the default one with some minor customizations.  
+Thus, it's up to you to go for the extra mile and harden your server to make it more secure than this!
+
 ### Conventions
 * `myportal` will be the name of our fictional Entando based application
 * `www.mydomain.com` will be the [FQDN](http://en.wikipedia.org/wiki/Fully_qualified_domain_name) (minus the trailing dot) where our fictional Entando based application will be deployed at
@@ -275,7 +278,7 @@ If everything is fine:
 
 In fact, this is the next part of the guide.
 
-Just keep reading!
+Just keep on reading!
 
 ## Part 2: how to deploy your Entando based application
 This is the official recommended way to deploy an Entando based application in production.
