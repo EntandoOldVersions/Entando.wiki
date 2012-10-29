@@ -62,7 +62,7 @@ and set the appropriate values, knowing that:
 ## Part 2: how to deploy your Entando based application
 This is the official recommended way to deploy an Entando based application in production.
 
-You may find slightly to very different from your own best practices, and your are free to proceed as you wish.
+You may find it to be slightly to very different from your own best practices, and your are free to proceed as you wish.
 
 Nonetheless, this way has been tested throughly in a number of deploys and proved itself to be well suited and sometimes also the smartest way to deploy an Entando based application.
 
