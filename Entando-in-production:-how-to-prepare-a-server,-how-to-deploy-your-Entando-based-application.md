@@ -57,7 +57,225 @@ and set the appropriate values, knowing that:
 1. wait a minute after the final reboot, then point your browser to `FQDN` and rejoyce
 
 ### The normal-paced way
-(work in progress)
+#### (If needed) Getting sudo back
+Add a new user
+```
+adduser myuser
+```
+Make that user a sudoer
+```
+adduser myuser sudo
+```
+
+Log off and log back in as that new `myuser` or as any other sudoer.  
+From now on, we will assume that the chosen sudoer is `myuser`.
+
+#### Install and activate byobu
+```
+sudo apt-get --yes install byobu
+byobu-enable
+```
+#### Set up proper apt sources and update the system
+```
+sudo apt-get --yes install wget
+sudo wget https://gist.github.com/raw/3953615/dc45eaf725e63dc5887e12b0c5684e781e1b3fc8/sources.list -O /etc/apt/sources.list
+sudo apt-get update
+sudo apt-get --yes upgrade
+```
+ref: https://gist.github.com/raw/3953615/dc45eaf725e63dc5887e12b0c5684e781e1b3fc8/sources.list
+
+If needed (as is supposed to happen after such an update), reboot.  
+Byobu will even show an unmistakable icon towards the bottom right corner of the screen.
+```
+sudo reboot
+```
+Then log back in as `myuser`
+
+#### Java
+```
+sudo apt-get install --yes openjdk-7-jdk
+```
+ref: https://help.ubuntu.com/community/Java#Oracle_.28Sun.29_Java_6
+
+#### Ant
+```
+sudo apt-get install --yes ant ant-contrib
+```
+
+#### Maven
+```
+sudo apt-get install --yes maven2
+```
+
+#### PostgreSQL
+JDBC connector included:
+```
+sudo apt-get install --yes postgresql libpg-java
+```
+
+Prepare a PostgreSQL user who:  
+* _won't_ be a superuser
+* _won't_ be able to create other users
+* _will_ be able to create and manage its own databases
+```
+sudo su - postgres
+createuser -d -S -R myuser
+```
+
+Set the password for `myuser`
+```
+psql -c "ALTER USER myuser WITH PASSWORD 'mypassword';"
+```
+
+Log out of `postgres`
+```
+exit
+```
+and come back as `myuser`
+
+#### Xvfb
+```
+sudo apt-get install --yes xvfb
+```
+Xvfb will start as a service every time the machine is booted
+```
+sudo wget https://gist.github.com/raw/3953615/eb6f32a9b5735d7d20d7073026d89a39649dff0f/xvfbd -O /etc/init.d/xvfbd
+sudo chmod a+x /etc/init.d/xvfbd
+sudo update-rc.d xvfbd defaults
+sudo service xvfbd stop ; sudo service xvfbd start
+```
+ref: https://gist.github.com/raw/3953615/eb6f32a9b5735d7d20d7073026d89a39649dff0f/xvfbd
+
+#### Tomcat
+```
+sudo apt-get install --yes tomcat6
+```
+Plug the JDBC connector for PostgreSQL into Tomcat:
+```
+sudo ln -s /usr/share/java/postgresql-jdbc3-9.1.jar /usr/share/tomcat6/lib/postgresql.jar
+```
+Configure Tomcat to trim all the unneeded and sometimes harmful white-spaces
+```
+sudo wget https://gist.github.com/raw/3953615/66e98bb6f472974339766d87d930331dd78ea274/tomcat6_web.xml -O /var/lib/tomcat6/conf/web.xml
+```
+ref: https://gist.github.com/raw/3953615/66e98bb6f472974339766d87d930331dd78ea274/tomcat6_web.xml
+
+Force Tomcat to look for the right `DISPLAY`
+```
+sudo wget https://gist.github.com/raw/3953615/c90fd1611e13ec1753e857949c7fa9fbe87d7799/etc_initd_tomcat6 -O /etc/init.d/tomcat6
+```
+ref: https://gist.github.com/raw/3953615/c90fd1611e13ec1753e857949c7fa9fbe87d7799/etc_initd_tomcat6
+
+Tell Tomcat that the environment actually provides a graphical server (`Xvfb`)
+```
+sudo wget https://gist.github.com/raw/3953615/57eee1be71f7960aa4c84cee0c65f346ed3d5d46/etc_default_tomcat6 -O /etc/default/tomcat6
+```
+ref: https://gist.github.com/raw/3953615/57eee1be71f7960aa4c84cee0c65f346ed3d5d46/etc_default_tomcat6
+
+Make Tomcat reload the new configurations
+```
+sudo service tomcat6 restart
+```
+
+#### Apache and mod_jk
+```
+sudo apt-get install --yes apache2 libapache2-mod-jk
+```
+
+Tell the server its name is also `www.mydomain.com`
+```
+echo "123.123.123.123  www.mydomain.com" | sudo tee -a /etc/hosts
+```
+where `123.123.123.123 is the real **public** IP address of the server
+
+Hook up together Apache and Tomcat with mod_jk
+```
+sudo wget https://gist.github.com/raw/3953615/0cfbf0cbf669d856bfc54a0087618c6835eba756/tomcat6_server.xml -O /var/lib/tomcat6/conf/server.xml
+```
+ref: https://gist.github.com/raw/3953615/0cfbf0cbf669d856bfc54a0087618c6835eba756/tomcat6_server.xml
+
+Another restart in order to reload the new configuration
+```
+sudo service tomcat6 restart
+```
+
+Disable `mod_jk`
+```
+sudo a2dismod jk
+sudo service apache2 restart
+```
+Configure `mod_jk`
+```
+sudo wget https://gist.github.com/raw/3953615/a1fd73a6dc72740b9bfc149c711294b4fc338a1b/jk.conf -O /etc/apache2/mods-available/jk.conf
+```
+ref: https://gist.github.com/raw/3953615/a1fd73a6dc72740b9bfc149c711294b4fc338a1b/jk.conf
+
+Configure the AJP13 worker
+```
+sudo wget https://gist.github.com/raw/3953615/56f4a30ecfef1c49e97f3f26b8487ad53cce5334/workers.properties -O /etc/libapache2-mod-jk/workers.properties
+
+```
+ref: https://gist.github.com/raw/3953615/56f4a30ecfef1c49e97f3f26b8487ad53cce5334/workers.properties
+
+Re-enable `mod_jk` and reload the new configuration
+```
+sudo a2enmod jk
+sudo service apache2 restart
+```
+
+#### A `VirtualHost` for our beloved www.mydomain.com
+Don't miss the `sed` part.
+
+* `myportal` is the name of your application (should be equal to the `artifactId`, the name of the base directory, the prefix of the name of the databases and so on)
+* `www.mydomain.com` you know it already
+```
+sudo bash -c "wget https://gist.github.com/raw/3953615/938f9a0d4eeb13826b50dc2be04d241b88f8bba1/VirtualHost -O - | sed s/FQDN/www.mydomain.com/g | sed s/APPNAME/myportal/g > /etc/apache2/sites-available/www.mydomain.com"
+```
+ref: wget https://gist.github.com/raw/3953615/938f9a0d4eeb13826b50dc2be04d241b88f8bba1/VirtualHost
+
+Create the `DocumentRoot`:
+```
+sudo mkdir /var/www/www.mydomain.com
+sudo chown -R www-data:www-data /var/www/www.mydomain.com/
+```
+
+Create the directories and symbolic link needed to make Apache serve those assets instead of Tomcat
+```
+sudo -u www-data mkdir /var/www/www.mydomain.com/myportal
+sudo -u www-data mkdir /var/www/www.mydomain.com/myportal/resources
+sudo -u www-data ln -s /var/lib/tomcat6/webapps/myportal/resources/cms /var/www/www.mydomain.com/myportal/resources/
+sudo -u www-data ln -s /var/lib/tomcat6/webapps/myportal/resources/plugins /var/www/www.mydomain.com/myportal/resources/
+```
+
+Enable `mod_rewrite`, the new `VirtualHost` and reload with the new configuration
+```
+sudo a2enmod rewrite
+sudo a2ensite www.mydomain.com
+sudo service apache2 restart
+```
+
+### ImageMagick
+```
+sudo apt-get install --yes imagemagick
+```
+
+### Final touches
+Reboot the server
+```
+sudo reboot
+```
+When the server is back up and running, point your browser to
+```
+http://www.mydomain.com
+```
+
+If everything is fine:
+* Apache will redirect your browser to `http://www.mydomain.com/myportal/`
+* Tomcat will return an `Error 404` because we don't have deployed Entando
+
+In fact, this is the next part of the guide.
+
+Just keep reading!
 
 ## Part 2: how to deploy your Entando based application
 This is the official recommended way to deploy an Entando based application in production.
