@@ -113,13 +113,12 @@ imagemagick.enabled=true
 ```
 
 ### Preparing the databases
+__WARNING! Please understand that the following command is destructive, will replace any existing databases with fresh new ones, and then will proceed to populate them with the data stored in__ `src/main/db/tar`.
 ```
 $> ant PG-db-full-update
 ```
 Done.  
 No really, it's done.
-
-__BTW, please understand that this command is destructive, will replace any existing databases with fresh new ones, and then will proceed to populate them with the data stored in__ `src/main/db/tar`.
 
 ### Preparing the WAR
 ```
