@@ -9,7 +9,7 @@ This guide is aimed at a well defined environment:
 
 BTW, we'll be very glad to review any proposed addition for different environments (and bug fixes for this environment, of course)!
 
-Also, be aware that the configurations you'll find here are more or less the default one with some minor customizations.  
+Also, be aware that the configurations you'll find here are more or less the default ones with some minor customizations.  
 Thus, it's up to you to go for the extra mile and harden your server to make it more secure than this!
 
 ### Conventions
