@@ -14,7 +14,50 @@ BTW, we'll be very glad to review any proposed addition for different environmen
 * `www.mydomain.com` will be the [FQDN](http://en.wikipedia.org/wiki/Fully_qualified_domain_name) (minus the trailing dot) where our fictional Entando based application will be deployed at
 
 ## Part 1: how to prepare a server
-(Work in progress, check back in a few days)
+### The quick way: only for the brave guy who knows it all
+I jotted down a couple of bash scripts which you can use to set up a server in 10 minutes.
+
+__If you can't read them and understand every single command, then this is not the way you were meant to follow.__
+
+Just skip the rest and go straight to the normal-paced way.
+
+So, for the quick way:  
+* SERVER: the ip or hostname of the **remote** machine that you want to prepare for Entando
+* LOCAL: your own machine, from which you will launch the scripts pointing to SERVER
+
+1. have a machine with a fresh install of Ubuntu 12.04 LTS Server; this is SERVER
+1. install openssh-server on SERVER
+1. on SERVER, give `root` a password so you can now log in as root
+1. (optional) on SERVER, have also a regular user which is also a sudoer (more on this later)
+1. download somewhere on LOCAL: https://gist.github.com/raw/3973728/e2daa1c135dec6814f1277bc743fcc1baafd9596/provision-entando-1-system-update.sh
+1. download somewhere on LOCAL: https://gist.github.com/raw/3973728/ff97d7fd99e636da1fc20f271b8097131d490cdc/provision-entando-2-system-environment.sh
+1. open and edit `provision-entando-2-system-environment.sh`, find this block at the very top:  
+```bash
+# BEGIN conf
+# Edit as needed
+HOST_PUBLIC_IP="123.123.123.123"
+FQDN="www.mydomain.com"
+APPNAME="helloentando"
+PG_USER="uentando"
+PG_PASSWORD="pentando"
+ENTANDO_VERSION="3.0.0"
+#
+# END conf
+```
+and set the appropriate values, knowing that:  
+  * `HOST_PUBLIC_IP` is the public ip address of SERVER
+  * `FQDN` is the FQDN you pointed to SERVER using whatever tool your domain registrar gave you
+  * `APPNAME` is the name of the Entando based application you want to deploy on this server
+  * `PG_USER` is the username of the user you want to create and use for your application
+  * `PG_PASSWORD` is the password you want that user to have
+  * `ENTANDO_VERSION` is the version of Entando you want the script to use when it creates a placeholder application for you to check the various configurations when it's done (ok, you should leave this untouched)
+1. on LOCAL: `cat provision-entando-1-system-update.sh | ssh root@SERVER /bin/bash`
+1. if you didn't have a regular user on SERVER which is also a sudoer, create it now just like the ending of the previous script suggested you to do (in other words: having it is no more optional at this point)
+1. on LOCAL: `cat provision-entando-2-system-environment.sh | ssh root@SERVER /bin/bash`
+1. wait a minute after the final reboot, then point your browser to `FQDN` and rejoyce
+
+### The normal-paced way
+(work in progress)
 
 ## Part 2: how to deploy your Entando based application
 This is the official recommended way to deploy an Entando based application in production.
