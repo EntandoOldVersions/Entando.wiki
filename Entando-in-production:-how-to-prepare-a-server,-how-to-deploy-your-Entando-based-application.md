@@ -323,6 +323,10 @@ profile.application.baseurl.port.separator=
 # [... ignorable snippet ...]
 profile.tomcat.home=/var/lib/tomcat6
 # [... ignorable snippet ...]
+#Sample Configuration: PostgreSQL                                             #
+profile.database.username=myuser
+profile.database.password=mypassword
+# [... ignorable snippet ...]
 ```
 
 #### 3. (Bonus) `src/main/config/systemParams.properties`
