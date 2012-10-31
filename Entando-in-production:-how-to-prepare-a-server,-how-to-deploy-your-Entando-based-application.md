@@ -292,7 +292,7 @@ You may find it to be slightly to very different from your own best practices, a
 
 Nonetheless, this way has been tested throughly in a number of deploys and proved itself to be well suited and sometimes also the smartest way to deploy an Entando based application.
 
-### Gettin Ready
+### Getting Ready
 Put the sources of `myportal` in a proper place, like `~/Work/Deploy`, resulting in something like:
 ```
 $> pwd
