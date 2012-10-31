@@ -351,6 +351,8 @@ Done.
 No really, it's done.
 
 ### Preparing the WAR
+Don't miss this fix and check if your application needs it too: https://github.com/entando/entando-archetype-portal-generic/commit/fe9af2de17b29b9ecba04808cfa88924247975e4#diff-1  
+Somebody at the tomcat7-maven-plugin thought it would have been funny reverting back some weeks worth of improvements in version 2.0-SNAPSHOT while releasing a full-featured 2.0
 ```
 $> ant WAR-build
 ```
