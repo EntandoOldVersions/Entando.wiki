@@ -263,6 +263,11 @@ sudo apt-get install --yes imagemagick
 ```
 
 ### Final touches
+Make sure the server will use the right JDK
+```
+sudo update-alternatives --set java /usr/lib/jvm/java-7-openjdk-i386/jre/bin/java
+sudo update-alternatives --set javac /usr/lib/jvm/java-7-openjdk-i386/bin/javac
+```
 Reboot the server
 ```
 sudo reboot
