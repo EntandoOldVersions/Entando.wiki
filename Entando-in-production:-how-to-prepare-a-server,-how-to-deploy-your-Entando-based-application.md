@@ -189,7 +189,7 @@ Tell the server its name is also `www.mydomain.com`
 ```
 echo "123.123.123.123  www.mydomain.com" | sudo tee -a /etc/hosts
 ```
-where `123.123.123.123 is the real **public** IP address of the server
+where `123.123.123.123` is the real **public** IP address of the server
 
 Hook up together Apache and Tomcat with mod_jk
 ```
