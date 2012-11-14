@@ -296,7 +296,7 @@ Nonetheless, this way has been tested throughly in a number of deploys and prove
 Put the sources of `myportal` in a proper place, like `~/Work/Deploy`, resulting in something like:
 ```
 $> pwd
-/home/trumbitta/Work/Deploy/myportal
+/home/myuser/Work/Deploy/myportal
 $> ls
 buildProperties.xml  buildTasks.xml  build.xml  pom.xml  src
 ```
@@ -379,4 +379,71 @@ This is the way I do it:
 * Beer!
 
 ## Part 3: how to update your Entando based application
-(work in progress)
+So you've succefully deployed your Entando based application as in **Part 2: how to deploy your Entando based application**  
+Days passed by, and it's now time to deploy an update.
+
+### Getting Ready
+Put the sources of the updated `myportal` in a proper place, like `~/Work/Deploy`, resulting in something like:  
+```
+$> pwd
+/home/myuser/Work/Deploy/myportal
+$> ls
+buildProperties.xml  buildTasks.xml  build.xml  pom.xml  src
+```
+You could decide to use a different setup here, maybe somehing like:  
+```
+$> pwd
+/home/myuser/Work/Deploy/2012-01-01.1650/myportal
+$> ls
+buildProperties.xml  buildTasks.xml  build.xml  pom.xml  src
+```
+So you can keep track of the various deploys in time.  
+It's up to you.
+
+Also, check - and if needed, edit - the three configuration files as in **Part 2: how to deploy your Entando based application**
+
+### Taking care of the databases
+First of all, backup the current database.  
+You can use `ant PG-db-backup` but it will replace the database dumps in `src/main/db/tar/` so you'll have to deal with it.  
+I personally use git and create proper local branches to circumvent this and other obvious issues.
+
+Now.
+
+If you have an up-to-date database dump in your updated sources, then:
+* if nobody wrote anything in the database of the currently deployed application, then go on and just `ant PG-db-full-update` away the current database replaceing it with the new dump from `src/main/db/tar/`.
+* if somebody **did** write anything in the database of the currently deployed application, then keep on reading
+
+If you happen to don't have an up-to-date database dump, then:
+* you **must** have the new data in some other form, right?  
+That form is a bunch of SQL queries sitting in `src/main/db/update/` or somewhere else, not necessarily on the server
+* execute the queries, stopping tomcat if you think is necessary
+
+### Taking care of the application
+This is even easier:
+* backup the application, with something like this:  
+```
+tar cvzf /home/myuser/Work/Backup/myportal_2012-01-01.1700_webapp.tar.gz /var/lib/tomcat6/webapps/myportal && \
+cp /var/lib/tomcat6/conf/Catalina/localhost/myportal.xml /home/myuser/Work/Backup/
+```
+* build the new WAR as in **Part 2: how to deploy your Entando based application**
+* stop tomcat  
+`sudo service tomcat6 stop`
+* delete the current application  
+```
+sudo -u tomcat6 rm -rf /vat/lib/tomcat6/webapps/myportal && \
+sudo -u tomcat6 rm /var/lib/tomcat6/conf/Catalina/localhost/myportal.xml && \
+sudo -u tomcat6 rm -rf /var/lib/tomcat6/work/Catalina/localhost/myportal
+```
+* copy the new WAR in `/var/lib/tomcat6/webapps`  
+`cd <WHERE YOU HAVE THE UP-TO-DATE SOURCES>` and `sudo -u tomcat6 ant WAR-deploy`
+* enter in tomcat land  
+`cd /var/lib/tomcat6/webapps`
+* unzip the WAR to get rid of some strange tomcat behaviours about having WARs sticking around, or removing them while it's up and running...  
+`sudo -u tomcat6 unzip myportal.war -d myportal`
+* delete the WAR  
+`sudo -u tomcat6 rm myportal.war`
+* go up one level  
+`cd /var/lib/tomcat6`
+* start tomcat and lurk the logs for problems  
+`sudo service tomcat6 start && sudo -u tomcat6 tail -f logs/catalina.out`
+* MOAR Beer!
