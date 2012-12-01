@@ -1,0 +1,82 @@
+# Entando: an unexpected journey
+## My portal from scratch
+### Intro
+Hello, Trumbitta here. You can find me on [GitHub](http://github.com/trumbitta) or [Twitter](http://twitter.com/trumbitta).
+
+So you heard about Entando and thought:
+
+> Finally an enterprise portal framework which is at the same time powerful, extensible, and not [Liferay|Oracle Portal|WebSphere]-difficult to use!
+
+But then you looked left, and then you looked right, and then you looked around and thought:
+
+> Right. How do I am supposed to use Entando to get my new shiny portal up and running, **exactly**?
+
+Hey! That's **exactly** the reason why I'm writing this guide for you to enjoy!
+
+### Get this party started
+Also known as *prerequisites*.
+
+This journey through Entando is expecially tailored for a Linux development environment but if you know the moves, you could also follow me from a Mac OSX or Windows machine easily enough.
+
+We will be using Entando 4, which comes with an awesome lot of improvements we'll take advantage of.
+
+In your backpack, you will need:
+
+* Maven 2.2.1
+* Ant
+* Ant-contrib
+* OpenJDK 7
+* Git *optional*
+* PostgreSQL 9.1 *optional*
+* MySQL 5+ *optional*
+* Your favourite text editor and / or IDE
+
+I use Sublime Text 2 and Eclipse, while the lead developer of Entando - Eugenio Santoboni - prefers Netbeans.
+
+## From the archetype comes life
+Here we go. Find yourself a comfortable spot in the filesystem, like:
+
+    mkdir ~/entando/ && cd ~/entando
+
+And create your new, barebones, portal bundled with the awesome Twitter Bootstrap:
+
+    mvn archetype:generate -Dfilter=entando
+
+If this is the first time you use Maven, first of all stop reading right now and go read an intro to Maven.
+
+Maven will ask you the good 'ole questions, to which you'll answer like:
+
+    Choose archetype:
+    1: remote -> org.entando.entando:entando-archetype-portal-bootstrap (Generic Portal Archetype for Entando: an agile, modern and user-centric open source Portal platform.)
+    2: remote -> org.entando.entando:entando-archetype-plugin-generic (Generic Plugin Archetype for Entando: an agile, modern and user-centric open source Portal platform.)
+    3: remote -> org.entando.entando:entando-archetype-portal-generic (Generic Portal Archetype for Entando: an agile, modern and user-centric open source Portal platform.)
+    Choose a number or apply filter (format: [groupId:]artifactId, case sensitive contains): :
+
+Then of course enter the root directory of `myportal`:
+
+    cd myportal
+
+Cool. Let's see if it worked:
+
+    mvn clean jetty:run
+
+Wait for Entando to boot up, initialize the embedded derby databases (more on databases later), and stuff. Then point your web browser to:
+
+    http://localhost:8080/myportal/
+
+You will see the placeholder home page, stating that **It Worked!**.
+
+So we are ready to move on to the next checkpoint; but first be sure to stop Jetty:
+
+    CTRL C
+
+## Decide and compose
+## Structure
+### Home sweet home (Alabama)
+### The other pages
+### Taking care of the Content Types
+### Searching
+## Dressing
+### Override at will
+...
+...
