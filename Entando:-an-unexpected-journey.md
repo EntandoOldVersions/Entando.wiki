@@ -94,7 +94,69 @@ If you're familiar with Entando, you already know how to configure Content Types
 
 Adding a Bundle to `myportal` is as simple as inserting an XML snippet at the very top of the `dependencies` section of the `pom.xml`.
 
-### Content Types
+Let me repeat this: you **have to** insert the XML snippets for Bundles **at the very top of the `dependencies` section**, and expecially **before any other `dependency` related to Entando**.
+
+Really.
+
+It's **mandatory**.
+
+### Contents
+Ok, so you thought about it and are almost sure that Generic Content won't be enough for `myportal` because - hey - everybody likes News!
+
+Open `pom.xml`, locate the very top of the `dependencies` section and insert this XML snippet:
+
+    <dependency>
+      <groupId>org.entando.entando.bundles.contents</groupId>
+      <artifactId>entando-content-news</artifactId>
+      <version>${entando.version}</version>
+      <type>war</type>
+    </dependency>
+    <dependency>
+      <groupId>org.entando.entando.bundles.contents</groupId>
+      <artifactId>entando-content-news</artifactId>
+      <version>${entando.version}</version>
+      <type>zip</type>
+      <classifier>misc</classifier>
+    </dependency>
+
+### Pages
+So far, the fresh generated `myportal` is ready to activate the awesome and flexible `entando-page-bootstrap-hero` which is loosely based on the famous *Hero Unit* example from Twitter Bootstrap.
+
+Sure enough, you could argue that another Page Model with default Showlets et al will be useful.
+
+So add the proper XML snippet to the `pom.xml`, maybe just near `entando-page-bootstrap-hero` for added order, like this:
+
+    <dependency>
+      <groupId>org.entando.entando.bundles.pages</groupId>
+      <artifactId>entando-page-bootstrap-hero</artifactId>
+      <version>${entando.version}</version>
+      <type>war</type>
+    </dependency>
+    <dependency>
+      <groupId>org.entando.entando.bundles.pages</groupId>
+      <artifactId>entando-page-bootstrap-hero</artifactId>
+      <version>${entando.version}</version>
+      <type>zip</type>
+      <classifier>misc</classifier>
+    </dependency>
+    <dependency>
+      <groupId>org.entando.entando.bundles.pages</groupId>
+      <artifactId>entando-page-2columns-left</artifactId>
+      <version>${entando.version}</version>
+      <type>war</type>
+    </dependency>
+    <dependency>
+      <groupId>org.entando.entando.bundles.pages</groupId>
+      <artifactId>entando-page-2columns-left</artifactId>
+      <version>${entando.version}</version>
+      <type>zip</type>
+      <classifier>misc</classifier>
+    </dependency>
+
+### Showlets and more
+Still with me?
+
+Fine, Showlet Bundles come as dependencies of Page Bundles so let's say we don't need any added Showlet nor Misc Bundle.
 
 
 ## Structure
