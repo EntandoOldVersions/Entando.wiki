@@ -52,6 +52,19 @@ Maven will ask you the good 'ole questions, to which you'll answer like:
     3: remote -> org.entando.entando:entando-archetype-portal-generic (Generic Portal Archetype for Entando: an agile, modern and user-centric open source Portal platform.)
     Choose a number or apply filter (format: [groupId:]artifactId, case sensitive contains): :
 
+    <Choose 1 or whatever number points to org.entando.entando:entando-archetype-portal-bootstrap>
+
+    Define value for property 'groupId': : com.mydomain
+    Define value for property 'artifactId': : myportal
+    Define value for property 'version': 1.0-SNAPSHOT:
+    Define value for property 'package': com.mydomain:
+    Confirm properties configuration:
+    groupId: com.mydomain
+    artifactId: myportal
+    version: 1.0-SNAPSHOT
+    package: com.mydomain
+    Y:
+
 Then of course enter the root directory of `myportal`:
 
     cd myportal
