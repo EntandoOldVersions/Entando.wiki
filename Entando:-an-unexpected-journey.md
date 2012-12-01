@@ -84,6 +84,19 @@ So we are ready to move on to the next checkpoint; but first be sure to stop Jet
     CTRL C
 
 ## Decide and compose
+`entando-archetype-portal-bootstrap` comes with a handy page bundle, some showlet bundles, and a content bundle (`entando-content-generic`).
+
+We'll see how to activate and use them in a minute, but before that it's now time to stop and think of what you need for the `myportal`.
+
+As you may - and should - already know, Entando sports a bunch of key concepts: Content Types, Page Models, Showlets, and so on.
+
+If you're familiar with Entando, you already know how to configure Content Types, manage Pages, put Showlets in place. Since version 4, using Bundles you can configure and customize your Entando based application even faster.
+
+Adding a Bundle to `myportal` is as simple as inserting an XML snippet at the very top of the `dependencies` section of the `pom.xml`.
+
+### Content Types
+
+
 ## Structure
 ### Home sweet home (Alabama)
 ### The other pages
