@@ -158,6 +158,21 @@ Still with me?
 
 Fine, Showlet Bundles come as dependencies of Page Bundles so let's say we don't need any added Showlet nor Misc Bundle.
 
+### Connecting the dots
+Time to finalize the work done so far, and activate the Bundles.
+
+1. start Entando:  
+```
+mvn clean jetty:run
+```
+2. open another terminal in the same directory and - guess what - activate the Bundles:  
+```
+ant restore-bundles
+```
+
+Well done! From now on, you will proceed using and customizing `myportal` until it's exactly how you want it.
+
+Ok, actually it will be exactly as *I* want it. But if everything goes as expected, at the end of this journey you will be able to get your own `myportal` up and running and get it how *you* want it *for real*.
 
 ## Structure
 ### Home sweet home (Alabama)
