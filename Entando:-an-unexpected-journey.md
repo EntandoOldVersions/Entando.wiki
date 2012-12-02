@@ -176,6 +176,23 @@ Ok, actually it will be exactly as *I* want it. But if everything goes as expect
 
 ## Structure
 ### Home sweet home (Alabama)
+First of all, sign in and go to the administration area.
+
+    username: admin
+    password: adminadmin
+  
+Proceed to the `Pages` section, select the `Home` from the page tree and then `Edit`.  
+Change the Page Model to one of the two coming from Bundles: `Bootstrap - Hero Unit`, check `Apply default Showlets`, and save.
+
+In another browser tab, go back to `http://localhost:8080/myportal` to see what's changed.
+
+But don't linger there too much because we are not yet done with the Home.
+
+Go back to the administration area, `Pages`, select `Home` again but this time choose `Configure`.
+
+See that fairly long table? It sports all the positions available in the current Page Model, and some of them are already filled with the Showlets you placed when you checked `Apply default Showlets`.
+
+
 ### The other pages
 ### Taking care of the Content Types
 ### Searching
