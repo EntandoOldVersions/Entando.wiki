@@ -1,7 +1,7 @@
 ![](Content%20Types%20mini-howto_html_4ff9d7b2.png)  
   
 
-# ontent types in Entando mini-howto
+# Content types in Entando mini-howto
 
 ***Definition and real world examples***
 
@@ -95,7 +95,7 @@ Creating Contents (Types) is fairly simple and can be accomplished with few clic
   
   
 
-[[img/zzz.png|align=center]]
+[[/img/zzz.png|align=center]]
   
 
   
