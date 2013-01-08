@@ -19,8 +19,11 @@ provide a complete list of the software prerequisites needed to setup the proper
 
 ### Target Audience
 
-This document is intended for **Java developers** who wish to setup a development environment or run an instance of the Entando Framework.  
-*Web designers* might still find the information here contained useful, but they are not required to change their development tool of choice.
+This document is intended for **Java developers** who wish to setup a development environment or run an instance of the Entando Framework; we take as reference two opensource mainstream IDE, Eclipse and Netbeans, but the same concepts apply to others IDEs too.
+
+_As a general concept developers are not required to change the development tools of choice_.
+
+**Web designers** might still find the information here contained useful.
 
 ### Prerequisites
 
