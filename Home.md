@@ -12,6 +12,6 @@ Here you should find some useful guides about the development cycle of a softwar
 
 ## General Documentation
 * [[Setup a Java development environment]]
-* The Entando model
+* [[The Entando model]]
 * Developers Guides
 * [[Mini-howtos]]
