@@ -75,7 +75,7 @@ Creating Contents (Types) is fairly simple and can be accomplished with few clic
 
 Clicking on the link **New Entity Type** the administrator accesses in the configuration page where all the aspects of the Content Type can be configured and then edited.
 
-It is worth noticing that Content Types are standard Entando Entities in
+It is worth noting that Content Types are standard Entando Entities in
 use by the Content Management System plugin, bundled with the Entando.
 
 The first thing the administrator is asked for are the three characters
@@ -84,17 +84,13 @@ code which uniquely identifies the Content Type, then the description.
 After that it is a matter of adding the Content Attributes available and
 configuring them as needed.
 
-  
-  
 
 The configuration page is shown in the picture below.
 
-![](Content%20Types%20mini-howto_html_m45382a86.png)  
-  
-  
 
-  
-  
+[[/img/content-type-mini-howto/2.png|align=center]]
+
+
 
 In the **Info** section the unique **key** is *CNG* and the
 **Description** is *Generic Content*.
