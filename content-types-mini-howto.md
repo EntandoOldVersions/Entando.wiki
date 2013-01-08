@@ -86,21 +86,16 @@ For further information about Contents and all the elements involved in their co
 
 ## How to create a new Content Type
 
-In this example we are going to create a Content Type for a generic
-portal content.
+In this example we are going to create a Content Type for a generic portal content.
 
-The designer, for instance, might decide to have a title, an abstract, a
-body which can contain HTML tags, two images and a variable list of
-attachments to download.
+The designer, for instance, might decide to have a title, an abstract, a body which can contain HTML tags, two images and a variable list of attachments to download.
 
-Creating Contents (Types) is fairly simple and can be accomplished with
-few clicks in the administration area. From the left menu → **Contents**
-→ **Content Types**.
+Creating Contents (Types) is fairly simple and can be accomplished with few clicks in the administration area. From the left menu → **Contents** → **Content Types**.
 
   
   
 
-[[images/content_type_mini_howto.files/Content_Types_mini-howto_html_m3799b981.png]]
+[[img/zzz.png|align=center]]
   
 
   
