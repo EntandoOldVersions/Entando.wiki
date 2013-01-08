@@ -7,12 +7,9 @@
 
 **Authors**
 
-Matteo Minnai \<m.minnail@entano.com\>   
-Software Developer – Entando srl
+Matteo Minnai \<m.minnail@entano.com\> Software Developer – Entando srl
 
-First draft
-
-v0.9 Nov 2012
+First draft v0.9 Nov 2012
 
   
   
