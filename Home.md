@@ -11,4 +11,4 @@ Here you should find some useful guides about the development cycle of a softwar
 * [[Entando in production: how to prepare a server, how to deploy your Entando based application|Entando in production: how to prepare a server, how to deploy your Entando based application]]
 
 ## General Documentation
-* Setup a Java development environment
+* [[Setup a Java development environment]]
