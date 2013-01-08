@@ -5,32 +5,13 @@
 
 ***Conceptual model of the Entando Platform***
 
-**Authors**
+## Introduction
 
-Matteo Minnai \<m.minnail@entano.com\>   
-Software Developer – Entando srl
-
-First draft
-
-v9.0 Nov 2012
-
-
-**Legal Notice**
-
-The Entando trademark and logo are registered trademarks of Entando,
-srl. All
-
-Rights Reserved.
-
-All other trademarks are the property of their respective owners.
-
-Introduction
-------------
 
 This document describes the conceptual model of Entando.
 
-Target Audience
----------------
+### Target Audience
+
 
 This document is intended for developers who wish to explore the
 capabilities of the Entando Platform.
@@ -87,12 +68,10 @@ capabilities of the Entando Platform.
 -->  
   
 
-Introduction to Entando
-=======================
+## Introduction to Entando
 
-Entando is an integrated open source enterprise portal platform and content management system. It has been proven in the most demanding public and private sector projects, which have high functional and legal
-requirements for accessibility, ease of use and mobility. Its agile, modern and user-centric platform is designed for building custom web portals quickly, which can be easily integrated with other systems and
-changed in line with end-user demands. It’s open source technology means that modules or entire portals can be shared and reused throughout organizations.
+
+Entando is an integrated open source enterprise portal platform and content management system. It has been proven in the most demanding public and private sector projects, which have high functional and legal requirements for accessibility, ease of use and mobility. Its agile, modern and user-centric platform is designed for building custom web portals quickly, which can be easily integrated with other systems and changed in line with end-user demands. It’s open source technology means that modules or entire portals can be shared and reused throughout organizations.
 
 This document briefly describes the elements that are the foundations of
 Entando platform:
@@ -110,14 +89,12 @@ Entando platform:
   
   
 
-Please note that some of the elements above belongs to the *core* of the platform – e.g. The Pages Tree – others are specific to the Content Management System which is a *plugin* (whose code is **jacms**) bundled
-with the platform. For the purpose of this document we will treat them organically without making distinctions between core and plugin elements.
+Please note that some of the elements above belongs to the *core* of the platform – e.g. The Pages Tree – others are specific to the Content Management System which is a *plugin* (whose code is **jacms**) bundled with the platform. For the purpose of this document we will treat them organically without making distinctions between core and plugin elements.
 
-Another important aspect to consider is that Entando makes an extensive use of XML to represent the vast majority of the elements of the list above: some of them need to be inserted manually in the database (for
-example the definition of Showlets and Page Models) other are created transparently from the administration interface (e.g. Contents and Content Types). In this document we give a definition of each of these elements and when possible their XML structure as found in the database.
+Another important aspect to consider is that Entando makes an extensive use of XML to represent the vast majority of the elements of the list above: some of them need to be inserted manually in the database (for example the definition of Showlets and Page Models) other are created transparently from the administration interface (e.g. Contents and Content Types). In this document we give a definition of each of these elements and when possible their XML structure as found in the database.
 
-Contents
-========
+## Contents
+
 
 In Entando a **Content** is a set of information built using the so-called **Content** **Attributes**: a Content Attribute carries a primitive information of a given type. The organization of Content Attributes results in a structure called **Content** **Type**.
 
@@ -131,8 +108,8 @@ several Content models.
   
   
 
-Content type
-------------
+### Content type
+
 
 The **Content Type** groups together all contents with a similar structure that use the same set of editing operations in the administration area and the same Content Model in the portal (or front-end).
 
@@ -203,8 +180,8 @@ contents differ only by the attributes defined in their types.
 
   
 
-Content Attributes
-------------------
+### Content Attributes
+
 
 A Content Attribute (from now on: attribute) is the basic information which form a content. Each attribute is identified, within the Content Type, by a unique name defined during configuration .
 
@@ -248,8 +225,8 @@ The *searchable =* [ true | false ] attribute will result in the value of the at
 
 Attributes can be subdivided in several ways depending on the characteristic of interest: they can be **simple** and **composite** or **basic** and **complex**: their description in detail is beyond the scope of the present document; for more information please consult the document Attributes Types for Contents.
 
-Content Models
---------------
+### Content Models
+
 
 Entando has a formatting engine based on models used to present the content (or part of it) to users: in other words, given a Content (Type!) there is a Content Model for each way it can be presented to the web.
 
@@ -271,42 +248,45 @@ will be fully displayed: in this case a possible Content Model would be
 the following:
 
   
-```jsp
-    <div class="news-2">
-      <h2>$content.Title.text</h2>
+```
+<div class="news-2">
+  <h2>$content.Title.text</h2>
 
-      #if ( $content.Image1.getImagePath("3")!="" )
-      <img src="$content.Image1.getImagePath("3")" alt="$content.Image1.text" />
-      #end
+	#if ( $content.Image1.getImagePath("3")!="" )
+	<img src="$content.Image1.getImagePath(" 3 alt="$content.Image1.text" />
+	#end
 
-      $content.Body.text
+	$content.Body.text
 
-      #if ( $content.Image2.getImagePath("2")!="" )
-      <img src="$content.Image2.getImagePath("2")" alt="$content.Image2.text" />
-      #end
+	#if ( $content.Image2.getImagePath("2")!="" )
+	<img src="$content.Image2.getImagePath(" 2 alt="$content.Image2.text" />
+	#end
 
-      #if ($content.Attach.size()>0)
-      <h3>$i18n.getLabel("ATTACHMENTS")</h3>
-      <ul>
-        #foreach ($item in $content.Attach )
-        <li><a href="$item.attachPath">$item.text</a></li>
-        #end
-      </ul>
-      #end
-      #if ($content.Links.size()>0)
-      <h3>$i18n.getLabel("LINKS")</h3>
-      <ul>
-        #foreach ($item in $content.Links)
-        <li><a href="$item.destination">$item.text</a></li>
-        #end
-      </ul>
-      #end
-    </div>
+	#if ($content.Attach.size()>0)
+	<h3>$i18n.getLabel("ATTACHMENTS")</h3>
+	<ul>
+		#foreach ($item in $content.Attach )
+		<li>
+			<a href="$item.attachPath">$item.text</a>
+		</li>
+		#end
+	</ul>
+	#end
+	#if ($content.Links.size()>0)
+	<h3>$i18n.getLabel("LINKS")</h3>
+	<ul>
+		#foreach ($item in $content.Links)
+		<li>
+			<a href="$item.destination">$item.text</a>
+		</li>
+		#end
+	</ul>
+	#end
+</div>
 ```
   
 
-Pages
-=====
+## Pages
 
 The page in Entando is like a blank sheet, uniquely defined by its code and title. Pages are arranged hierarchically in a tree, with no exceptions.
 
@@ -320,8 +300,8 @@ Pages in Entando consist of three main elements:
 
 In other words a *Page = Model + Property + Showlet Configuration*
 
-Page models
------------
+### Page models
+
 
 The Page Model defines a characterization for the pages. Within an Entando Portal you can configure multiple page models.
 
@@ -331,8 +311,8 @@ Each page has a single model associated; the Model is characterized by two eleme
 
 • **Decoration**: the look and feel of the page
 
-Showlet
--------
+### Showlet
+
 
 Entando is a system that operates on a centralized set of services through components called Showlets.
 
@@ -346,8 +326,8 @@ Showlets in Entando are similar to the portlet (JSR 168 standard), but are simpl
 
 *Showlet = JSP model + Logic + Configuration .*
 
-Resources
-=========
+## Resources
+
 
 Resources usually corresponds to information on file, which you can attach to content. Resources can be of different types (eg images, documents, etc.). Each type of resource provides a repository and tools to manage it. A resource, in general, includes several files (eg the same image in different sizes, or a document in several languages) and also support attributes (eg file name, extension, etc..).
 
@@ -355,9 +335,9 @@ A resource is a set of objects on file that form a logical unit. The different f
 
 The concept of "multiple files for the same resource" is reserved for the following cases:
 
-• the end user is allowed to access a single resource-file per time;
+ 1. the end user is allowed to access a single resource-file per time;
 
-• the context defines which resource-file have to be used.
+ 2. the context defines which resource-file have to be used.
 
 Resources types:
 
@@ -410,8 +390,7 @@ following:
     </resource> 
 ```
 
-Categories
-==========
+## Categories
 
 With categories the administrator can classify arbitrarily information; this classification is useful to present aggregates of information to the final users.
 
@@ -421,32 +400,30 @@ Every Category is inserted in a hierarchical structure organized in a tree, name
 
 The ability to group together similar information by argument, makes possible to enlarge the concept of archive by creating sets of selected information.
 
-Categorized contents
---------------------
+### Categorized contents
+
 
 The most common use of the categories is to prepare Contents for automatic publishing: the Contents are automatically grouped by category and then shown in the portal pages.
 
 A real use case is represented by a portal page that presents to the users all the Contents whose topic is "Sport". First a category "Sport" must be created if not available in the category tree; then you must associate the category to the target Contents. Finally you have to publish the Showlet configured to show all the contents whose topic is "Sport". The list is automatically refreshed whenever a new Content is labeled with the "Sport" category.
 
-Categorized resources
----------------------
+### Categorized resources
+
 
 As for contents, Resources can be grouped with the Categories . This is handy when the number of Resources grows (and so the Categories Tree): in the Resource archive is possible to search by categories to restrict the number of the results found.
 
-User management
-===============
+## User management
+
 
 The access to information and the ability to use services and perform operations are mediated by the **Permissions**, the **Roles** and the **Groups** associated to the current user.
 
-Users
------
+### Users
 
 A User in Entando represents an entity which has the ability to perform operations and access to the information.
 
 The actions allowed to a certain user are given by the combination of the Roles and Groups.
 
-Permissions
------------
+### Permissions
 
 A *Permission* represents the authorization to perform a certain action in the portal.
 
@@ -460,8 +437,8 @@ Each Permission may appear in several Roles and new ones can be further added wh
 
 Single Permissions cannot be directly assigned to the users, but must be grouped in a Role.
 
-Roles
------
+### Roles
+
 
 A *Role* is a set of Permissions. You can associate several Roles to a User using the CMS administration interface.
 
@@ -469,8 +446,7 @@ Mixing together Permissions and Roles it is possible to finely tune the accesses
 
 Like for Permissions, the Roles are mutually independent and cannot be hierarchically arranged.
 
-Groups
-------
+### Groups
 
 A *Group* is a container of Users.
 
@@ -480,8 +456,8 @@ Users may belong to several Groups; the access to the functionalities is perform
 
 Groups play a prominent role in the Content Redaction and in the *Pages Tree*.
 
-Plugin
-======
+## Plugin
+
 
 A plugin is is a module that adds new functionalities to Entando. The application services are implemented as Plugins; the CMS itself is a plugin!
 
@@ -495,12 +471,12 @@ Several Plugins may be installed in Entando; the way they interact is explained 
 
 Plugins allow a faster development of new functionalities of the system; furthermore they are integrated seamlessly with the underlying system.
 
-PurePlugin
-----------
+### PurePlugin
+
 
 The plugin introducing new functionalities without affecting in any manner the existing core functionalities are said to be *pure*: they are commonly called PurePlugin.
 
-Modifications
--------------
+### Modifications
+
 
 The Plugins that extend or modify the existing core functionalities are defined Modification .
