@@ -94,7 +94,7 @@ Creating Contents (Types) is fairly simple and can be accomplished with few clic
 
   
   
-
+![](/img/z.png) 
 [[/img/z.jpg|align=center]]
   
 
