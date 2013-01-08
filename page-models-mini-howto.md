@@ -422,7 +422,7 @@ Once again. The menu placed in Column 1, Box 1 (frame \#2) has been configured t
 		<link rel="stylesheet" type="text/css"
 			href="<wp:cssURL />pagemodels/general.css"/>
       <wp:outputHeadInfo type="CSS">
-			  <link rel="stylesheet" type="text/css" href="<wp:cssURL /><wp:printHeadInfo />"
+			  <link rel="stylesheet" type="text/css" href="<wp:cssURL /><wp:printHeadInfo />"/>
 			</wp:outputHeadInfo>
 	</head>
 	<body>
