@@ -1,15 +1,7 @@
 # Development Environment Prerequisites
 
 
-## Software needed to run and develop the Entando Framework 
-Authors Matteo Minnai <m.minnail@entando.com>
-Software Developer – Entando srl First draft V0.9 Jan 3, 2013
-
-### Legal Notice
-
-The Entando trademark and logo are registered trademarks of Entando, srl. All Rights Reserved.
-<br>All other trademarks are the property of their
-respective owners.
+## Software needed to run and develop the Entando Framework
 
 ### Introduction
 
