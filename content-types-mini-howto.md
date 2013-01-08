@@ -93,7 +93,7 @@ The designer, for instance, might decide to have a title, an abstract, a body wh
 Creating Contents (Types) is fairly simple and can be accomplished with few clicks in the administration area. From the left menu → **Contents** → **Content Types**.
 
   
-  
+![Mukko](img/z.png)
 [[/z.jpg|align=center]]
   
 
