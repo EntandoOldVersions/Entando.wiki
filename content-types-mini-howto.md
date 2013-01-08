@@ -113,14 +113,14 @@ available is beyond the scope of the current document: we are going to
 show only the configuration of the Title, which is a Text attribute. The
 remaining attributes are configured in a similar way.
 
-![](Content%20Types%20mini-howto_html_798e704f.png)  
-  
-  
+
+
+[[/img/content-type-mini-howto/3.png|align=center]]
 
   
   
 
-![](Content%20Types%20mini-howto_html_m61b98af9.jpg)  
+[[/img/content-type-mini-howto/4.png|align=center]]
   
   
 
