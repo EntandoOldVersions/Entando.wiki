@@ -5,4 +5,4 @@ In this page developers will find useful information, concepts and real life exa
 * [[Showlets-mini-howto]]
 * Content Types mini-howto
 * Content Models mini-howto
-* Page Models mini-howto
+* [[Page Models mini-howto]]
