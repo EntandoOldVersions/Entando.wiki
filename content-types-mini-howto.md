@@ -95,15 +95,13 @@ Creating Contents (Types) is fairly simple and can be accomplished with few clic
   
   
 
-[[/img/zzz.png|align=center]]
+[[/Entando/img/zzz.png|align=center]]
   
 
   
   
 
-Clicking on the link **New Entity Type** the administrator accesses in
-the configuration page where all the aspects of the Content Type can be
-configured and then edited.
+Clicking on the link **New Entity Type** the administrator accesses in the configuration page where all the aspects of the Content Type can be configured and then edited.
 
 It is worth noticing that Content Types are standard Entando Entities in
 use by the Content Management System plugin, bundled with the Entando.
