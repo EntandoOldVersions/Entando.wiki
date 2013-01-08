@@ -100,10 +100,8 @@ few clicks in the administration area. From the left menu → **Contents**
   
   
 
-[[content_type_mini_howto.files/Content%20Types%20mini-howto_html_m3799b981.png]]
+[[content_type_mini_howto.files/Content_Types_mini-howto_html_m3799b981.png]]
   
-
-content_type_mini_howto.files/Content%20Types%20mini-howto_html_m3799b981.png
 
   
   
