@@ -92,13 +92,9 @@ The designer, for instance, might decide to have a title, an abstract, a body wh
 
 Creating Contents (Types) is fairly simple and can be accomplished with few clicks in the administration area. From the left menu → **Contents** → **Content Types**.
 
-  
-![Mukko](img/zzz.png)
-[[/z.jpg|align=center]]
-  
 
-  
-  
+[[/img/z.jpg|align=center]]
+
 
 Clicking on the link **New Entity Type** the administrator accesses in the configuration page where all the aspects of the Content Type can be configured and then edited.
 
