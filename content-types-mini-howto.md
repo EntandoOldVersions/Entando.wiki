@@ -95,7 +95,7 @@ Creating Contents (Types) is fairly simple and can be accomplished with few clic
   
   
 
-[[/Entando/img/zzz.png|align=center]]
+[[/img/z.jpg|align=center]]
   
 
   
