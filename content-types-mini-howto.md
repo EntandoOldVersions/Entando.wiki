@@ -5,29 +5,6 @@
 
 ***Definition and real world examples***
 
-**Authors**
-
-Matteo Minnai \<m.minnail@entano.com\>   
-Software Developer – Entando srl
-
-First draft
-
-V0.9 Nov 2012
-
-  
-  
-
-**Legal Notice**
-
-  
-
-The Entando trademark and logo are registered trademarks of Entando,
-srl. All
-
-Rights Reserved.
-
-All other trademarks are the property of their respective owners.
-
 ## Introduction
 
 The purpose of this document is to provide a description of the Content Type, how they are represented and used in an Entando Portal
@@ -93,7 +70,7 @@ The designer, for instance, might decide to have a title, an abstract, a body wh
 Creating Contents (Types) is fairly simple and can be accomplished with few clicks in the administration area. From the left menu → **Contents** → **Content Types**.
 
 
-[[/img/z.jpg|align=center]]
+[[/img/content-type-mini-howto/1.jpg|align=center]]
 
 
 Clicking on the link **New Entity Type** the administrator accesses in the configuration page where all the aspects of the Content Type can be configured and then edited.
