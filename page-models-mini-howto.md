@@ -293,8 +293,7 @@ But the configuration alone would be nothing without the associated markup page 
 		<link rel="stylesheet" type="text/css" href="<wp:cssURL />myportal.css" />
 		<link rel="stylesheet" type="text/css"
 			href="<wp:cssURL />pagemodels/general.css
-<wp:outputHeadInfo type="
-			CSS ">
+<wp:outputHeadInfo type="CSS ">
 			<link rel="stylesheet" type="text/css" href="<wp:cssURL /><wp:printHeadInfo />"
 
 			</wp:outputHeadInfo>
