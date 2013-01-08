@@ -120,7 +120,7 @@ remaining attributes are configured in a similar way.
   
   
 
-[[/img/content-type-mini-howto/4.png|align=center]]
+[[/img/content-type-mini-howto/4.jpg|align=center]]
   
   
 
@@ -147,13 +147,8 @@ The Text attribute requires no additional configuration step, so the
 administrator returns to the summary page, were the actual status is
 shown:
 
-  
-  
 
-  
-  
-
-  
+[[/img/content-type-mini-howto/5.png|align=center]]
   
 
 To complete the Generic content setup just add an attribute *Abstract*
@@ -166,36 +161,31 @@ Please remember that the new Content Type will be saved only when the
 Save button is pressed; leaving the configuration without saving will
 lead to the loss of the Content Type.
 
-  
-  
 
-  
-  
-
-  
-  
-
-Content Type representation
+## Content Type representation
 
 The content created in the previous chapter above will have a XML
 representation similar to the following:
 
-    <contenttype typecode="CNG" typedescr="Generic Content" viewpage="contentview" listmodel="11"
-        defaultmodel="1"> 
-      <attributes> 
-        <attribute name="Title" attributetype="Text" indexingtype="text" searcheable="true"   
-            required="true" /> 
-         <attribute name="Abstract" attributetype="Longtext" indexingtype="text" /> 
-         <attribute name="Body" attributetype="Hypertext" indexingtype="text" /> 
-         <attribute name="Image_1" attributetype="Image" /> 
-         <attribute name="Image_2" attributetype="Image" /> 
-         <list name="Links" attributetype="Monolist" nestedtype="Link" /> 
-         <list name="Attach" attributetype="Monolist" nestedtype="Attach" /> 
-      </attributes> 
-    </contenttype> 
+```xml
 
-  
-  
+<contenttype typecode="CNG" typedescr="Generic Content"
+  viewpage="contentview" listmodel="11" defaultmodel="1">
+	<attributes>
+		<attribute name="Title" attributetype="Text" indexingtype="text"
+			searcheable="true" required="true" />
+		<attribute name="Abstract" attributetype="Longtext"
+			indexingtype="text" />
+		<attribute name="Body" attributetype="Hypertext"
+			indexingtype="text" />
+		<attribute name="Image_1" attributetype="Image" />
+		<attribute name="Image_2" attributetype="Image" />
+		<list name="Links" attributetype="Monolist" nestedtype="Link" />
+		<list name="Attach" attributetype="Monolist" nestedtype="Attach" />
+	</attributes>
+</contenttype> 
+```
+
 
 Let's say this content is a content of a portal called myportal: the XML
 above will be found in the database **myportalPort**, table
@@ -203,35 +193,26 @@ above will be found in the database **myportalPort**, table
 
 For each content we define:
 
--   *typecode*: a unique code that distinguishes the Content Type; it
-    must be composed by 3 alphanumeric characters. In the example *CNG*.
+-   *typecode*: a unique code that distinguishes the Content Type; it must be composed by 3 alphanumeric characters. In the example *CNG*.
 
--   typedescr: a brief description that will appear during the creation
-    of the Content in the Administration area. In the example *Generic
-    Content*.
+-   typedescr: a brief description that will appear during the creation of the Content in the Administration area. In the example *Generic Content*.
 
--   viewpage: the code of the page prepared to display the complete
-    content. This is also the default page for the so called on-the-fly
-    publication. In the example *contentview*.
+-   viewpage: the code of the page prepared to display the complete content. This is also the default page for the so called on-the-fly publication. In the example *contentview*.
 
--   listmodel: code of the Content Model used to display the content as
-    an item in a list. In the example *11*.
+-   listmodel: code of the Content Model used to display the content as an item in a list. In the example *11*.
 
 -   defaultmodel: code of the default Content Model. In the example *1*.
 
--   a list of Attributes: the comprehensive list of the attributes which
-    form the Content Type. In the example *Title, Abstract, Body* etc.
+-   a list of Attributes: the comprehensive list of the attributes which form the Content Type. In the example *Title, Abstract, Body* etc.
 
-  
-  
 
 For more information on Attributes please consult the document
 **Attributes Types For Contents**.
 
-**Real life Examples**
-======================
+## **Real life Examples**
 
-****In this chapter we are going to show a number of existing Content
+
+In this chapter we are going to show a number of existing Content
 Types: the **generic** Content Type (shown in the previous chapter), the
 **news** Content Type and the **event** Content Type are commonly used
 across different types of portals.
@@ -239,9 +220,10 @@ across different types of portals.
 We are going to show the XML resulting from the configuration in the
 administration area.
 
-News
-----
+### News
 
+
+```xml
     <contenttype typecode="NEW" typedescr="News" viewpage="newsview" listmodel="21"
         defaultmodel="2"> 
       <attributes> 
@@ -254,34 +236,38 @@ News
         <list name="Links" attributetype="Monolist" nestedtype="Link" /> 
         <list name="Attachs" attributetype="Monolist" nestedtype="Attach" /> 
       </attributes> 
-    </contenttype> 
+    </contenttype>
+```
 
-  
-  
 
 This Content Type, NEW, has the following fields: *Date*, *Title*,
 *Abstract*, *Text*, *Image*, a list of references (*Links*) and a list
 of attachments (*Attach*): this kind of content is used to publish news
 in the portal; a fundamental attribute is the Date attribute.
 
-Event
------
+### Event
 
-    <contenttype typecode="EVN" typedescr="Event" viewpage="eventview" listmodel="31" 
-        defaultmodel="3"> 
-      <attributes> 
-        <attribute name="dateStart" attributetype="Date"searcheable="true" required="true" /> 
-        <attribute name="dateEnd" attributetype="Date" searcheable="true" required="true" /> 
-        <attribute name="Subject" attributetype="Text" indexingtype="text" searcheable="true" 
-          required="true" /> 
-        <attribute name="Abstract" attributetype="Longtext" indexingtype="text" /> 
-        <attribute name="Descr" attributetype="Hypertext" 
-          indexingtype="text" /> 
-        <attribute name="Image" attributetype="Image" /> 
-        <list name="Links" attributetype="Monolist" nestedtype="Link" /> 
-        <list name="Attach" attributetype="Monolist" nestedtype="Attach" /> 
-      </attributes> 
-    </contenttype>
+
+```xml
+<contenttype typecode="EVN" typedescr="Event" viewpage="eventview"
+  listmodel="31" defaultmodel="3">
+	<attributes>
+		<attribute name="dateStart" attributetype="Date"
+			searcheable="true" required="true" />
+		<attribute name="dateEnd" attributetype="Date" searcheable="true"
+			required="true" />
+		<attribute name="Subject" attributetype="Text" indexingtype="text"
+			searcheable="true" required="true" />
+		<attribute name="Abstract" attributetype="Longtext"
+			indexingtype="text" />
+		<attribute name="Descr" attributetype="Hypertext"
+			indexingtype="text" />
+		<attribute name="Image" attributetype="Image" />
+		<list name="Links" attributetype="Monolist" nestedtype="Link" />
+		<list name="Attach" attributetype="Monolist" nestedtype="Attach" />
+	</attributes>
+</contenttype>
+```
 
 In the example above the Event Content Type contains a start date
 (*dateStart*), an end date (*dateEnd*), *Subject*, an *Abstract*, a
@@ -289,83 +275,90 @@ description (*Descr*), an *Image*, a list of references (*Link*) and a
 list of attachments (*Attach*). This Content Type is used to publish
 events which have an initial date and a final date explicitly defined.
 
-**Noticeable Content Types**
-============================
+## Noticeable Content Types
 
-****Some Contents Types are special in that they are used together with
+Some Contents Types are special in that they are used together with
 a particular plugin or are suitable only for some portal types.
 
 Please remember that all those examples come from real working portals
 but they are just a possible solution to common requests; you can
 address them in ways different than those shown here.
 
-Photo gallery Image
--------------------
+### Photo gallery Image
 
-    <contenttype typecode="SIM" typedescr="Image summary" viewpage="photogalleryview"
-        listmodel="41" defaultmodel="4"> 
-      <attributes> 
-        <attribute name="Image" attributetype="Image" required="true" /> 
-        <attribute name="Caption" attributetype="Text" searcheable="true" required="true" /> 
-        <attribute name="Detail" attributetype="Hypertext" searcheable="true" /> 
-      </attributes> 
-    </contenttype>
 
-  
-  
+```xml
+<contenttype typecode="SIM" typedescr="Image summary"
+  viewpage="photogalleryview" listmodel="41" defaultmodel="4">
+	<attributes>
+		<attribute name="Image" attributetype="Image" required="true" />
+		<attribute name="Caption" attributetype="Text" searcheable="true"
+			required="true" />
+		<attribute name="Detail" attributetype="Hypertext"
+			searcheable="true" />
+	</attributes>
+</contenttype>
+```
+
 
 This content type is commonly used with the photo gallery plugin (whose
 code is *jpphotogallery*): each image presented in the portal has a
 content type with an *Image* and a *Caption* and a *Detail*ed
 description.
 
-Download card
--------------
+### Download card
 
-    <contenttype typecode="SDL" typedescr="Download Card" viewpage="dlview" listmodel="51" 
-        defaultmodel="5"> 
-      <attributes> 
-        <attribute name="Oggetto" attributetype="Text" indexingtype="text" searcheable="true" 
-          required="true" /> 
-        <attribute name="Date" attributetype="Date" searcheable="true"
-          required="true" /> 
-        <attribute name="Abstract" attributetype="Hypertext" indexingtype="text" 
-          required="true" /> 
-        <attribute name="Descr" attributetype="Hypertext" indexingtype="text" /> 
-        <attribute name="Image" attributetype="Image" /> 
-        <attribute name="File" attributetype="Attach" required="true" /> 
-        <list name="Links" attributetype="Monolist" nestedtype="Link" /> 
-      </attributes> 
-    </contenttype>
 
-  
-  
+```xml
+<contenttype typecode="SDL" typedescr="Download Card"
+  viewpage="dlview" listmodel="51" defaultmodel="5">
+	<attributes>
+		<attribute name="Oggetto" attributetype="Text" indexingtype="text"
+			searcheable="true" required="true" />
+		<attribute name="Date" attributetype="Date" searcheable="true"
+			required="true" />
+		<attribute name="Abstract" attributetype="Hypertext"
+			indexingtype="text" required="true" />
+		<attribute name="Descr" attributetype="Hypertext"
+			indexingtype="text" />
+		<attribute name="Image" attributetype="Image" />
+		<attribute name="File" attributetype="Attach" required="true" />
+		<list name="Links" attributetype="Monolist" nestedtype="Link" />
+	</attributes>
+</contenttype>
+```
 
 The following Content Type is suitable for a downloadable resource in
 the portal for example Documents of a public administration or packages
 for a software release. All attributes retain the same meaning of the
 previous examples.
 
-**Specialized Content Types**
-=============================
+## Specialized Content Types
 
-****Attributes can be combined to store and carry any information; the
+
+Attributes can be combined to store and carry any information; the
 following example shows a Content Type aimed at profiling users for an
 address book. As always, there might be other ways to accomplish the
 same task, this is just an example taken from an actual portal.
 
-    <contenttype typecode="VEL" typedescr="Voce Elenco Telefonico" 
-        viewpage="contactview" listmodel="61" defaultmodel="6"> 
-      <attributes> 
-        <attribute name="Role" attributetype="Text" indexingtype="text" searcheable="true" /> 
-        <attribute name="Surname" attributetype="Text" indexingtype="text" searcheable="true" /> 
-        <attribute name="Name" attributetype="Text" indexingtype="text" /> 
-        <attribute name="Picture" attributetype="Image" /> 
-        <attribute name="eMail" attributetype="Text" indexingtype="text" /> 
-        <attribute name="Tel" attributetype="Text" indexingtype="text" /> 
-        <attribute name="Mobile" attributetype="Text" indexingtype="text" /> 
-        <attribute name="privMobile" attributetype="Text" indexingtype="text" /> 
-        <attribute name="Fax" attributetype="Text" indexingtype="text" /> 
-        <attribute name="privFax" attributetype="Text" indexingtype="text" /> 
-      </attributes> 
-    </contenttype>
+```xml
+<contenttype typecode="VEL" typedescr="Voce Elenco Telefonico"
+  viewpage="contactview" listmodel="61" defaultmodel="6">
+	<attributes>
+		<attribute name="Role" attributetype="Text" indexingtype="text"
+			searcheable="true" />
+		<attribute name="Surname" attributetype="Text" indexingtype="text"
+			searcheable="true" />
+		<attribute name="Name" attributetype="Text" indexingtype="text" />
+		<attribute name="Picture" attributetype="Image" />
+		<attribute name="eMail" attributetype="Text" indexingtype="text" />
+		<attribute name="Tel" attributetype="Text" indexingtype="text" />
+		<attribute name="Mobile" attributetype="Text" indexingtype="text" />
+		<attribute name="privMobile" attributetype="Text"
+			indexingtype="text" />
+		<attribute name="Fax" attributetype="Text" indexingtype="text" />
+		<attribute name="privFax" attributetype="Text" indexingtype="text" />
+	</attributes>
+</contenttype>
+```
+ 
