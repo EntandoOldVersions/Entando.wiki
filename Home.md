@@ -9,3 +9,6 @@ Here you should find some useful guides about the development cycle of a softwar
 * [[How to start a brand new Plugin|How to start a brand new Plugin]]
 * [[Checks performed before the release of a new version|Checks performed before the release of a new version]]
 * [[Entando in production: how to prepare a server, how to deploy your Entando based application|Entando in production: how to prepare a server, how to deploy your Entando based application]]
+
+## General Documentation
+* Setup a Java development environment
