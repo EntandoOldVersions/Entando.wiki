@@ -280,7 +280,6 @@ But the configuration alone would be nothing without the associated markup page 
 #### Markup
 
 ```xml
-
 <%@ taglib prefix="wp" uri="aps-core.tld"%>
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN"
@@ -292,10 +291,8 @@ But the configuration alone would be nothing without the associated markup page 
 			<wp:currentPage param="title" />
 		</title>
 		<link rel="stylesheet" type="text/css" href="<wp:cssURL />myportal.css" />
-		<link rel="stylesheet" type="text/css"
-			href="<wp:cssURL />pagemodels/general.css”/>
-<wp:outputHeadInfo type="
-			CSS ">
+		<link rel="stylesheet" type="text/css" href="<wp:cssURL />pagemodels/general.css” />
+		<wp:outputHeadInfo type="CSS">
 			<link rel="stylesheet" type="text/css" href="<wp:cssURL /><wp:printHeadInfo />" />
 		</wp:outputHeadInfo>
 	</head>
