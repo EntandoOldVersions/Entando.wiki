@@ -5,36 +5,17 @@
 
 ***How to configure Page Models with some real-life examples***
 
-**Authors**
 
-Matteo Minnai \<m.minnail@entano.com\> Software Developer – Entando srl
-
-First draft V 0.9 Nov 2012
-
-  
-  
-
-**Legal Notice**
-
-  
-
-The Entando trademark and logo are registered trademarks of Entando,
-srl. All
-
-Rights Reserved.
-
-All other trademarks are the property of their respective owners.
-
-### Introduction
+## Introduction
 
 
-This document is for those who are preparing to develop a new portal
+This howto is for those who are preparing to develop a new portal
 using the Entando Platform.
 
 ### Target Audience
 
 
-This document is intended for both developers and experts in graphical
+The present document is intended for both developers and experts in graphical
 interfaces for the Web.
 
 ### Prerequisites
@@ -83,7 +64,7 @@ In order to take the maximum advantage of the present document, it is necessary 
 ## What is a Page Model?
 
 
-A Page Model is a summary of the characteristics of a Page: every page in the Entando framework has a model associated with it which let administrators to configure the properties of the page and to deploy
+A Page Model is a summary of the characteristics of a Page: every page in the Entando framework has a model associated with it which lets administrators to configure the properties of the page and to deploy
 Showlets into it.
 
 Pages have two souls: the **XML** and the **Markup**. The XML configuration specifies the positions – or **frames** – where Showlets can be placed, while the Markup defines the graphical aspect.
