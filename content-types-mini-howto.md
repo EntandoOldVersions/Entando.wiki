@@ -1,13 +1,13 @@
 ![](Content%20Types%20mini-howto_html_4ff9d7b2.png)  
   
 
-# Content types in Entando mini-howto
+# Content Types in Entando mini-howto
 
 ***Definition and real world examples***
 
 ## Introduction
 
-The purpose of this document is to provide a description of the Content Type, how they are represented and used in an Entando Portal
+The purpose of this document is to provide a description of Content Types, how they are represented and used in an Entando Portal.
 
 ### Target Audience
 
