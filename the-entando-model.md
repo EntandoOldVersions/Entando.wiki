@@ -253,13 +253,13 @@ the following:
   <h2>$content.Title.text</h2>
 
 	#if ( $content.Image1.getImagePath("3")!="" )
-	<img src="$content.Image1.getImagePath(" 3 alt="$content.Image1.text" />
+	<img src="$content.Image1.getImagePath("3")" alt="$content.Image1.text" />
 	#end
 
 	$content.Body.text
 
 	#if ( $content.Image2.getImagePath("2")!="" )
-	<img src="$content.Image2.getImagePath(" 2 alt="$content.Image2.text" />
+	<img src="$content.Image2.getImagePath("2")" alt="$content.Image2.text" />
 	#end
 
 	#if ($content.Attach.size()>0)
