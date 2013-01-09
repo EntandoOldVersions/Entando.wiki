@@ -241,9 +241,8 @@ administration area.
 
 
 This Content Type, NEW, has the following fields: *Date*, *Title*,
-*Abstract*, *Text*, *Image*, a list of references \(
-( _Links_ ) and a list
-of attachments ( _Attach_ ): this kind of content is used to publish news
+*Abstract*, *Text*, *Image*, a list of references ( __Links__ ) and a list
+of attachments ( __Attach__ ): this kind of content is used to publish news
 in the portal; a fundamental attribute is the Date attribute.
 
 ### Event
@@ -271,9 +270,9 @@ in the portal; a fundamental attribute is the Date attribute.
 ```
 
 In the example above the Event Content Type contains a start date
-(*dateStart*), an end date (*dateEnd*), *Subject*, an *Abstract*, a
-description (*Descr*), an *Image*, a list of references (*Link*) and a
-list of attachments (Attach*). This Content Type is used to publish
+( _dateStart_ ), an end date ( _dateEnd_ ), *Subject*, an *Abstract*, a
+description ( _Descr_ ), an *Image*, a list of references ( _Link_ ) and a
+list of attachments ( _Attach_ ). This Content Type is used to publish
 events which have an initial date and a final date explicitly defined.
 
 ## Noticeable Content Types
@@ -303,7 +302,7 @@ address them in ways different than those shown here.
 
 
 This content type is commonly used with the photo gallery plugin (whose
-code is *jpphotogallery*): each image presented in the portal has a
+code is *jpphotogallery* ): each image presented in the portal has a
 content type with an *Image* and a *Caption* and a *Detail*ed
 description.
 
