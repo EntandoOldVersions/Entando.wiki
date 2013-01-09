@@ -295,9 +295,9 @@ the next step is to transform this output into valid HTML:
 <div class="generic">
   <h3>$content.Title.text</h3>
 	$content.Body.text
-	<img src="$content.Image_1.imagePath(" 1 alt="$content.Image_1.text" />
+	<img src="$content.Image_1.imagePath("1") alt="$content.Image_1.text" />
 	<br />
-	<img src="$content.Image_2.imagePath(" 1 alt="$content.Image_2.text" />
+	<img src="$content.Image_2.imagePath("1") alt="$content.Image_2.text" />
 	<h4>Link</h4>
 	<ul>
 		#foreach ($link in $content.Links)
@@ -320,8 +320,8 @@ the next step is to transform this output into valid HTML:
 ### Handling non-mandatory attributes
 
 In the configuration of the Content Type above no attributes
-were declared mandatory.
-To check if an attribute holds a valid value we can use the Velocity
+were declared mandatory.  
+To check if an attribute holds a valid value we can use the **Velocity**
 syntax:
 
 ```
@@ -331,11 +331,11 @@ syntax:
 	$content.Body.text
 	#end
 	#if ($content.Image_1.imagePath("1") != "")
-	  <img src="$content.Image_1.imagePath(" 1 alt="$content.Image_1.text" />
+	  <img src="$content.Image_1.imagePath("1")" alt="$content.Image_1.text" />
 	<br />
 	#end
 	#if ($content.Image_1.imagePath("2") != "")
-	  <img src="$content.Image_2.imagePath(" 1 alt="$content.Image_2.text" />
+	  <img src="$content.Image_2.imagePath("1")" alt="$content.Image_2.text" />
 	#end
 	#if ($content.Links && $content.Links.size() > 0)
 	<h4>Links</h4>
@@ -393,7 +393,6 @@ Given the News Content Type defined as follows:
 	</attributes>
 </contenttype>
 ```
-  
 
 ### Complete model
 
@@ -414,15 +413,21 @@ administration area with the following values:
   $content.Body.text
   </div>
   ```
+
+
 ### Model for list
 
-    <p>     
-       <a href="$content.contentLink">$content.Title.text &ndash; $content.Date.shortDate</a>
-            #if ($content.Abstract.text != "")
-                    <br />$content.Abstract.text
-            #end
-    </p>
-
+```
+<p>
+  <a href="$content.contentLink">$content.Title.text &ndash;
+		$content.Date.shortDate
+	</a>
+	#if ($content.Abstract.text != "")
+		<br />
+		$content.Abstract.text
+	#end
+</p>
+```
   
   
 
