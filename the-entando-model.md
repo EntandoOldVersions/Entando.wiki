@@ -5,16 +5,9 @@
 
 ***Conceptual model of the Entando Platform***
 
-## Introduction
-
-
-This document describes the conceptual model of Entando.
-
 ### Target Audience
 
-
-This document is intended for developers who wish to explore the
-capabilities of the Entando Platform.
+This document is intended for developers who wish to explore the capabilities of the Entando Platform.
 
 <!-- HIDE OR CORRECT
 ***Table of Contents***
