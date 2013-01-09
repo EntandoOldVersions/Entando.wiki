@@ -216,7 +216,7 @@ For example the attribute *required =*[ true | false ] makes the attribute manda
 
 The *searchable =* [ true | false ] attribute will result in the value of the attribute being replicated in a table used by the internal search engine for search operations.
 
-Attributes can be subdivided in several ways depending on the characteristic of interest: they can be **simple** and **composite** or **basic** and **complex**: their description in detail is beyond the scope of the present document; for more information please consult the document Attributes Types for Contents.
+Attributes can be subdivided in several ways depending on the characteristic of interest: they can be **simple** and **composite** or **basic** and **complex**: their description in detail is beyond the scope of the present document; for more information please consult the document **Attributes Types for Contents**.
 
 ### Content Models
 
