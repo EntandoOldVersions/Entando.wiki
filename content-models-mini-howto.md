@@ -258,23 +258,21 @@ To create a model aimed at the visualization of all the attributes -except Abstr
 
 -   Model:
 
+  ```xml
+  $content.Title.text
+  $content.Body.text
+  $content.Image_1.text: $content.Image_1.imagePath("1") -
+  $content.Image_2.text: $content.Image_2.imagePath("1")
+  #foreach ($link in $content.Links)
+    $link.text: $link.destination -
+  #end
+  #foreach ($attach in $content.Attachments)
+    $attach.text: $attach.attachPath -
+  #end
   ```
-$content.Title.text
-$content.Body.text
-$content.Image_1.text: $content.Image_1.imagePath("1") -
-$content.Image_2.text: $content.Image_2.imagePath("1")
-#foreach ($link in $content.Links)
-  $link.text: $link.destination -
-#end
-#foreach ($attach in $content.Attachments)
-  $attach.text: $attach.attachPath -
-#end
-```
 
--   Style Sheet: `contentmodels/CNG\_complete.css` 
+-   Style Sheet: `contentmodels/CNG_complete.css` 
 
-
-  
 
 A generic CNG content will output something similar to the following:
 
@@ -414,8 +412,8 @@ administration area with the following values:
   <h3>$content.Title.text</h3>
   <p class="data">$content.Date.longDate</p>
   $content.Body.text
- </div>
-```
+  </div>
+  ```
 ### Model for list
 
     <p>     
