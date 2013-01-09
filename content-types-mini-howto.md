@@ -242,8 +242,8 @@ administration area.
 
 This Content Type, NEW, has the following fields: *Date*, *Title*,
 *Abstract*, *Text*, *Image*, a list of references \(
-(_Links_) and a list
-of attachments (_Attach_): this kind of content is used to publish news
+( _Links_ ) and a list
+of attachments ( _Attach_ ): this kind of content is used to publish news
 in the portal; a fundamental attribute is the Date attribute.
 
 ### Event
@@ -273,7 +273,7 @@ in the portal; a fundamental attribute is the Date attribute.
 In the example above the Event Content Type contains a start date
 (*dateStart*), an end date (*dateEnd*), *Subject*, an *Abstract*, a
 description (*Descr*), an *Image*, a list of references (*Link*) and a
-list of attachments (*Attach*). This Content Type is used to publish
+list of attachments (Attach*). This Content Type is used to publish
 events which have an initial date and a final date explicitly defined.
 
 ## Noticeable Content Types
