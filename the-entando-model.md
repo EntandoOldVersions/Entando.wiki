@@ -474,7 +474,7 @@ Plugins allow a faster development of new functionalities of the system; further
 ### PurePlugin
 
 
-The plugin introducing new functionalities without affecting in any manner the existing core functionalities are said to be *pure*: they are commonly called PurePlugin.
+The plugin introducing new functionalities without affecting in any manner the existing core functionalities is said to be *pure*: they are commonly called PurePlugin.
 
 ### Modifications
 
