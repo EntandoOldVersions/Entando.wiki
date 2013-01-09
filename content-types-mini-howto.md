@@ -241,7 +241,7 @@ administration area.
 
 
 This Content Type, NEW, has the following fields: *Date*, *Title*,
-*Abstract*, *Text*, *Image*, a list of references (**Links**) and a list
+*Abstract*, *Text*, *Image*, a list of references \(*Links*\) and a list
 of attachments (**Attach**): this kind of content is used to publish news
 in the portal; a fundamental attribute is the Date attribute.
 
