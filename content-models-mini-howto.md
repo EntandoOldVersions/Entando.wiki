@@ -33,7 +33,7 @@ Usually each Content Type has at least two models: one is used to display the de
 
 Content Models can be created from the administration interface from the left menu → **Contents** → **Content** **Models**.
 
-![](Content%20Models%20mini-howto_html_m5b5b66d5.png)  
+[[img/content-models-mini-howto/1.png]] 
 
 
 
