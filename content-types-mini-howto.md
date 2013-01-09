@@ -53,7 +53,7 @@ In order to take the maximum advantage of the present document, it is necessary 
 
 In a nutshell, a Content Type is the summary of the attributes which compose a Content.
 
-In Entando Content Types are managed through the administration interface in a way that their representation is completely hidden to the final user; Entando from the very beginning relies heavily on XML for data representation, and Content Types are no exception.
+In Entando, Content Types are managed through the administration interface in a way that their representation is completely hidden to the final user; Entando from the very beginning relies heavily on XML for data representation, and Content Types are no exception.
 
 However, knowing their representation, as found in the table *sysconfig* - item **contentTypes** - of the Port database, is still useful to understand the logic underlying them.
 
