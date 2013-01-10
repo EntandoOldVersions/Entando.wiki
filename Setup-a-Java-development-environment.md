@@ -1,7 +1,4 @@
-# Development Environment Prerequisites
-
-
-## Software needed to run and develop the Entando Framework
+## Development Environment Prerequisites
 
 ### Introduction
 
