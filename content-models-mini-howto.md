@@ -25,7 +25,7 @@ In order to take the maximum advantage of the present document, it is necessary 
 
 
 
-## Definition of Content Models [chap1] ###
+## <a id="chap1"></a> Definition of Content Models
 
 
 The purpose of Content Models is to represent in the proper manner information, which are enclosed in Contents, within the pages of an Entando-based portal.
@@ -249,7 +249,7 @@ we are going to create the complete model and the model for lists.
 
 ### Complete model
 
-To create a model aimed at the visualization of all the attributes -except Abstract which is used only fo r list – an administrator would compile the the form of the [chap1][arara] in the following way:
+To create a model aimed at the visualization of all the attributes -except Abstract which is used only fo r list – an administrator would compile the the form of the [first chapter](#chap1) in the following way:
 
 -   id: **1**
 
