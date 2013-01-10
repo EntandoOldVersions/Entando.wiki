@@ -21,7 +21,7 @@ In order to take the maximum advantage of the present document, it is necessary 
 
 -   HTML and CSS
 
--   Apache velocity Template language
+-   [Apache velocity Template language](http://velocity.apache.org/engine/devel/user-guide.html)
 
 
 ## Definition of Content Models
