@@ -125,7 +125,7 @@ When a group of Showlets repeats itself over all pages which use a given page mo
 
 Some Showlets might also require a configuration: in this case the properties must be specified. In the following example the administrator is creating a menu with all the pages which derive from the Homepage:
 
-```
+```xml
 <properties> 
   <property key="navSpec">code(homepage).children</property> 
 </properties> 
@@ -243,7 +243,7 @@ Please do not copy and paste blindly from this document because embedded element
 		</defaultShowlet>
 	</frame>
 </frames>
-```  
+```
  
 In this example we see the model for the Homepage: we have 15 frames (0 → 14).
 Some Showlets, namely the *search form*, *breadcrumbs*, the two *menus*, *latest news* and the *latest events* are declared as defaults for the respective frames whereas the remaining frames are left free for general use. The corresponding showlet code are, respectively: *search_form*, *navigation_breadcrumbs*, *navigation_menu*, *news_latest*, *events_latest*
