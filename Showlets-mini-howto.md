@@ -1,8 +1,3 @@
-![](Showlets%20mini-howto_html_4ff9d7b2.png)  
-  
-
-# Showlets in Entando mini-howto
-
 ***Showlet creation and basic information***
 
 ## Introduction
