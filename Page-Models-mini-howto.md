@@ -150,14 +150,15 @@ How we declare the presence of a showlet within the jsp? This is easily accompli
 
 
 ```
+
 <%@ taglib prefix="wp" uri="/aps-core" %>
 <!-- insert content negotiation, doctype etc. -->
 . . . .
 <!-- Show me the frame 0 showlet in all its splendor -->
 <wp:show frame="0">
 . . . .
-```  
 
+```
 
 Interface experts will also need to create CSS files in the directory
 `…/src/main/webapp/resources/static/ css`.
