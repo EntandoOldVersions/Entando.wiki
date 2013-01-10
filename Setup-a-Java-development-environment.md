@@ -45,7 +45,14 @@ versions, the same concepts apply to both Windows Vista and 7.<br/><br/>
 * **Ant** \>= 1.8.x It can be downloaded from the [Ant website](http://ant.apache.org/bindownload.cgi). A nice but optional addition to ANT is the ant-contrib package, which can be download from [here](http://ant-contrib.sourceforge.net/). This package helps with the installation of Entando plugins.
 Please make sure that the system variable ANT\_HOME points to the Ant installation directory, otherwise create it. <br/><br/>
 
-* **PostgreSQL** \>= 8.4.x. It can be downloaded form the [PostgreSQL website](http://www.postgresql.org/download/). An alternative is [**MySQL Community Server**](http://www.mysql.com/downloads/) \>= 5.x. <br/>Now the user **agile** with password **agile** must be created: these are the default credentials assumed by Entando scripts when restoring the database.
+* Though Entando supports many Database Management Systems, for the purpose of the current document we have the following options:
+  1. **PostgreSQL** \>= 8.4.x. It can be downloaded form the [PostgreSQL website](http://www.postgresql.org/download/) 
+  2. **MySQL Community Server** >= 5.x ([Community edition download page](http://www.mysql.com/downloads/))
+  
+**Important**: Entando runs happily with all the mainstream databases; but it is _currently_ distributed with the scripts for PostgreSQL and MySQL only.  
+The next release will _greatly_ improve the installation of the framework with any DBMS of choice, through the smart use of Maven bundles.
+
+Now the user **agile** with password **agile** must be created: these are the default credentials assumed by Entando scripts when restoring the database.
 
 After the installation of the software
 above is completed the JAVA\_HOME, M2 and ANT\_HOME must be included in the PATH environment variable. Consult the 3rd chapter for information.
