@@ -90,7 +90,7 @@ In Entando a **Content** is a set of information built using the so-called **Con
 
 The “atomic” information carried by a Content Attribute might support multiple language or not, depending on the nature of the data itself; in the first case we have a *multilanguage* attribute, *monolanguage* otherwise.
 
-It is important to notice that a Content is a pure information: a content never carries information on how it is rendered to the external world: this is a task of **Content Models**.
+It is important to note that a Content is a pure information: a content never carries information on how it is rendered to the external world: this is a task of **Content Models**.
 
 In other words, a Content Type describes the pure information carried by a content, the Content Model describes how it is rendered: as a consequence every Content has only one Content Type, but it might have
 several Content models.
