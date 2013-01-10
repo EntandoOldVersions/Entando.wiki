@@ -214,7 +214,7 @@ For example, installing the Jasper and the Forum plugin are known to be memory a
 The following hardware configuration is suitable for a wide range of projects:  
 - 4 GB of RAM
 - Dual core CPU ~ 2.2 Ghz
-- ~ 1Gb Mb of free space on disk (the vast majority of the disk space is for Maven dependencies!)  
+- ~ 1Gb of free space on disk (the vast majority of the disk space is for Maven dependencies!)  
 
 It is worth noting that performances vary depending on the operating system used and, for Linux systems, also by the distribution used (for example, Ubuntu is more resource demanding than Xubuntu). 
 
