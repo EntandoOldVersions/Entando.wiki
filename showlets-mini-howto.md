@@ -5,26 +5,6 @@
 
 ***Showlet creation and basic information***
 
-**Authors**
-
-Matteo Minnai \<m.minnail@entano.com\> Software Developer – Entando srl
-
-First draft v0.9 Nov 2012
-
-  
-  
-
-**Legal Notice**
-
-  
-
-The Entando trademark and logo are registered trademarks of Entando,
-srl. All
-
-Rights Reserved.
-
-All other trademarks are the property of their respective owners.
-
 ## Introduction
 
 
