@@ -125,7 +125,7 @@ When a group of Showlets repeats itself over all pages which use a given page mo
 
 Some Showlets might also require a configuration: in this case the properties must be specified. In the following example the administrator is creating a menu with all the pages which derive from the Homepage:
 
-```xml
+```
 <properties> 
   <property key="navSpec">code(homepage).children</property> 
 </properties> 
@@ -146,8 +146,8 @@ be:
 
 `home.jsp`, `internal_2columns.jsp`
 
-
 How we declare the presence of a showlet within the jsp? This is easily accomplished by placing a \<wp\> tag a place of our choice:
+
 
 ```
 <%@ taglib prefix="wp" uri="/aps-core" %>
