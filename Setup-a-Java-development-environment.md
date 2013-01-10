@@ -73,7 +73,7 @@ Please make sure that the system variable ANT\_HOME points to the Ant installati
   
   **Important**: Entando runs happily with all the mainstream databases; but it is _currently_ distributed with the scripts for PostgreSQL and MySQL only. The incoming release will _greatly_ improve the installation of the framework with any DBMS of choice, through the smart use of Maven bundles.
 
-  **Note**: we strongly suggest users to create a database user named **agile** with password **agile** because this is the default profile assumed by the  Entando scripts when restoring the database.
+  **Note**: the scripts which restore the database use the user **agile** (with password **agile** ) to establish a connection with the DBMS.
 
 After the installation of the software
 above is completed the JAVA\_HOME, M2 and ANT\_HOME must be included in the PATH environment variable. Consult the 3rd chapter for information.
