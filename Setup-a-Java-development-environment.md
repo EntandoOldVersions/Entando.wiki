@@ -169,7 +169,7 @@ Click on the **Apply** button.
 From the Preferences window select *General → Workspace*. In the Text File encoding select the **UTF-8**
 encoding.
 
-Then from *General → Content Types*: from the Content Types window expand the *Text* menu: we are going to change the default encoding of the **HTML**, **Java Properties files**, **Java source files**, **Javascript**, **JSP** and **XML** groups.  
+Then from *General → Content Types*: in the Content Types window expand the *Text* menu: we are going to change the default encoding of the **HTML**, **Java Properties files**, **Java source files**, **Javascript**, **JSP** and **XML** groups.  
 
 **All of these groups, with the solely exception of the Java Properties Files which explicitly require ISO-8859-1, must be set to UTF-8** to live long and prosper.
 
