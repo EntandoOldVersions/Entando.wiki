@@ -1,6 +1,3 @@
-![](Content%20Types%20mini-howto_html_4ff9d7b2.png)  
-  
-
 # Content Types in Entando mini-howto
 
 ***Definition and real world examples***
