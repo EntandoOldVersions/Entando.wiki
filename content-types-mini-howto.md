@@ -7,7 +7,7 @@
 
 ## Introduction
 
-The purpose of this document is to provide a description of Content Types, how they are represented and used in an Entando Portal.
+The purpose of this howto is to provide a description of Content Types, how they are represented and used in an Entando Portal.
 
 ### Target Audience
 
@@ -102,7 +102,7 @@ show the detailed view of the Content and its representation as an
 element in a list, will be created later, hence are not yet available.
 
 For more information about Content Models please consult the document
-**Content Models mini-howto**.
+[[Content Models mini-howto]].
 
 In the **Attributes** sections the **Type** drop-down menu contains all
 the Attributes available: the **Add** button will start the
