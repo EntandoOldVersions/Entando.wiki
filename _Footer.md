@@ -2,4 +2,3 @@ All the material here contained is published under the [GNU Free Documentation L
 The Entando trademark and logo are registered trademarks of Entando, srl. All
 Rights Reserved.  
 All other trademarks are the property of their respective owners.
-<h5>test</h5>
