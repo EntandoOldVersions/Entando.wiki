@@ -1,4 +1,4 @@
-## Table of Contents
+## <a id="toc"></a> Table of Contents
 
 - [Introduction](#intro)
   - [Target audience](#target)
