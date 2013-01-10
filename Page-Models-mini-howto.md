@@ -149,8 +149,7 @@ be:
 How we declare the presence of a showlet within the jsp? This is easily accomplished by placing a \<wp\> tag a place of our choice:
 
 
-```
-
+```xml
 <%@ taglib prefix="wp" uri="/aps-core" %>
 <!-- insert content negotiation, doctype etc. -->
 . . . .
