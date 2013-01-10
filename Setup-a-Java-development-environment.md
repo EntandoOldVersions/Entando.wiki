@@ -82,6 +82,8 @@ above is completed the JAVA\_HOME, M2 and ANT\_HOME must be included in the PATH
 With this minimal setup _evaluators who already know how Maven works_ are able to instantiate a new Entando project and to run it using the Jetty web server just following the simple guide in the Entando's
 documentation [page on GitHub](https://github.com/entando/Entando/wiki/How-to-start-my-own-portal-based-on-mavenized-Entando).
 
+[top](#toc)
+
 ### <a id="development_prereq"></a> Development prerequisites
 
 To develop new application services in Entando an IDE is obviously needed; Entando is agnostic with respect to the IDE and to the servlet container, so developers don't have to change their tools of choice.  
@@ -222,6 +224,8 @@ From the Services pane right click on the newly created *Apache Tomcat  → Prop
 -Xms512m -Xmx1024m -XX:MaxPermSize=512m -XX:-DoEscapeAnalysis
 ```
 
+[top](#toc)
+
 ## <a id="hw_prereq"></a> Hardware prerequisites for development Environment
 
 An Entando portal by itself is neither CPU intensive nor memory demanding; however, depending on the project configuration, the development environment software might become aggressive on the CPU and memory.  
@@ -241,9 +245,12 @@ Also the IDE used greatly influences the system performance: usually Netbeans re
 
 Please note that we are **not** endorsing an IDE over another: as stated before Entando is IDE agnostic and the final decision must be made by developers.
 
+[top](#toc)
+
 ## <a id="sys_var"></a> System Variables
 
 System variables are used by software scripts to evaluate the actual installation directory of a certain software element. Since we do not assume the presence of an installer we are going to show briefly how to create a system variable.  
+
 
 ### <a id="linux"></a> Linux
 In Linux a global environment variable is always created with a command similar to the following:
@@ -266,6 +273,7 @@ export CATALINA=$CATALINA_HOME/bin
 # finally modify the PATH variable, keeping its old value
 export PATH=$PATH:$JAVA_HOME:$M2:$CATALINA:$ANT  
 ```
+[top](#toc)
 
 ### <a id="windows"></a> Windows
 Though this example is aimed at Windows 7 the same concepts apply for older versions.
@@ -283,3 +291,5 @@ To modify the *PATH* system variable is it sufficient to follow these steps:
 ```
 ;%M2%;%JAVA_HOME%;%CATALINA_HOME%\bin;
 ```
+
+[top](#toc)
