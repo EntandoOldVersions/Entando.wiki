@@ -157,7 +157,7 @@ How we declare the presence of a showlet within the jsp? This is easily accompli
 <wp:show frame="0">
 . . . .
 ```  
-  
+
 
 Interface experts will also need to create CSS files in the directory
 `…/src/main/webapp/resources/static/ css`.
