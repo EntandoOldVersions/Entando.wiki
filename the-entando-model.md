@@ -5,9 +5,6 @@
 
 ***Conceptual model of the Entando Platform***
 
-### Target Audience
-
-This document is intended for developers who wish to explore the capabilities of the Entando Platform.
 
 <!-- HIDE OR CORRECT
 ***Table of Contents***
@@ -64,7 +61,7 @@ This document is intended for developers who wish to explore the capabilities of
 ## Introduction to Entando
 
 
-Entando is an integrated open source enterprise portal platform and content management system. It has been proven in the most demanding public and private sector projects, which have high functional and legal requirements for accessibility, ease of use and mobility. Its agile, modern and user-centric platform is designed for building custom web portals quickly, which can be easily integrated with other systems and changed in line with end-user demands. It’s open source technology means that modules or entire portals can be shared and reused throughout organizations.
+Entando is an integrated open source enterprise portal platform and content management system. It has been successfully adopted in many demanding public and private sector projects, which have high functional and legal requirements for accessibility, ease of use and mobility. Its agile, modern and user-centric platform is designed for building custom web portals quickly, which can be easily integrated with other systems and changed in line with end-user demands. It’s open source technology means that modules or entire portals can be shared and reused throughout organizations.
 
 This document briefly describes the elements that are the foundations of
 Entando platform:
