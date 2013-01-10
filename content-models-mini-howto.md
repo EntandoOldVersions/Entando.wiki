@@ -15,9 +15,9 @@ This document is for those who are preparing to develop a new portal using the E
 
 In order to take the maximum advantage of the present document, it is necessary to have basic knowledge about:
 
--   the Entando Model
+-   [[The Entando Model]]
 
--   Content Types
+-   [[Content Types mini-howto]]
 
 -   HTML and CSS
 
