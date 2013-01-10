@@ -1,6 +1,3 @@
-![](Page%20Models%20mini-howto_html_4ff9d7b2.png)  
-  
-
 # Page Models in Entando mini-howto
 
 ***How to configure Page Models with some real-life examples***
