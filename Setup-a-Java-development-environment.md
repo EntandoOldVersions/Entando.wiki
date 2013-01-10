@@ -17,7 +17,7 @@ _As a general concept developers are not required to change the development tool
 
  - [Software prerequisites](#prerequisistes)
 
-## <a id="<a id="chap1"></a>"></a> Software prerequisites
+## <a id="prerequisistes"></a> Software prerequisites
 
 The Entando Framework requires the following
 software to be installed and operational. Unless otherwise specified,
