@@ -14,6 +14,9 @@
           - [Configuring workspace options](#eclipse_workspace)
           - [Final consideration for the Eclipse IDE](#eclipse_final)
       - [Netbeans IDE](#netbeans)
+          - [Configuring Ant](#netbeans_ant)
+          - [Configuring Maven](#netbeans_maven)
+          - [Configuring Tomcat](#netbeans_tomcat)
 - [Hardware prerequisites](#hw_prereq)
 - [System variables](#sys_var)
  - [Linux](#linux)
@@ -184,7 +187,7 @@ Netbeans IDE requires a lot less configuration work to be done and runs smoothly
 
 Any version >= 7.1 can be download from [this page](http://netbeans.org/downloads/).
 
-#### Configuring Ant
+#### <a id="netbeans_ant"></a> Configuring Ant
 Access to configuration windows from the *Tools → Options menu*.
 
 On opening, click the **Miscellaneous** (Netbeans 7.1) or the **Java** (Netbeans 7.2) view:
@@ -192,7 +195,7 @@ On opening, click the **Miscellaneous** (Netbeans 7.1) or the **Java** (Netbeans
 select the tab *Ant* then click the **Browse Button** next to the *Ant Home* input field: point to your local installation directory of Ant.  
 The Option windows can be closed clicking on the **Ok** button.
 
-#### Configuring Maven
+#### <a id="netbeans_maven"></a> Configuring Maven
 
 From the same window opened previously, select the tab **Maven**.
 
@@ -201,7 +204,7 @@ In the Maven Home drop down menu choose *browse...* and select the Maven local i
 Check off the box **Skip Tests for any build executions not directly related to test** to avoid executing test unnecessarily.  
 The Option windows can be closed clicking on the **Ok** button.
 
-#### Configuring Tomcat
+#### <a id="netbeans_tomcat"></a> Configuring Tomcat
 
 Access the Services pane from the *Window → Services* or by pressing *Ctrl-5*.  
 
