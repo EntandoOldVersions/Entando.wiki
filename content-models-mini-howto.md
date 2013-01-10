@@ -1,6 +1,3 @@
-![](Content%20Models%20mini-howto_html_4ff9d7b2.png)  
-  
-
 # Content Models mini-howto
 
 ***What Content Models are and how to configure them***
