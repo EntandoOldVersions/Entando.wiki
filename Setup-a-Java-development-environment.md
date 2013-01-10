@@ -16,6 +16,11 @@ _As a general concept developers are not required to change the development tool
 ## Table of Contents
 
  - [Software prerequisites](#prerequisistes)
+  - [Basic prerequisites](#basic_prereq)
+  - [Development prerequisites](#development_prereq)
+      - [Tomcat](#tomcat)
+      - [Eclipse IDE](#eclipse)
+      - [Netbeans IDE](#netbeans)
 
 ## <a id="prerequisistes"></a> Software prerequisites
 
@@ -29,7 +34,7 @@ We rather suggest the final checks to be made to ensure everything is up and run
 *Note for Linux users*: though this document shows where to download and the instruction to install the various software, packages of your distribution will suit your needs, provided that you have an
 updated distribution.
 
-### Basic prerequisites
+### <a id="basic_prereq"></a> Basic prerequisites
 
 In order to successfully compile Entando you need
 
@@ -63,7 +68,7 @@ above is completed the JAVA\_HOME, M2 and ANT\_HOME must be included in the PATH
 With this minimal setup _evaluators who already know how Maven works_ are able to instantiate a new Entando project and to run it using the Jetty web server just following the simple guide in the Entando's
 documentation [page on GitHub](https://github.com/entando/Entando/wiki/How-to-start-my-own-portal-based-on-mavenized-Entando).
 
-### Development prerequisites
+### <a id="development_prereq"></a> Development prerequisites
 
 To develop new application services in Entando an IDE is obviously needed; Entando is agnostic with respect to the IDE and to the servlet container, so developers don't have to change their tools of choice.  
 However, for the purpose of this document we refer to the [Eclipse](#eclipse) and [NetBeans](#netbeans) IDE and [Apache Tomcat](#tomcat).  
