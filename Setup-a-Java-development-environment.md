@@ -1,26 +1,31 @@
+## Table of Contents
 
-## Introduction
+- [Introduction](#intro)
+  - [Target audience](#target)
+- [Software prerequisites](#prerequisistes)
+  - [Basic prerequisites](#basic_prereq)
+  - [Development prerequisites](#development_prereq)
+      - [Tomcat](#tomcat)
+      - [Eclipse IDE](#eclipse)
+      - [Netbeans IDE](#netbeans)
+- [Hardware prerequisites](#hw_prereq)
+- [System variables](#sys_var)
+ - [Linux](#linux)
+ - [Windows](#windows)
+
+## <a id="intro"></a> Introduction
 
 The purpose of this document is to
 provide a complete list of the software prerequisites needed to setup the proper environment to run and develop for the Entando Framework.  
 <br>This document does *not* show how to configure Entando.
 
-## Target Audience
+### <a id="target"></a> Target Audience
 
 This document is intended for **Java developers** who wish to setup a development environment or run an instance of the Entando Framework; we take as reference two opensource mainstream IDE, Eclipse and Netbeans, but the same concepts apply to others IDEs too.
 
 _As a general concept developers are not required to change the development tools of choice_.
 
 **Web designers** might still find the information here contained useful.
-
-## Table of Contents
-
- - [Software prerequisites](#prerequisistes)
-  - [Basic prerequisites](#basic_prereq)
-  - [Development prerequisites](#development_prereq)
-      - [Tomcat](#tomcat)
-      - [Eclipse IDE](#eclipse)
-      - [Netbeans IDE](#netbeans)
 
 ## <a id="prerequisistes"></a> Software prerequisites
 
@@ -208,7 +213,7 @@ From the Services pane right click on the newly created *Apache Tomcat  → Prop
 -Xms512m -Xmx1024m -XX:MaxPermSize=512m -XX:-DoEscapeAnalysis
 ```
 
-## Hardware prerequisites for development Environment
+## <a id="hw_prereq"></a> Hardware prerequisites for development Environment
 
 An Entando portal by itself is neither CPU intensive nor memory demanding; however, depending on the project configuration, the development environment software might become aggressive on the CPU and memory.  
 
@@ -227,11 +232,11 @@ Also the IDE used greatly influences the system performance: usually Netbeans re
 
 Please note that we are **not** endorsing an IDE over another: as stated before Entando is IDE agnostic and the final decision must be made by developers.
 
-## System Variables
+## <a id="sys_var"></a> System Variables
 
 System variables are used by software scripts to evaluate the actual installation directory of a certain software element. Since we do not assume the presence of an installer we are going to show briefly how to create a system variable.  
 
-### Linux
+### <a id="linux"></a> Linux
 In Linux a global environment variable is always created with a command similar to the following:
 
 ```
@@ -253,7 +258,7 @@ export CATALINA=$CATALINA_HOME/bin
 export PATH=$PATH:$JAVA_HOME:$M2:$CATALINA:$ANT  
 ```
 
-### Windows
+### <a id="windows"></a> Windows
 Though this example is aimed at Windows 7 the same concepts apply for older versions.
 Open the System window from the Control *Panel → System*.  
 Click on the tab *Advanced system settings* in the left pane (Windows 7 only)  
