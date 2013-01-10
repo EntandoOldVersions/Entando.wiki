@@ -7,6 +7,12 @@
   - [Development prerequisites](#development_prereq)
       - [Tomcat](#tomcat)
       - [Eclipse IDE](#eclipse)
+          - [Setting the eclipse.ini](#eclipse_ini)
+          - [Installing Maven plugins](#eclipse_maven)
+          - [Configuring server options](#eclipse_server)
+          - [Configuring Maven options](#eclipse_maven_opt)
+          - [Configuring workspace options](#eclipse_workspace)
+          - [Final consideration for the Eclipse IDE](#eclipse_final)
       - [Netbeans IDE](#netbeans)
 - [Hardware prerequisites](#hw_prereq)
 - [System variables](#sys_var)
@@ -111,7 +117,7 @@ Eclipse IDE for Java EE Developers can be found [here](http://www.eclipse.org/do
 
 The reader might consider to use the Eclipse Indigo (3.7) version [here](http://www.eclipse.org/downloads/packages/release/indigo/sr2).  
 
-##### Setting the eclipse.ini
+##### <a id="eclipse_ini"></a> Setting the eclipse.ini
 
 To prevent memory shortage problems the `eclipse.ini` located in the installation directory can be modified (or updated) so to include the following lines:
 
@@ -122,7 +128,7 @@ To prevent memory shortage problems the `eclipse.ini` located in the installatio
 ```
 These values can be changed to fit the reader's needs.  
 
-#### Installing Maven plugins
+#### <a id="eclipse_maven"></a> Installing Maven plugins
 
 Developers must install two additional plugins from the Eclipse Market:  
 
@@ -135,7 +141,7 @@ When the installation process ends, choose to restart Eclipse.
 
 At this point the project _Portalexample_ from the [Entando GitHub page](https://github.com/entando/portalexample) can be downloaded and imported into the workspace: the icon of the project should contain a small **M** which distinguishes Maven projects from the others.
 
-#### Configuring server options
+#### <a id="eclipse_server"></a> Configuring server options
 
 Taking as reference the Eclipse Indigo (but different versions should retain the same menu voices) *Window → Preferences*  then choose *Server → Runtime Environment*.
 
@@ -147,13 +153,13 @@ From this window click the **Browse...** button to select the directory were Tom
 
 Press **Finish** to end configuration of the server  
 
-#### Configuring Maven options
+#### <a id="eclipse_maven_opt"></a> Configuring Maven options
 
 From the Preferences window *Maven → Installation*. Again, we are not going to use the embedded 3.x Maven. Clicking on the **Add...** button then select the directory where Maven is installed.  
 
 Click on the **Apply** button.  
 
-#### Configuring Workspace options
+#### <a id="eclipse_workspace"></a> Configuring Workspace options
 
 From the Preferences window select *General → Workspace*. In the Text File encoding select the **UTF-8**
 encoding.
@@ -164,7 +170,7 @@ Then from *General → Content Types*: from the Content Types window expand the 
 
 The content type for each group (or individual file) is set in the Default encoding input field at the bottom of the window.  
 
-#### Final considerations for the Eclipse IDE
+#### <a id="eclipse_final"></a> Final considerations for the Eclipse IDE
 
 Even if the new release of the m2e* plugins works a lot better than the previous, developers might experience issues when deploying or running the project: inconsistent errors, partial deployments etc.  
 
