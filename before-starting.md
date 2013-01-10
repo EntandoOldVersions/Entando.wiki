@@ -2,6 +2,8 @@
 
 This is the community wiki of the [Entando Platform](http://www.entando.com/portal/)
 
+Please consider all the documents of this wiki as a work in progress, we are always tuning the documentation as soon as we receive feedback from users: we consider these pages as a starting point toward a better documentation (which makes Entando a _better_ platform)
+
 __Note__: as of Jan 2013, we are in the process of releasing new documents for the community. If you follow us on [Twitter](http://twitter.com/#!/EntandoSrl), [Facebook](http://www.facebook.com/Entando) and [LinkedIn](http://www.linkedin.com/groups?about=&gid=2570784) you'll be kept informed as soon as the process proceeds.
 
 ## Documents organization
@@ -14,7 +16,9 @@ We are uploading and arranging the documents (and the mini-howtos) so to meet th
   - The Entando model  
     This is an overall view of the model of the framework. Users, Groups, Contents etc. are introduced from an high level perspective, without going too deep in the subject.
   - Mini howtos  
-  The documents contained in this page resume some of the concepts already seen in the Entando Model to deepen the concepts of Page Models, Content Types and Content Models and Showlets
+  The documents contained in this page resume some of the concepts already seen in the Entando Model to deepen subjects such as Page Models, Content Types and Content Models and Showlets.
+
+- in the **Some quick links and use cases** we propose a deveral step by step guides which address some of the most common beginner questions.
   
 ## I need help!
 
@@ -34,8 +38,8 @@ You may contribute in several ways:
 
 ### ...as a translator
 
-Nothing would thrill us more than having the Entando administration interface localized in Japanese (or any other language, of course!) While my Japanese is not _yet_ enough for this task, you can contact us anytime, we will assist you during the translation process giving a clue of the best way to proceed.
+Nothing would thrill us more than having the Entando administration interface localized in Japanese (or any other language, of course!) While _my_ Japanese is _not yet_ enough for this task, if you are willing to help us localizing Entando in your language, you can contact us anytime, we will assist you during the translation process giving a clue about the best way to proceed.
 
-Obviously appreciate also translators who can help us keeping our material accurate (I'm sure you've already realized that we are not native English speakers)
+Obviously we appreciate also translators who can help us keeping our documentation accurate (I'm sure you've already realized that we are not native English speakers)
 
 ### ...with my personal opinion
