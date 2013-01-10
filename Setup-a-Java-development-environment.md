@@ -63,13 +63,13 @@ documentation [page on GitHub](https://github.com/entando/Entando/wiki/How-to-st
 ### Development prerequisites
 
 To develop new application services in Entando an IDE is obviously needed; Entando is agnostic with respect to the IDE and to the servlet container, so developers don't have to change their tools of choice.  
-However, for the purpose of this document we refer to the Eclipse and NetBeans IDE and Apache Tomcat.  
+However, for the purpose of this document we refer to the [Eclipse](#eclipse) and [NetBeans](#netbeans) IDE and [Apache Tomcat](#tomcat).  
 
 The goal is to make the IDE able to handle Maven projects and to deploy Entando based projects in an external instance of Tomcat (we strongly advice you against using built-in servers)
 
 *Warning*: the steps needed in order to configure Entando are beyond the scope of this document and are not shown here. 
 
-#### Tomcat
+#### <a id="tomcat"></a> Tomcat
 
 Tomcat can be downloaded from the Apache Tomcat website, version [6.x](http://tomcat.apache.org/download-60.cgi) ([install instructions](http://tomcat.apache.org/tomcat-6.0-doc/setup.html)) or [7.x](http://tomcat.apache.org/download-70.cgi) ([install instructions](http://tomcat.apache.org/tomcat-7.0-doc/setup.html)) are both fine. 
 
@@ -92,7 +92,7 @@ Restart the server to update the configuration.
 
 Remember to place the correct JDBC driver within the `lib` folder under Tomcat. Choose the correct driver for [Postgresql](http://jdbc.postgresql.org/) or [MySql](http://dev.mysql.com/downloads/connector/j/).
 
-#### Eclipse IDE 
+#### <a id="eclipse"></a>Eclipse IDE 
 
 Eclipse IDE for Java EE Developers can be found [here](http://www.eclipse.org/downloads/). Please note that as of November 2012, the latest release, Juno (4.2), is affected by performance issues which will be fixed only with the next release.   
 
@@ -159,7 +159,7 @@ Usually it is necessary to clean the server work directory and refreshing the en
 
 Please also remember that the *procedure shown above is necessary but not sufficient to run an Entando project under Eclipse since we are only installing an configuring the IDE, not Entando itself*.
 
-### Netbeans IDE
+###<a id="netbeans"></a>Netbeans IDE
 
 Netbeans IDE requires a lot less configuration work to be done and runs smoothly once configured. Again we have to tell the IDE not to use the embedded Maven or Tomcat; we also specify the ant installation directory.   
 
