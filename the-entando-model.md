@@ -1,6 +1,3 @@
-![](The%20Entando%20Model_html_4ff9d7b2.png)  
-  
-
 # The Entando Model
 
 ***Conceptual model of the Entando Platform***
