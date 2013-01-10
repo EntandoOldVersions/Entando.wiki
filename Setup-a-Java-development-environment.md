@@ -49,8 +49,7 @@ Please make sure that the system variable ANT\_HOME points to the Ant installati
   1. **PostgreSQL** \>= 8.4.x. It can be downloaded form the [PostgreSQL website](http://www.postgresql.org/download/) 
   2. **MySQL Community Server** >= 5.x ([Community edition download page](http://www.mysql.com/downloads/))
   
-**Important**: Entando runs happily with all the mainstream databases; but it is _currently_ distributed with the scripts for PostgreSQL and MySQL only.  
-The next release will _greatly_ improve the installation of the framework with any DBMS of choice, through the smart use of Maven bundles.
+**Important**: Entando runs happily with all the mainstream databases; but it is _currently_ distributed with the scripts for PostgreSQL and MySQL only. The incoming release will _greatly_ improve the installation of the framework with any DBMS of choice, through the smart use of Maven bundles.
 
 Now the user **agile** with password **agile** must be created: these are the default credentials assumed by Entando scripts when restoring the database.
 
