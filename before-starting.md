@@ -4,7 +4,8 @@ This is the community wiki of the [Entando Platform](http://www.entando.com/port
 
 Please consider all the documents of this wiki as a work in progress, we are always tuning the documentation as soon as we receive feedback from users: we consider these pages as a starting point toward a better documentation (which makes Entando a _better_ platform)
 
-__Note__: as of Jan 2013, we are in the process of releasing new documents for the community. If you follow us on [Twitter](http://twitter.com/#!/EntandoSrl), [Facebook](http://www.facebook.com/Entando) and [LinkedIn](http://www.linkedin.com/groups?about=&gid=2570784) you'll be kept informed as soon as the process proceeds.
+__Note__: as of Jan 2013, we are in the process of releasing new documents for the community.  
+If you follow us on [Twitter](http://twitter.com/#!/EntandoSrl), [Facebook](http://www.facebook.com/Entando) and [LinkedIn](http://www.linkedin.com/groups?about=&gid=2570784) you'll be kept informed as soon as we upload new material.
 
 ## Documents organization
 
