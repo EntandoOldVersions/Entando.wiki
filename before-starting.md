@@ -27,20 +27,3 @@ The best place to ask for help is [Google groups](https://groups.google.com/foru
 All our effort is aimed at building a community so we always try our hardest to answer as soon as possible.
 
 All the relevant questions in the forum will be included in the FAQ section
-
-## I'd like to contribute!...
-
-First of all, **thank you**!!!!  
-Every contribution is greatly appreciated, every suggestion is taken in the due consideration.
-You may contribute in several ways:
-
-### ...as a developer
-
-
-### ...as a translator
-
-Nothing would thrill us more than having the Entando administration interface localized in Japanese (or any other language, of course!) While _my_ Japanese is _not yet_ enough for this task, if you are willing to help us localizing Entando in your language, you can contact us anytime, we will assist you during the translation process giving a clue about the best way to proceed.
-
-Obviously we appreciate also translators who can help us keeping our documentation accurate (I'm sure you've already realized that we are not native English speakers)
-
-### ...with my personal opinion
