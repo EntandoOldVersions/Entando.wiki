@@ -19,7 +19,7 @@ We are uploading and arranging the documents (and the mini-howtos) so to meet th
   - Mini howtos  
   The documents contained in this page resume some of the concepts already seen in the Entando Model to deepen subjects such as Page Models, Content Types and Content Models and Showlets.
 
-- in the **Some quick links and use cases** we propose a deveral step by step guides which address some of the most common beginner questions.
+- in the **Some quick links and use cases** we propose several step-by-step guides which address some of the most common beginner questions.
   
 ## I need help!
 
