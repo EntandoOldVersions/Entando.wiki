@@ -255,7 +255,7 @@ System variables are used by software scripts to evaluate the actual installatio
 ### <a id="linux"></a> Linux
 In Linux a global environment variable is always created with a command similar to the following:
 
-```
+```bash
 export ANT_HOME=/home/entando/opt/apache-ant-1.8.4
 ```
 
