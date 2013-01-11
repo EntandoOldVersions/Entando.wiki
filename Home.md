@@ -4,7 +4,7 @@ Here you should find some useful guides about the development cycle of a softwar
 
 ## General Documentation
 * [[Before starting]] (a.k.a. read me first)
-* [[Setup a Java development environment]]
+* [[Setup a Java development environment for the Entando Framework]]
 * [[The Entando Model]]
 * [[Mini-howtos]]
 
