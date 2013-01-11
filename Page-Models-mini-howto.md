@@ -146,18 +146,18 @@ be:
 
 `home.jsp`, `internal_2columns.jsp`
 
-
 How we declare the presence of a showlet within the jsp? This is easily accomplished by placing a \<wp\> tag a place of our choice:
 
-```
+
+```xml
 <%@ taglib prefix="wp" uri="/aps-core" %>
 <!-- insert content negotiation, doctype etc. -->
 . . . .
 <!-- Show me the frame 0 showlet in all its splendor -->
 <wp:show frame="0">
 . . . .
-```  
-  
+
+```
 
 Interface experts will also need to create CSS files in the directory
 `…/src/main/webapp/resources/static/ css`.
@@ -180,7 +180,7 @@ In this chapter we show two working Page Model examples, one for the homepage an
 
 Please do not copy and paste blindly from this document because embedded elements of the document can corrupt the resulting XML!
 
-```xml
+```
 <frames>
   <frame pos="0">
 		<descr>Search</descr>
@@ -242,8 +242,8 @@ Please do not copy and paste blindly from this document because embedded element
 		</defaultShowlet>
 	</frame>
 </frames>
-```  
-
+```
+ 
 In this example we see the model for the Homepage: we have 15 frames (0 → 14).
 Some Showlets, namely the *search form*, *breadcrumbs*, the two *menus*, *latest news* and the *latest events* are declared as defaults for the respective frames whereas the remaining frames are left free for general use. The corresponding showlet code are, respectively: *search_form*, *navigation_breadcrumbs*, *navigation_menu*, *news_latest*, *events_latest*
 
