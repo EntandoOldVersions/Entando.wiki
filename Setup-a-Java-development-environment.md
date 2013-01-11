@@ -53,7 +53,7 @@ updated distribution.
 In order to successfully compile Entando you need
 
 * **JDK** \>= 1.6 Version 1.6 u34 can be downloaded
-from the [Oracle website](http://www.oracle.com/technetwork/java/javase/downloads/jdk6-downloads-1637591.html). Please make sure that the system variable JAVA\_HOME is defined and point to the JDK base directory otherwise create it: consult [the 4th chapter](#sys_var) for further information on how to
+from the [Oracle website](http://www.oracle.com/technetwork/java/javase/downloads/jdk6-downloads-1637591.html). Please make sure that the system variable JAVA\_HOME is defined and point to the JDK base directory otherwise create it: consult the [4th chapter](#sys_var) for further information on how to
 create system variables.<br/><br/>
 
 * **Maven 2.2.1** This version is **mandatory**, even if
