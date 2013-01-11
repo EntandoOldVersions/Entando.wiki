@@ -12,7 +12,7 @@
           - [Configuring server options](#eclipse_server)
           - [Configuring Maven options](#eclipse_maven_opt)
           - [Configuring workspace options](#eclipse_workspace)
-          - [Final consideration for the Eclipse IDE](#eclipse_final)
+          - [Final considerations for the Eclipse IDE](#eclipse_final)
       - [Netbeans IDE](#netbeans)
           - [Configuring Ant](#netbeans_ant)
           - [Configuring Maven](#netbeans_maven)
@@ -53,7 +53,7 @@ updated distribution.
 In order to successfully compile Entando you need
 
 * **JDK** \>= 1.6 Version 1.6 u34 can be downloaded
-from the [Oracle website](http://www.oracle.com/technetwork/java/javase/downloads/jdk6-downloads-1637591.html). Please make sure that the system variable JAVA\_HOME is defined and point to the JDK base directory otherwise create it: consult the 3rd chapter for further information on how to
+from the [Oracle website](http://www.oracle.com/technetwork/java/javase/downloads/jdk6-downloads-1637591.html). Please make sure that the system variable JAVA\_HOME is defined and point to the JDK base directory otherwise create it: consult [the 4th chapter](#sys_var) for further information on how to
 create system variables.<br/><br/>
 
 * **Maven 2.2.1** This version is **mandatory**, even if
