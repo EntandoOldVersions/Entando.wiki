@@ -3,24 +3,24 @@
 ***Conceptual model of the Entando Platform***
 
 
+**Table of Contents**
+
+[Introduction](#__RefHeading__1019_1367628321)
 <!-- HIDE OR CORRECT
-***Table of Contents***
 
-[Introduction 3](#__RefHeading__1019_1367628321)
+[Target Audience](#__RefHeading__1021_1367628321)
 
-[Target Audience 3](#__RefHeading__1021_1367628321)
+[Prerequisites](#__RefHeading__1023_1367628321)
 
-[Prerequisites 3](#__RefHeading__1023_1367628321)
+[Introduction to Entando](#__RefHeading__1025_1367628321)
 
-[Introduction to Entando 5](#__RefHeading__1025_1367628321)
+[Contents](#__RefHeading__1027_1367628321)
 
-[Contents 6](#__RefHeading__1027_1367628321)
+[Content type](#__RefHeading__1029_1367628321)
 
-[Content type 6](#__RefHeading__1029_1367628321)
+[Content Attributes](#__RefHeading__1031_1367628321)
 
-[Content Attributes 8](#__RefHeading__1031_1367628321)
-
-[Content Models 9](#__RefHeading__1033_1367628321)
+[Content Models](#__RefHeading__1033_1367628321)
 
 [Pages 11](#__RefHeading__1035_1367628321)
 
