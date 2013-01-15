@@ -8,7 +8,7 @@
 [Introduction](#__RefHeading__1019_1367628321)
 
 - [Contents](#contents)  
-    - [Content type](#content_types)
+    - [Content type](#content_type)
     - [Content Attributes](#content_attributes)
     - [Content Models](#content_models)
 
