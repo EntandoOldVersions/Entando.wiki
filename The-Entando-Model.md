@@ -6,15 +6,13 @@
 **Table of Contents**
 
 [Introduction](#__RefHeading__1019_1367628321)
+
+- [Contents](#contents)  
+    - [Content type](#content_types)
+    - [Content Attributes](#content_attributes)
+    - [Content Models](#content_models)
+
 <!-- HIDE OR CORRECT
-
-[Contents](#contents)
-
-[Content type](#content_types)
-
-[Content Attributes](#content_attributes)
-
-[Content Models](#content_models)
 
 [Pages 11](#__RefHeading__1035_1367628321)
 
