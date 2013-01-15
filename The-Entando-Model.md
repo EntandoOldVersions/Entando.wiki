@@ -5,8 +5,7 @@
 
 **Table of Contents**
 
-[Introduction](#__RefHeading__1019_1367628321)
-
+- [Introduction](#__RefHeading__1019_1367628321)
 - [Contents](#contents)  
     - [Content type](#content_type)
     - [Content Attributes](#content_attributes)
