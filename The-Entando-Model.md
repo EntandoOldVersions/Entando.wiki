@@ -1,9 +1,9 @@
-# <a id="top"></a> The Entando Model
+# The Entando Model
 
 ***Conceptual model of the Entando Platform***
 
 
-**Table of Contents**
+<a id="top"></a> **Table of Contents**
 
 - [Introduction](#introduction)
 - [Contents](#contents)
