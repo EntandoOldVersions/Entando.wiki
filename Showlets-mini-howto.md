@@ -6,20 +6,12 @@
   - [Target Audience](#target)
   - [Prerequisites](#prereq)
 - [Introduction](#introduction)
-
-
-
-[Adding a showlet to the catalog 6](#__RefHeading__2158_169110308)
-
-[Conventions 7](#__RefHeading__2160_169110308)
-
-[Conventions 7](#__RefHeading__2162_169110308)
-
-[CSS inclusion 7](#__RefHeading__2164_169110308)
-
-[Javascript inclusion 8](#__RefHeading__2166_169110308)
-
-[The different types of Showlet 9](#__RefHeading__2168_169110308)
+- [Adding a showlet to the catalog](#adding_show)
+  -[Showlet filename conventions](#file_conv)
+- [Conventions](#conventions)
+  - [CSS inclusion](#css_incl)
+  - [Javascript inclusion](#js_incl)
+-[The different types of Showlet](#different_show)
 
 [Some custom tags of Entando 10](#__RefHeading__2170_169110308)
 
@@ -102,7 +94,7 @@ From a technical point of view a Showlet is composed by:
 
   
 
-## Adding a showlet to the catalog
+## <a id="adding_show"></a> Adding a showlet to the catalog
 
 
 Adding a showlet in Entando is a process which requires the following
@@ -128,7 +120,7 @@ Please create the directory `showlets` under img to place optional showlet image
 
 3.  Last, associate the Showlet to a frame of a page of choice from the administration area
 
-### Showlet filename conventions
+### <a id="file_conv"></a> Showlet filename conventions
 
 
 The names of the JSP files, the codes, and CSS file names used for Showlets follow this formula: *servicename\_componentname\_variant*.
@@ -139,12 +131,11 @@ For example, the JSP of the search form will be called
 
 The JSP files of the navigation Showlets **Breadcrumbs** and **Menu** have the following names, respectively: `navigation_bradcrumbs.jsp` and `navigation_menu.jsp`
 
-## Conventions
-
+## <a id="conventions"></a> Conventions
 
 One of the first question developers ask is about the place where CSS are placed and how to link them to the portal. The aim of this chapter is to answer this question.
 
-### CSS inclusion
+### <a id="css_incl"></a> CSS inclusion
 
 It is necessary to use the **HeadInfo** tag declared in the TLD file `aps-core.tld`.
 
@@ -160,7 +151,7 @@ In other words, *headInfo* is the transmitter and the *outputHeadInfo* is the re
 
 Type is a simple string that can be freely used for your needs, with the solely exception of the keyword **type=“CSS”** which is universally used in the entire framework for CSS inclusions.
 
-### Javascript inclusion
+### <a id="js_incl"></a> Javascript inclusion
 
 The same concepts described for the CSS inclusion is perfectly valid for the Javascript files: again, you use the \<outpuHeadInfo\> in the Page Model, and a \<headInfo\> tag in the showlet.
 
@@ -169,7 +160,7 @@ But this time we agreed to used to the type=”JS” to accomplish this task.
 _Note: with the same technique seen for CSS and JS files, web designers can include CSS for Internet Explorer simply using an appropriate type (e.g. CSS_IE7), provided that the developer has placed the tag within a conditional comment_
 
 
-## The different types of Showlet
+## <a id="different_show"></a> The different types of Showlet
 
 Entando is always released with a number of built-in Showlets or, better, **Stock Showlets** which guarantee the basic functionality of the portal.
 
