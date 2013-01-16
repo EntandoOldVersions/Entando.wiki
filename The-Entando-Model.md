@@ -8,7 +8,7 @@
 - [Introduction](#introduction)
 - [Contents](#contents)
   - [Content Type](#content_type)
-  - [Content Attributes](#content_attribute)
+  - [Content Attributes](#content_attributes)
   - [Content Models](#content_models)
   - [Pages](#pages)
 
