@@ -10,12 +10,12 @@
   - [Content Type](#content_type)
   - [Content Attributes](#content_attributes)
   - [Content Models](#content_models)
-  - [Pages](#pages)
-
+- [Pages](#pages)
+  - [Page models](#page_models)
+  - [Showlets](#showlets)
 
 <!-- HIDE OR CORRECT
 
-[Page models 11](#__RefHeading__1037_1367628321)
 
 [Showlet 11](#__RefHeading__1039_1367628321)
 
@@ -179,8 +179,6 @@ For example, the content type Generic content of the [Portal Example project](ht
 
 • *Attachments*: monolist document/attach type
 
-  
-  
 
 In addition, there are other content attributes (for example, attributes
 of type *Date*, *Number* etc.) useful to define custom content types.
@@ -279,7 +277,7 @@ Pages in Entando consist of three main elements:
 
 In other words a *Page = Model + Property + Showlet Configuration*
 
-### Page models
+### <a id="page_models"></a> Page models
 
 
 The Page Model defines a characterization for the pages. Within an Entando Portal you can configure multiple page models.
@@ -290,7 +288,7 @@ Each page has a single model associated; the Model is characterized by two eleme
 
 • **Decoration**: the look and feel of the page
 
-### Showlet
+### <a id="showlets"></a> Showlet
 
 
 Entando is a system that operates on a centralized set of services through components called Showlets.
