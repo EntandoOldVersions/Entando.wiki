@@ -10,10 +10,10 @@
   - [Content Type](#content_type)
   - [Content Attributes](#content_attribute)
   - [Content Models](#content_models)
+  - [Pages](#pages)
+
 
 <!-- HIDE OR CORRECT
-
-[Pages 11](#__RefHeading__1035_1367628321)
 
 [Page models 11](#__RefHeading__1037_1367628321)
 
@@ -71,7 +71,7 @@ Please note that some of the elements above belongs to the *core* of the platfor
 
 Another important aspect to consider is that Entando makes an extensive use of XML to represent the vast majority of the elements of the list above: some of them need to be inserted manually in the database (for example the definition of Showlets and Page Models) other are created transparently from the administration interface (e.g. Contents and Content Types). In this document we give a definition of each of these elements and when possible their XML structure as found in the database.
 
-## Contents
+## <a id="contents"></a> Contents 
 
 
 In Entando a **Content** is a set of information built using the so-called **Content** **Attributes**: a Content Attribute carries a primitive information of a given type. The organization of Content Attributes results in a structure called **Content** **Type**.
@@ -86,7 +86,7 @@ several Content models.
   
   
 
-### Content type
+### <a id="content_type"></a> Content type
 
 
 The **Content Type** groups together all contents with a similar structure that use the same set of editing operations in the administration area and the same Content Model in the portal (or front-end).
@@ -158,7 +158,7 @@ contents differ only by the attributes defined in their types.
 
   
 
-### Content Attributes
+### <a id="content_attributes"></a> Content Attributes
 
 
 A Content Attribute (from now on: attribute) is the basic information which form a content. Each attribute is identified, within the Content Type, by a unique name defined during configuration .
@@ -203,7 +203,8 @@ The *searchable =* [ true | false ] attribute will result in the value of the at
 
 Attributes can be subdivided in several ways depending on the characteristic of interest: they can be **simple** and **composite** or **basic** and **complex**: their description in detail is beyond the scope of the present document; for more information please consult the document **Attributes Types for Contents**.
 
-### Content Models
+
+### <a id="content_models"></a> Content Models
 
 
 Entando has a formatting engine based on models used to present the content (or part of it) to users: in other words, given a Content (Type!) there is a Content Model for each way it can be presented to the web.
@@ -264,7 +265,7 @@ the following:
 ```
   
 
-## Pages
+## <a id="pages"></a> Pages
 
 The page in Entando is like a blank sheet, uniquely defined by its code and title. Pages are arranged hierarchically in a tree, with no exceptions.
 
