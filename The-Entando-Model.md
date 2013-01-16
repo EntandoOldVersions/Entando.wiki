@@ -13,19 +13,13 @@
 - [Pages](#pages)
   - [Page models](#page_models)
   - [Showlets](#showlets)
+- [Resources](#resources)
+- [Categories](#categories)
+  - [Categorized contents](#categ_contents)
+  - [Categorized resources](#categ_resources)
 
 <!-- HIDE OR CORRECT
 
-
-[Showlet 11](#__RefHeading__1039_1367628321)
-
-[Resources 12](#__RefHeading__1041_1367628321)
-
-[Categories 14](#__RefHeading__1043_1367628321)
-
-[Categorized contents 14](#__RefHeading__1045_1367628321)
-
-[Categorized resources 14](#__RefHeading__1047_1367628321)
 
 [User management 15](#__RefHeading__1049_1367628321)
 
@@ -303,7 +297,7 @@ Showlets in Entando are similar to the portlet (JSR 168 standard), but are simpl
 
 *Showlet = JSP model + Logic + Configuration .*
 
-## Resources
+## <a id="resources"></a> Resources
 
 
 Resources usually corresponds to information on file, which you can attach to content. Resources can be of different types (eg images, documents, etc.). Each type of resource provides a repository and tools to manage it. A resource, in general, includes several files (eg the same image in different sizes, or a document in several languages) and also support attributes (eg file name, extension, etc..).
@@ -367,7 +361,7 @@ following:
     </resource> 
 ```
 
-## Categories
+##  <a id="categories"></a> Categories
 
 With categories the administrator can classify arbitrarily information; this classification is useful to present aggregates of information to the final users.
 
@@ -377,7 +371,7 @@ Every Category is inserted in a hierarchical structure organized in a tree, name
 
 The ability to group together similar information by argument, makes possible to enlarge the concept of archive by creating sets of selected information.
 
-### Categorized contents
+### <a id="categ_contents"></a>  Categorized contents
 
 
 The most common use of the categories is to prepare Contents for automatic publishing: the Contents are automatically grouped by category and then shown in the portal pages.
