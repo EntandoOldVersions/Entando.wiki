@@ -1,31 +1,13 @@
 ***Showlet creation and basic information***
 
-## Introduction
+**Table of Contents**
+
+- [About this howto](#about)
+  - [Target Audience](#target)
+  - [Prerequisites](#prereq)
+- [Introduction](#introduction)
 
 
-The purpose of this document is to illustrate the features of Showlets and explain the development process with examples.
-
-### Target Audience
-
-
-This document is for developers who want to create or expand a portal made with Entando.
-
-The examples and concepts in this manual will be useful to developers as a reference for the creation of the Showlets.
-
-### Prerequisites
-
-In order to effectively utilize the information in this document is necessary to have knowledge of Entando and the relative, the Page Models, HTML and CSS, JSP
-
-<!--
-***Table of Contents***
-
-[Introduction 3](#__RefHeading__2150_169110308)
-
-[Target Audience 3](#__RefHeading__2152_169110308)
-
-[Prerequisites 3](#__RefHeading__2154_169110308)
-
-[Introduction 5](#__RefHeading__2156_169110308)
 
 [Adding a showlet to the catalog 6](#__RefHeading__2158_169110308)
 
@@ -73,10 +55,25 @@ In order to effectively utilize the information in this document is necessary to
 
 [Conten List 17](#__RefHeading__2200_169110308)
 
-  -->
-  
 
-## Introduction
+
+## <a id="about"></a> About this howto
+
+
+The purpose of this document is to illustrate the features of Showlets and explain the development process with examples.
+
+### <a id="target"></a> Target Audience
+
+
+This document is for developers who want to create or expand a portal made with Entando.
+
+The examples and concepts in this manual will be useful to developers as a reference for the creation of the Showlets.
+
+### <a id="prereq"></a> Prerequisites
+
+In order to effectively utilize the information in this document is necessary to have knowledge of Entando and the relative, the Page Models, HTML and CSS, JSP
+
+## <a id="introduction"></a> Introduction
 
 
 Showlets are a key element in the creation of portals in Entando: in a nutshell, Showlets are dynamic 'blocks' of the portal that are expected to be moved, to be modified or to be adapted during the page management.
@@ -131,7 +128,7 @@ Please create the directory `showlets` under img to place optional showlet image
 
 3.  Last, associate the Showlet to a frame of a page of choice from the administration area
 
-### File name conventions
+### Showlet filename conventions
 
 
 The names of the JSP files, the codes, and CSS file names used for Showlets follow this formula: *servicename\_componentname\_variant*.
