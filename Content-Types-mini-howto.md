@@ -23,11 +23,11 @@
 
 The purpose of this howto is to provide a description of Content Types, how they are represented and used in an Entando Portal.
 
-### Target Audience
+### <a id="target"></a> Target Audience
 
 This document is for those who are preparing to develop a new portal using the Entando framework. So the recipients are experts in graphical interfaces for Web and Java developers.
 
-### Prerequisites
+### <a id="prereq"></a> Prerequisites
 
 In order to take the maximum advantage of the present document, it is necessary to have a clearly defined Editorial Plan and knowledge base to use the development environment, as explained in other guides.
   
