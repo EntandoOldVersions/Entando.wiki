@@ -1,4 +1,4 @@
-# The Entando Model
+# <a id="top"></a> The Entando Model
 
 ***Conceptual model of the Entando Platform***
 
@@ -52,6 +52,8 @@ Entando platform:
 Please note that some of the elements above belongs to the *core* of the platform – e.g. The Pages Tree – others are specific to the Content Management System which is a *plugin* (whose code is **jacms**) bundled with the platform. For the purpose of this document we will treat them organically without making distinctions between core and plugin elements.
 
 Another important aspect to consider is that Entando makes an extensive use of XML to represent the vast majority of the elements of the list above: some of them need to be inserted manually in the database (for example the definition of Showlets and Page Models) other are created transparently from the administration interface (e.g. Contents and Content Types). In this document we give a definition of each of these elements and when possible their XML structure as found in the database.
+
+[top](#top)
 
 ## <a id="contents"></a> Contents 
 
