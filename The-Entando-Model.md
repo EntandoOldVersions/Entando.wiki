@@ -14,6 +14,7 @@
   - [Page models](#page_models)
   - [Showlets](#showlets)
 - [Resources](#resources)
+  - [Resource types](#res_types)
 - [Categories](#categories)
   - [Categorized contents](#categ_contents)
   - [Categorized resources](#categ_resources)
@@ -310,7 +311,7 @@ The concept of "multiple files for the same resource" is reserved for the follow
 
  2. the context defines which resource-file have to be used.
 
-Resources types:
+### <a id="res_types"></a> Resources types:
 
 - **Image**: multidimensional image (resource characterized by a number
 of instances/views composed by the original image and those obtained
@@ -371,14 +372,14 @@ Every Category is inserted in a hierarchical structure organized in a tree, name
 
 The ability to group together similar information by argument, makes possible to enlarge the concept of archive by creating sets of selected information.
 
-### <a id="categ_contents"></a>  Categorized contents
+### <a id="categ_contents"></a> Categorized contents
 
 
 The most common use of the categories is to prepare Contents for automatic publishing: the Contents are automatically grouped by category and then shown in the portal pages.
 
 A real use case is represented by a portal page that presents to the users all the Contents whose topic is "Sport". First a category "Sport" must be created if not available in the category tree; then you must associate the category to the target Contents. Finally you have to publish the Showlet configured to show all the contents whose topic is "Sport". The list is automatically refreshed whenever a new Content is labeled with the "Sport" category.
 
-### Categorized resources
+### <a id="categ_resources"></a> Categorized resources
 
 
 As for contents, Resources can be grouped with the Categories . This is handy when the number of Resources grows (and so the Categories Tree): in the Resource archive is possible to search by categories to restrict the number of the results found.
