@@ -7,7 +7,7 @@
   - [Prerequisites](#prereq)
 - [Introduction](#introduction)
 - [Adding a showlet to the catalog](#adding_show)
-  -[Showlet filename conventions](#file_conv)
+  - [Showlet filename conventions](#file_conv)
 - [Conventions](#conventions)
   - [CSS inclusion](#css_incl)
   - [Javascript inclusion](#js_incl)
