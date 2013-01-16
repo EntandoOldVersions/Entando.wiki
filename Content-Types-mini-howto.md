@@ -2,6 +2,22 @@
 
 ***Definition and real world examples***
 
+
+***Table of Contents***
+- [Introduction](#introduction)
+  - [Target Audience](#target)
+  - [Prerequisites 3](#prereq)
+- [What Content Types are](#cont_types)
+- [How to create a new Content Type](#create)
+- [Content Type representation](#represen)
+- [Real life Examples](#real_life)
+  - [News](#news)
+  - [Event](#event)
+- [Noticeable Content Types](#notice)
+  - [Photo gallery Image](#photo)
+  - [Download card](#card)
+- [Specialized Content Types](#special)
+
 ## Introduction
 
 The purpose of this howto is to provide a description of Content Types, how they are represented and used in an Entando Portal.
@@ -13,37 +29,6 @@ This document is for those who are preparing to develop a new portal using the E
 ### Prerequisites
 
 In order to take the maximum advantage of the present document, it is necessary to have a clearly defined Editorial Plan and knowledge base to use the development environment, as explained in other guides.
-
-<!--
-***Table of Contents***
-
-[Introduction 3](#__RefHeading__938_1866894844)
-
-[Target Audience 3](#__RefHeading__940_1866894844)
-
-[Prerequisites 3](#__RefHeading__942_1866894844)
-
-[What Content Types are 5](#__RefHeading__944_1866894844)
-
-[How to create a new Content Type 6](#__RefHeading__946_1866894844)
-
-[Content Type representation 10](#__RefHeading__948_1866894844)
-
-[Real life Examples 11](#__RefHeading__950_1866894844)
-
-[News 11](#__RefHeading__952_1866894844)
-
-[Event 11](#__RefHeading__954_1866894844)
-
-[Noticeable Content Types 13](#__RefHeading__956_1866894844)
-
-[Photo gallery Image 13](#__RefHeading__958_1866894844)
-
-[Download card 13](#__RefHeading__960_1866894844)
-
-[Specialized Content Types 15](#__RefHeading__962_1866894844)
--->
-  
   
 
 ## What Content Types are
