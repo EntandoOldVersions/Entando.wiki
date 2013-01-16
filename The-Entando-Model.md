@@ -245,7 +245,8 @@ the following:
 	#end
 </div>
 ```
-  
+
+[top](#top)
 
 ## <a id="pages"></a> Pages
 
@@ -285,7 +286,9 @@ The Showlet is an object used to display information and functionality or servic
 
 Showlets in Entando are similar to the portlet (JSR 168 standard), but are simpler and do not follow the standard: therefore they have a different name.
 
-*Showlet = JSP model + Logic + Configuration .*
+**Showlet = JSP model + Logic + Configuration**.
+
+[top](#top)
 
 ## <a id="resources"></a> Resources
 
@@ -351,6 +354,8 @@ following:
     </resource> 
 ```
 
+[top](#top)
+
 ##  <a id="categories"></a> Categories
 
 With categories the administrator can classify arbitrarily information; this classification is useful to present aggregates of information to the final users.
@@ -372,6 +377,8 @@ A real use case is represented by a portal page that presents to the users all t
 
 
 As for contents, Resources can be grouped with the Categories . This is handy when the number of Resources grows (and so the Categories Tree): in the Resource archive is possible to search by categories to restrict the number of the results found.
+
+[top](#top)
 
 ## <a id="user_manag"></a> User management
 
@@ -417,6 +424,8 @@ Users may belong to several Groups; the access to the functionalities is perform
 
 Groups play a prominent role in the Content Redaction and in the *Pages Tree*.
 
+[top](#top)
+
 ## <a id="plugin"></a> Plugin
 
 
@@ -441,3 +450,5 @@ The plugin introducing new functionalities without affecting in any manner the e
 
 
 The Plugins that extend or modify the existing core functionalities are defined Modification .
+
+[top](#top)
