@@ -46,6 +46,8 @@ Content Types are not the only players involved in the representation of the Con
 
 For further information about Contents and all the elements involved in their configuration please consult the document [The Entando Model](/model/).
 
+[top](#top)
+
 ## <a id="create"></a> How to create a new Content Type
 
 In this example we are going to create a Content Type for a generic portal content.
