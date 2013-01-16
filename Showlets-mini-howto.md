@@ -246,7 +246,7 @@ This will result in a HTML similar to the following:
   </ul> 
 ```
 
-### <a id="wp_i18"></a> I18n Tag
+### <a id="wp_i18"></a> I18n
 
 
 In Entando a label in the portal pages is proposed in the current
