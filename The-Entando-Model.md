@@ -18,20 +18,13 @@
 - [Categories](#categories)
   - [Categorized contents](#categ_contents)
   - [Categorized resources](#categ_resources)
+- [User management](#user_manag)
+  - [Users](#users)
+  - [Permissions](#permissions)
+  - [Roles](#roles)
+  - [Groups](#groups)
 
 <!-- HIDE OR CORRECT
-
-
-[User management 15](#__RefHeading__1049_1367628321)
-
-[Users 15](#__RefHeading__1051_1367628321)
-
-[Permissions 15](#__RefHeading__1053_1367628321)
-
-[Roles 16](#__RefHeading__1055_1367628321)
-
-[Groups 16](#__RefHeading__1057_1367628321)
-
 [Plugin 17](#__RefHeading__1059_1367628321)
 
 [PurePlugin 17](#__RefHeading__1061_1367628321)
@@ -384,18 +377,18 @@ A real use case is represented by a portal page that presents to the users all t
 
 As for contents, Resources can be grouped with the Categories . This is handy when the number of Resources grows (and so the Categories Tree): in the Resource archive is possible to search by categories to restrict the number of the results found.
 
-## User management
+## <a id="user_manag"></a> User management
 
 
 The access to information and the ability to use services and perform operations are mediated by the **Permissions**, the **Roles** and the **Groups** associated to the current user.
 
-### Users
+### <a id="users"></a> Users
 
 A User in Entando represents an entity which has the ability to perform operations and access to the information.
 
 The actions allowed to a certain user are given by the combination of the Roles and Groups.
 
-### Permissions
+### <a id="permissions"></a> Permissions
 
 A *Permission* represents the authorization to perform a certain action in the portal.
 
@@ -409,7 +402,7 @@ Each Permission may appear in several Roles and new ones can be further added wh
 
 Single Permissions cannot be directly assigned to the users, but must be grouped in a Role.
 
-### Roles
+### <a id="roles"></a> Roles
 
 
 A *Role* is a set of Permissions. You can associate several Roles to a User using the CMS administration interface.
