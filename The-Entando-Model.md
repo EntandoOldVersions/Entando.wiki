@@ -5,22 +5,13 @@
 
 **Table of Contents**
 
-[Introduction](#introduction)
+- [Introduction](#introduction)
+- [Contents](#contents)
+  - [Content Type](#content_type)
+  - [Content Attributes](#content_attribute)
+  - [Content Models](#content_models)
+
 <!-- HIDE OR CORRECT
-
-[Target Audience](#__RefHeading__1021_1367628321)
-
-[Prerequisites](#__RefHeading__1023_1367628321)
-
-[Introduction to Entando](#__RefHeading__1025_1367628321)
-
-[Contents](#__RefHeading__1027_1367628321)
-
-[Content type](#__RefHeading__1029_1367628321)
-
-[Content Attributes](#__RefHeading__1031_1367628321)
-
-[Content Models](#__RefHeading__1033_1367628321)
 
 [Pages 11](#__RefHeading__1035_1367628321)
 
