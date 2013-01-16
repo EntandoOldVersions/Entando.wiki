@@ -15,7 +15,7 @@
 - [Some custom tags of Entando](#custom_tag)
   - [URL](#wp_url)
   - [Navigator](#wp_nav)
-  - [I18n](#wp_18n)
+  - [I18n](#wp_i18)
 - [Resource, CSS, image tags](#res_css_img)
     - [Content management tags](#cms_tag)
       - [Content List](#tag_cont_list)
