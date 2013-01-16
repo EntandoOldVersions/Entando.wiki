@@ -23,16 +23,10 @@
   - [Permissions](#permissions)
   - [Roles](#roles)
   - [Groups](#groups)
+- [Plugin](#plugin)
+  - [PurePlugin](#plugin_pur)
+  - [Modifications](#plugin_mod)
 
-<!-- HIDE OR CORRECT
-[Plugin 17](#__RefHeading__1059_1367628321)
-
-[PurePlugin 17](#__RefHeading__1061_1367628321)
-
-[Modifications 17](#__RefHeading__1063_1367628321)
-
--->  
-  
 
 ## <a id="introduction"></a> Introduction to Entando
 
@@ -411,7 +405,7 @@ Mixing together Permissions and Roles it is possible to finely tune the accesses
 
 Like for Permissions, the Roles are mutually independent and cannot be hierarchically arranged.
 
-### Groups
+### <a id="groups"></a> Groups
 
 A *Group* is a container of Users.
 
@@ -421,7 +415,7 @@ Users may belong to several Groups; the access to the functionalities is perform
 
 Groups play a prominent role in the Content Redaction and in the *Pages Tree*.
 
-## Plugin
+## <a id="plugin"></a> Plugin
 
 
 A plugin is is a module that adds new functionalities to Entando. The application services are implemented as Plugins; the CMS itself is a plugin!
@@ -436,12 +430,12 @@ Several Plugins may be installed in Entando; the way they interact is explained 
 
 Plugins allow a faster development of new functionalities of the system; furthermore they are integrated seamlessly with the underlying system.
 
-### PurePlugin
+### <a id="plugin_pur"></a> PurePlugin
 
 
 The plugin introducing new functionalities without affecting in any manner the existing core functionalities is said to be *pure*: they are commonly called PurePlugin.
 
-### Modifications
+### <a id="plugin_mod"></a> Modifications
 
 
 The Plugins that extend or modify the existing core functionalities are defined Modification .
