@@ -7,7 +7,7 @@
 
 - [Introduction](#introduction)
   - [Target Audience](#target)
-  - [Prerequisites 3](#prereq)
+  - [Prerequisites](#prereq)
 - [What Content Types are](#cont_types)
 - [How to create a new Content Type](#create)
 - [Content Type representation](#represen)
