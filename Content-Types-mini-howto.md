@@ -3,7 +3,8 @@
 ***Definition and real world examples***
 
 
-***Table of Contents***
+<a id="top"></a> **Table of Contents** 
+
 - [Introduction](#introduction)
   - [Target Audience](#target)
   - [Prerequisites 3](#prereq)
@@ -18,7 +19,7 @@
   - [Download card](#card)
 - [Specialized Content Types](#special)
 
-## Introduction
+## <a id="introduction"></a> Introduction
 
 The purpose of this howto is to provide a description of Content Types, how they are represented and used in an Entando Portal.
 
@@ -31,7 +32,9 @@ This document is for those who are preparing to develop a new portal using the E
 In order to take the maximum advantage of the present document, it is necessary to have a clearly defined Editorial Plan and knowledge base to use the development environment, as explained in other guides.
   
 
-## What Content Types are
+[top](#top)
+
+## <a id="cont_types"></a> What Content Types are
 
 In a nutshell, a Content Type is the summary of the attributes which compose a Content.
 
@@ -43,7 +46,7 @@ Content Types are not the only players involved in the representation of the Con
 
 For further information about Contents and all the elements involved in their configuration please consult the document [The Entando Model](/model/).
 
-## How to create a new Content Type
+## <a id="create"></a> How to create a new Content Type
 
 In this example we are going to create a Content Type for a generic portal content.
 
@@ -143,8 +146,9 @@ Please remember that the new Content Type will be saved only when the
 Save button is pressed; leaving the configuration without saving will
 lead to the loss of the Content Type.
 
+[top](#top)
 
-## Content Type representation
+## <a id="represen"></a>  Content Type representation
 
 The content created in the previous chapter above will have a XML
 representation similar to the following:
@@ -191,7 +195,9 @@ For each content we define:
 For more information on Attributes please consult the document
 **Attributes Types For Contents**.
 
-## **Real life Examples**
+[top](#top)
+
+## <a id="real_life"></a> Real life Examples
 
 
 In this chapter we are going to show a number of existing Content
@@ -202,7 +208,7 @@ across different types of portals.
 We are going to show the XML resulting from the configuration in the
 administration area.
 
-### News
+### <a id="news"></a> News
 
 
 ```xml
@@ -227,7 +233,7 @@ This Content Type, NEW, has the following fields: *Date*, *Title*,
 of attachments ( _Attach_ ): this kind of content is used to publish news
 in the portal; a fundamental attribute is the Date attribute.
 
-### Event
+### <a id="event"></a> Event
 
 
 ```xml
@@ -257,7 +263,9 @@ description ( _Descr_ ), an *Image*, a list of references ( _Link_ ) and a
 list of attachments ( _Attach_ ). This Content Type is used to publish
 events which have an initial date and a final date explicitly defined.
 
-## Noticeable Content Types
+[top](#top)
+
+##  <a id="notice"></a> Noticeable Content Types
 
 Some Contents Types are special in that they are used together with
 a particular plugin or are suitable only for some portal types.
@@ -266,7 +274,7 @@ Please remember that all those examples come from real working portals
 but they are just a possible solution to common requests; you can
 address them in ways different than those shown here.
 
-### Photo gallery Image
+### <a id="photo"></a> Photo gallery Image
 
 
 ```xml
@@ -288,7 +296,7 @@ code is *jpphotogallery* ): each image presented in the portal has a
 content type with an *Image* and a *Caption* and a *Detail*ed
 description.
 
-### Download card
+### <a id="card"></a> Download card
 
 
 ```xml
@@ -315,7 +323,9 @@ the portal for example Documents of a public administration or packages
 for a software release. All attributes retain the same meaning of the
 previous examples.
 
-## Specialized Content Types
+[top](#top)
+
+## <a id="special"></a> Specialized Content Types
 
 
 Attributes can be combined to store and carry any information; the
@@ -343,4 +353,5 @@ same task, this is just an example taken from an actual portal.
 	</attributes>
 </contenttype>
 ```
- 
+
+[top](#top)
