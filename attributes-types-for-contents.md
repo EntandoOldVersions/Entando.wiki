@@ -49,6 +49,7 @@ This document assumes that the reader has already read the following documents:
 - [[Content Types mini-howto]]
 
 
+[top](#top)
 
 ## <a id="attr_types"></a> Attributes Types
 
