@@ -2,12 +2,33 @@
 
 ***What Content Models are and how to configure them***
 
-### Target Audience
+<a id="top"></a> **Table of Contents**
+- [Target audience](#target)
+  - [Prerequisites](#prereq)
+- [Definition of Content Models](#definition)
+  - [Model](#model)
+      - [$content](#scontent)
+      - [i18n](#si18)
+    - [Naming and numbering conventions](#naming)
+      - [IDs](#ids)
+    - [Descriptions](#descriptions)
+    - [Conventions for style sheets](#css)
+- [Examples](#examples)
+  - [Generic content](#cng)
+      - [Complete model](#cng_complete)
+      - [Handling non mandatory attributes](#handling)
+      - [Model for lists](#cng_list)
+  - [News](#nws)
+      - [Complete model](#nws_complete)
+      - [Model for lists](#nws_list)
 
 
-This document is for those who are preparing to develop a new portal using the Entando framework. So the recipients are experts in graphical interfaces for Web and Java developers.
+## <a id="target"></a> Target Audience
 
-### Prerequisites
+
+This document is for designers who are preparing to develop a new portal using the Entando framework. So the recipients are experts in graphical interfaces for Web and Java developers.
+
+### <a id="prereq"></a> Prerequisites
 
 
 In order to take the maximum advantage of the present document, it is necessary to have basic knowledge about:
@@ -20,9 +41,9 @@ In order to take the maximum advantage of the present document, it is necessary 
 
 -   [Apache velocity Template language](http://velocity.apache.org/engine/devel/user-guide.html)
 
+[top](#top)
 
-
-## <a id="chap1"></a> Definition of Content Models
+## <a id="definition"></a> Definition of Content Models
 
 
 The purpose of Content Models is to represent in the proper manner information, which are enclosed in Contents, within the pages of an Entando-based portal.
@@ -52,7 +73,7 @@ attribute names.
 
 Pressing the **Save** button the XML representing the configuration will be saved in the *Port* Database in the table *contentmodels*.
 
-## Model
+### <a id="model"></a> Model
 
 The model takes advantage of the functionality offered by the Velocity template engine: variables, control functions and expression are made available to the designers.
 
@@ -66,7 +87,7 @@ Entando makes available to the Velocity context the following objects:
 
 -   $i18n
 
-### $content
+#### <a id="scontent"></a> $content
 
 As it can be easily guessed, this object represents the content; it is
 possible to fetch the value of any of the content attribute using the
@@ -101,7 +122,7 @@ Moreover, Entando makes available the following methods:
   3.  Contents which were never published have version **0**.Y (however they cannot be displayed in the portal for obvious reasons)
 
   
-### $i18n
+#### <a id="si18"></a> $i18n
 
 This objects is used to retrieve labels from the database.
 
@@ -109,13 +130,14 @@ This objects exposes this unique method:
 
 -   **$i18n.getLabel("\<LABEL\>")**: this method returns the label associated to the given label code in the current portal language.
 
-## Naming and numbering conventions
+
+### <a id="naming"></a> Naming and numbering conventions
 
 
 There are a number of criteria to follow when creating new content
 models and assigning ID, giving description and associating stylesheets.
 
-### IDs
+#### <a id="ids"></a> IDs
 
 The value of IDs starts from 1.
 
@@ -155,10 +177,9 @@ So, to recap:
 
 -   an alternate model id for the tenth content: 102
 
-  
-  
 
-## Descriptions
+
+### <a id="descriptions"></a> Descriptions
 
 There are no particular conventions for the description of the content models apart from reporting the information which will be shown.
 
@@ -199,7 +220,7 @@ Please also notice that the Description field is a free text, so there is no nee
 attribute name *Image_1*.
 
 
-## Conventions for Style Sheets
+#### <a id="css"></a> Conventions for Style Sheets
 
 To keep a simple yet strict order during the portal development it is a good practice to always have style sheets organized in a directory on its own, called (for example) `contentmodels`.
 
@@ -213,14 +234,17 @@ A wise organization of the CSS files would be the following:
 
 `…/contentmodels/CNG_list_red.css`
 
-## Examples
+[top](#top)
+
+
+## <a id="examples"></a> Examples
 
 
 In this chapter we are going to show a few examples which demonstrate
 how to create and utilize different Content Models for different Content
 Types.
 
-## Generic Content
+### <a id="cng"></a> Generic Content
 
 Taking as reference the following Content Type – Generic content or
 simply **CNG** -
@@ -244,7 +268,7 @@ simply **CNG** -
 
 we are going to create the complete model and the model for lists.
 
-### Complete model
+#### <a id="cng_complete"></a> Complete model
 
 To create a model aimed at the visualization of all the attributes -except Abstract which is used only fo r list – an administrator would compile the the form of the [first chapter](#chap1) in the following way:
 
@@ -315,7 +339,7 @@ the next step is to transform this output into valid HTML:
 </div>
 ```
 
-### Handling non-mandatory attributes
+#### <a id="handling"></a> Handling non-mandatory attributes
 
 In the configuration of the Content Type above no attributes
 were declared mandatory.  
@@ -359,7 +383,7 @@ syntax:
 ```
 
 
-### Model for lists
+#### <a id="cng_list"></a> Model for lists
 
 When the generic content appears in a list there's no need to show all
 of its attributes; in the following model we just show the abstract
@@ -375,7 +399,7 @@ of its attributes; in the following model we just show the abstract
 ```
 
 
-## News
+### <a id="nws"></a> News
 
 
 Given the News Content Type defined as follows:
@@ -392,7 +416,7 @@ Given the News Content Type defined as follows:
 </contenttype>
 ```
 
-### Complete model
+####  <a id="nws_complete"></a> Complete model
 
 Again, the first step is to fill the content model form in the
 administration area with the following values:
@@ -413,7 +437,7 @@ administration area with the following values:
   ```
 
 
-### Model for list
+#### <a id="nws_list"></a> Model for list
 
 ```
 <p>
@@ -428,7 +452,7 @@ administration area with the following values:
 ```
   
   
-
+[top](#top)
   
   
 
