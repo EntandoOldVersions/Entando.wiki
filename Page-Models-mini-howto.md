@@ -3,62 +3,42 @@
 ***How to configure Page Models with some real-life examples***
 
 
-## Introduction
+<a id="top"></a> **Table of Contents**
+
+- [Introduction](#intro)
+  - [Target Audience](#target)
+  - [Prerequisites](#prereq)
+- [What is a Page Model?](#page_model)
+  - [The two souls of a Page Model \#1 : XML](#xml)
+  - [The two souls of a Page Model \#2 : Markup](#mkup)
+- [Real life examples](#examples)
+  - [Homepage](#home)
+      - [XML configuration](#home_xml)
+      - [Markup](#home_mkup)
+  - [Internal page](#inter)
+      - [XML configuration](#inter_xml)
+      - [Markup](#inter_mkup)
+
+
+## <a id="introduction"></a>  Introduction
 
 
 This howto is for those who are preparing to develop a new portal
 using the Entando Platform.
 
-### Target Audience
+### <a id="target"></a> Target Audience
 
 
 The present document is intended for both developers and experts in graphical
 interfaces for the Web.
 
-### Prerequisites
+### <a id="prereq"></a> Prerequisites
 
 
 In order to take the maximum advantage of the present document, it is necessary to have basic knowledge about: (X)HTML, CSS, and XML, as well as to use the development environment, as explained in other guides.
-
-  
-<!--  
---
-
-***Table of Contents***
-
-[Introduction 3](#__RefHeading__3324_2078307571)
-
-[Target Audience 3](#__RefHeading__3326_2078307571)
-
-[Prerequisites 3](#__RefHeading__3328_2078307571)
-
-[What is a Page Model? 5](#__RefHeading__3330_2078307571)
-
-[The two souls of a Page Model \#1 : XML
-5](#__RefHeading__3332_2078307571)
-
-[The two souls of a Page Model \#2 : Markup
-7](#__RefHeading__3334_2078307571)
-
-[Real life examples 9](#__RefHeading__3336_2078307571)
-
-[Homepage 9](#__RefHeading__3338_2078307571)
-
-[XML configuration 9](#__RefHeading__3340_2078307571)
-
-[Markup 11](#__RefHeading__3342_2078307571)
-
-[Internal page 13](#__RefHeading__3344_2078307571)
-
-[](#__RefHeading__3346_2078307571)[XML configuration
-13](#__RefHeading__3346_2078307571)
-
-[Markup 14](#__RefHeading__3348_2078307571)
-
--->
   
 
-## What is a Page Model?
+## <a id="page_model"></a> What is a Page Model?
 
 
 A Page Model is a summary of the characteristics of a Page: every page in the Entando framework has a model associated with it which lets administrators to configure the properties of the page and to deploy
@@ -71,7 +51,7 @@ Even if Portal can have as many Page Model as it needs, usually two are always p
 Before moving on, it is worth noting that [Andrea
 Dessì](https://twitter.com/NKjoep) made available for public use a tool that assists designers in the creation process of the page models. It can be found [here](http://nkjoep.github.com/EntandoPageModelsBuilder/).
 
-### The two souls of a Page Model \#1 : XML
+### <a id="xml"></a> The two souls of a Page Model \#1 : XML
 
 
 The first decision the designer must make is about the structure of the pages: that means establishing the position of default Showlets and to organize the spaces where the remaining Showlets can be placed by the
@@ -132,7 +112,7 @@ Some Showlets might also require a configuration: in this case the properties mu
 ```
   
 
-### The two souls of a Page Model \#2 : Markup
+### <a id="mkup"></a> The two souls of a Page Model \#2 : Markup
 
 
 Once we have established what we want to see in the page and in what order, we must not create the markup which embodies our ideas.
@@ -169,14 +149,17 @@ For your convenience, the tag **\<wp:cssURL /\>** points to this folder.
 Another good practice used by our developers is to create two different stylesheets: one for the definition of the layout, say `general.css`, placed in the `pagemodels` directory and a second one for the general
 style, say `myportal.css`.
 
-## Real life examples
+[top](#top)
+
+## <a id="examples"></a> Real life examples
 
 In this chapter we show two working Page Model examples, one for the homepage and the other for the Internal page, with the associated JSP.
 
-### Homepage
+### <a id="home"></a> Homepage
 
+This is a possible example for the homepage; this is taken from 
 
-#### XML configuration
+#### <a id="home_xml"></a> XML configuration
 
 Please do not copy and paste blindly from this document because embedded elements of the document can corrupt the resulting XML!
 
@@ -255,7 +238,7 @@ It is important to notice that:
 
 But the configuration alone would be nothing without the associated markup page (remember that the name of the JSP must match the code declared in the database)
 
-#### Markup
+#### <a id="home_mkup"></a> Markup
 
 ```xml
 <%@ taglib prefix="wp" uri="aps-core.tld"%>
@@ -317,10 +300,10 @@ Please note how:
 -   Finally, a \<div\> tag is used for the Footer , which contains the last Frame (number 14.)
 
 
-### Internal page
+### <a id="inter"></a> Internal page
 
 
-#### XML configuration
+#### <a id="inter_xml"></a> XML configuration
 
 ```html
 
@@ -382,7 +365,7 @@ We have a number of default showlet namely *search_form*, *navigation_breadcrumb
 
 Once again. The menu placed in Column 1, Box 1 (frame \#2) has been configured to display the page derived from the homepage and in the menu in the footer displays the site map e the contact-us page.
 
-#### Markup
+#### <a id="inter_mkup"></a> Markup
 
 ```xml
 
@@ -431,3 +414,5 @@ Once again. The menu placed in Column 1, Box 1 (frame \#2) has been configured t
 As you can see, the Search Form and the Breadcrumbs menu have been included inside \<div\>, respecting the order declared in the XML configuration (Frame \#0 and 1).
 
 The following \<div\> tags organize the page in two columns: four Frames available in the first and five in the second. The last frame (\#11) is inside a \<div\> on its own.
+
+[top](#top)
