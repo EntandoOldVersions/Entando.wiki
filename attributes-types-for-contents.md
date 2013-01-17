@@ -3,54 +3,54 @@
 **Attributes available to model contents in the Entando platform**
 
 
-***Table of Contents***
+<a id="top"></a> **Table of Contents**
 
-[Introduction](#introduction)
-[Target Audience](#target)
-[Prerequisites](#prereq)
-[Attributes Types](#attr_types)
-[Common properties](#properties)
-[Simple attributes types](#simple)
-[Attach](#attach)
-[Boolean](#boolean)
-[Checkbox](#checkbox)
-[Date](#date)
-[Enumerator](#enum)
-[Hypertext](#html)
-[Image](#image)
-[Link](#link)
-[Longtext](#longtext)
-[Monotext](#monotext)
-[Number](#number)
-[Text](#text)
-[ThreeState](#threestate)
-[Composed attribute types](#composed)
-[List](#list)
-[Monolist](#monolist)
-[Monolist composite](#composite)
+- [Introduction](#introduction)
+  - [Target Audience](#target)
+  - [Prerequisites](#prereq)
+- [Attributes Types](#attr_types)
+- [Common properties](#properties)
+- [Simple attributes types](#simple)
+  - [Attach](#attach)
+  - [Boolean](#boolean)
+  - [Checkbox](#checkbox)
+  - [Date](#date)
+  - [Enumerator](#enum)
+  - [Hypertext](#html)
+  - [Image](#image)
+  - [Link](#link)
+  - [Longtext](#longtext)
+  - [Monotext](#monotext)
+  - [Number](#number)
+  - [Text](#text)
+  - [ThreeState](#threestate)
+- [Composed attribute types](#composed)
+  - [List](#list)
+  - [Monolist](#monolist)
+  - [Monolist composite](#composite)
 
-## Introduction
+## <a id="introduction"></a> Introduction
 
 
 This document will describe the Attributes Types available to create a
 Contents Types from scratch
 
-### Target Audience
+### <a id="target"></a> Target Audience
 
 
 The reading is recommended to anyone who is designing / organizing the
 Contents for a new portal and is preparing to create the Content Types.
 
-### Prerequisites
+### <a id="prereq"></a> Prerequisites
 
 
 This document assumes that the reader has already read the document
-“Entando Model”
+[[Entando Model]]
   
   
 
-Attributes Types
-================
+## <a id="attr_types"></a> Attributes Types
+
 
 The study of the organization of the information and of the content is
 an important part in the development of a web portal and it is important
@@ -67,15 +67,17 @@ Content Types can be easily created from the administration interface;
 however, older versions (\< 2.2) of Entando required the XML defining a
 Content Type to be loaded in the system database.
 
-For the purpose of the current document we focus on the XML as found in
+**Note**: for the purpose of the current document we focus on the XML as found in
 the database; today they are generated when administrator create new
 Content Types from the administration interface.
 
 The XML configuration is contained in the table *sysconfig* of the
 *Port* database, in the item *contenttypes.*
 
-Common properties
------------------
+[top](#top)
+
+## <a id="properties"></a> Common properties
+
 
 The configuration of each Attribute Type requires the explicit
 attributes that determine its properties.
@@ -92,9 +94,9 @@ The common attributes are:
 
 The basic syntax of an attribute declaration is the following:
 
-       <attribute name="" required="" searcheable="" indexingtype=""> 
-
-  
+```xml
+<attribute name="" required="" searcheable="" indexingtype=""> 
+```
   
 
 **Name**:
