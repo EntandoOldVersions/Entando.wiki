@@ -549,8 +549,8 @@ between them would not be explicit.
 Entando offers three types of composed attributes: List, Monolist,
 Monolist Composite
 
-List
-----
+### <a id="list"></a> List
+
 
 This Attribute Type represents a set of independent and homogeneous
 elementary Attributes, each associated with one of the languages defined
@@ -566,26 +566,30 @@ each list associated to the supported languages.
 
 List are represented in XML through the rag \<list\>: this tag supports
 the properties *name*, *required* and *attributetype* (“**list**”);
-*indexingtype* and *searchable*****are not available.
+*indexingtype* and *searchable* are not available.
 
 This tag supports the new property *nestedtype* which specifies the
 basic attribute of the items in the list.
 
-       <list name="Allegati" attributetype="List" nestedtype="Monotext" /> 
+```xml
+<list name="attach" attributetype="List" nestedtype="Monotext" /> 
+```
 
-Monolist
---------
+### <a id="monolist"></a> Monolist
+
 
 This attributes is a list that is common to all the system languages;
 this kind of list handles multi-language and mono-language attributes.
 
 The corresponding tag supports the same properties of the list tag.
 
-       <list name="Documenti" attributetype="Monolist" nestedtype="Attach" /> 
-        <list name="LinkUtili" attributetype="Monolist" nestedtype="Link" /> 
+```xml
+<list name="Documents" attributetype="Monolist" nestedtype="Attach" /> 
+<list name="Links" attributetype="Monolist" nestedtype="Link" /> 
+```
 
-Monolist composite
-------------------
+### <a id="composite"></a> Monolist composite
+
 
 This attribute is an aggregate of *different* simple attributes. It
 differs form the other list attributes because it has a child tag for
@@ -593,26 +597,27 @@ every item of the composite.
 
 The base syntax is shown below:
 
-       <list name="" attributetype="Monolist" nestedtype="Composite"> 
-            <attribute name="" attributetype="" required="" indexingtype="" /> 
-         [...] 
-         <attribute /> 
-        </list> 
-
-  
-  
+```xml
+<list name="" attributetype="Monolist" nestedtype="Composite"> 
+  <attribute name="" attributetype="" required="" indexingtype="" /> 
+  [...] 
+ <attribute /> 
+</list> 
+```
 
 A real word example would be a content type which models the profile of
 a person:
 
-       <list name="Padre" attributetype="Monolist" nestedtype="Composite"> 
-            <attribute name="Name" attributetype="Monotext" required="true" /> 
-            <attribute name="Age" attributetype="Number" required="true" /> 
-        </list> 
+```xml
+<list name="Padre" attributetype="Monolist" nestedtype="Composite"> 
+    <attribute name="Name" attributetype="Monotext" required="true" /> 
+    <attribute name="Age" attributetype="Number" required="true" /> 
+</list> 
+xml
 
-  
-  
 
 It is worth noting that the attributes **Name** and **Age** so that the
 system will consider the attribute valid only when both of them are
 specified by users.
+
+[top](#top)
