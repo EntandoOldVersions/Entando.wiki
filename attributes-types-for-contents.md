@@ -44,11 +44,11 @@ Contents for a new portal and is preparing to create the Content Types.
 ### <a id="prereq"></a> Prerequisites
 
 
-This document assumes that the reader has already read the document
-[[The Entando Model]]
-[[Content Types mini-howto]]
-  
-  
+This document assumes that the reader has already read the following documents:
+- [[The Entando Model]]
+- [[Content Types mini-howto]]
+
+
 
 ## <a id="attr_types"></a> Attributes Types
 
@@ -110,10 +110,12 @@ characters.
 
 Name is mandatory and its value is arbitrary: look at the example below:
 
-       <attribute name="Title".......... 
-        <attribute name="Author".......... 
+```
+<attribute name="Title"..........  
 
-  
+<attribute name="Author"..........
+```
+
   
 
 **Required:**
@@ -133,15 +135,15 @@ The content editor, to make the title and the date mandatory in a
 content of type News, must declare them required as in the following
 example:
 
-    <!-- mandatory attribute --> 
-    <attribute name="Title" attributetype="Text" required="true" /> 
-    <!-- optional attribute: it can be left blank --> 
-    <attribute name="Author" attributetype="Monotext" /> 
-    <!-- mandatory attribute --> 
-    <attribute name="Date" attributetype="Date" required="true" /> 
+```xml
+<!-- mandatory attribute -->
+<attribute name="Title" attributetype="Text" required="true" /> 
+<!-- optional attribute: it can be left blank --> 
+<attribute name="Author" attributetype="Monotext" /> 
+<!-- mandatory attribute --> 
+<attribute name="Date" attributetype="Date" required="true" /> 
+```
 
-  
-  
 
 **Searchable:**
 
@@ -156,12 +158,12 @@ The creation of the filters has a meaning only when the value of
 information can be ordered. For example in the following snippet is
 makes sense to order bye date and Title:
 
-    <attribute name="Title" attributetype="Text" searcheable="true" ...
-    <attribute name="Date" attributetype="Date" searcheable="true" ...
-    <attribute name="photo" attributetype="Image" ...
+```xml
+<attribute name="Title" attributetype="Text" searcheable="true" ...
+<attribute name="Date" attributetype="Date" searcheable="true" ...
+<attribute name="photo" attributetype="Image" ...
+```
 
-  
-  
 
 **Indexingtype**:
 
@@ -177,10 +179,11 @@ indexing engine. Currently only *text* indexing is supported.
 Title and Date are made indexable so that the search engine can search
 or sort contents by the value of attributes:
 
-    <attribute name="Title" attributetype="Text" indixingtype="text" ... 
-    <attribute name="Date" attributetype="Date" indixingtype="text" ... 
-    <attribute name="Photo" attributetype="Image" ... 
-
+```xml
+<attribute name="Title" attributetype="Text" indixingtype="text" ... 
+<attribute name="Date" attributetype="Date" indixingtype="text" ... 
+<attribute name="Photo" attributetype="Image" ... 
+```
   
   
 
