@@ -1,6 +1,6 @@
 # Attribute types for Content Models
 
-**Attributes available to model contents in the Entando platform**
+**Attributes available to create Content Models in the Entando platform**
 
 
 <a id="top"></a> **Table of Contents**
