@@ -45,7 +45,8 @@ Contents for a new portal and is preparing to create the Content Types.
 
 
 This document assumes that the reader has already read the document
-[[Entando Model]]
+[[The Entando Model]]
+[[Content Types mini-howto]]
   
   
 
@@ -58,7 +59,7 @@ to understand that a website works if its contents are well arranged.
 
 Organizing contents in Entando means putting together the types of
 information needed to build the structure of Content Types, as shown in
-the document **Content Types mini-howto**.
+the document [[Content Types mini-howto]].
 
 The Attributes Types for Contents represent the “atomic” information;
 putting them together structures the information in the portal.
