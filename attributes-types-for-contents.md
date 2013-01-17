@@ -199,18 +199,17 @@ Text attributes, each with a different name, but only the attribute with
 the role *jacms:title* will be used as the title of the web page if the
 CEO option was enabled for that page.
 
-    <roles> 
-       <role>jacms:title</role> 
-    </roles> 
+```xml
+<roles> 
+  <role>jacms:title</role> 
+</roles> 
+```
 
-  
-  
 
 The roles of attributes are not to be confused with system Roles: the
 latter is a collection of permission to associate to an Entando user.
 
-  
-  
+
 
 **Cross-Validation Attributes :**
 
@@ -221,21 +220,19 @@ such as Date and Number attributes.
 The administrator has the option to check by range (*rangestart*,
 *rangeend*) or by exact match (*value*).
 
-    <attribute name="DateStart" attributetype="Date" searcheable="true" /> 
-    <attribute name="DateEnd" attributetype="Date" searcheable="true"> 
-      <validations> 
-        <rangestart attribute="DateStart" /> 
-      </validations> 
-    </attribute> 
+```xml
+  <attribute name="DateStart" attributetype="Date" searcheable="true" /> 
+  <attribute name="DateEnd" attributetype="Date" searcheable="true"> 
+    <validations> 
+      <rangestart attribute="DateStart" /> 
+    </validations> 
+  </attribute> 
+```
 
-  
-  
 
 In the example above we find a real-life cross-validation example: the
 attribute DateEnd must be greater than DateStart .
 
-  
-  
 
 **OGNL-validation**:
 
@@ -256,26 +253,19 @@ The administrator can also specify different messages to help or to
 report errors or, alternatively, choose a key of the system label to
 use.
 
-  
-  
 
-    <attribute name="StartDate" attributetype="Date" searcheable="true"> 
-    <validations> 
-      <required>true</required> 
-      <expression evalOnValuedAttribute="true"> 
-        <ognlexpression> 
-          &lt;![CDATA[#attribute.date.after(new java.util.Date())]]&gt;
-        </ognlexpress ion>
-        <errormessage>
-          &lt;![CDATA[The start date has to be after than today]]&gt;
-        <errormessage>
-        <helpmessage>
-          &lt;![CDATA[The start date has to be after than today]]&gt;
-        </ helpmessage>
-      </expression> 
-    </validations> 
-    </attribute> 
-
+``` xml
+  <attribute name="StartDate" attributetype="Date" searcheable="true"> 
+  <validations> 
+    <required>true</required> 
+    <expression evalOnValuedAttribute="true"> 
+      <ognlexpression>&lt;![CDATA[#attribute.date.after(new java.util.Date())]]&gt;</ognlexpression>
+      <errormessage>&lt;![CDATA[The start date has to be after than today]]&gt;</errormessage>
+      <helpmessage>&lt;![CDATA[The start date has to be after than today]]&gt;</helpmessage>
+    </expression> 
+  </validations> 
+  </attribute> 
+```
   
 
 In the example above the validation is performed against a date, which
