@@ -171,7 +171,7 @@ makes sense to order bye date and Title:
 It declares whether the information should be indexed by search engine.
 
 The attributes indexed by the search engine will be used as search keys
-to find contents.; possible values are *text* or *unstored*. The default
+to find contents; possible values are *text* or *unstored*. The default
 is unstored, meaning that the attribute is not indexed.
 
 Please note that other values depend on the actual implementation of the
