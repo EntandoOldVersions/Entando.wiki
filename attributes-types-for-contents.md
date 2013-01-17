@@ -266,16 +266,18 @@ use.
   </validations> 
   </attribute> 
 ```
-  
+
 
 In the example above the validation is performed against a date, which
 must be greater than the current date.
 
-Simple attributes types
-=======================
+[top](#top)
 
-Attach
-------
+## <a id="simple"></a> Simple attributes types
+
+
+### <a id="attach"></a> Attach
+
 
 It represents the information carried by a file, which is attached to
 the content.
@@ -286,13 +288,13 @@ which can either indicate the description or the title.
 During the editing, you can select an attachment already present in the
 Resources or enter a new one.
 
-     <attribute name="Attach" attributetype="Attach" /> 
+```xml
+<attribute name="Attach" attributetype="Attach" />
+```
 
-  
-  
 
-Boolean
--------
+### <a id="boolean"></a> Boolean
+
 
 This attribute represents a boolean value which can be either true or
 false.
@@ -300,40 +302,38 @@ false.
 This attribute is rendered as two radio buttons labeled with 'yes' or
 'no'.
 
-     <attribute name="Importante" attributetype="Boolean" /> 
-      <attribute name="EventoPermanente" attributetype="Boolean" /> 
+```xml
+<attribute name="Importante" attributetype="Boolean" /> 
+<attribute name="EventoPermanente" attributetype="Boolean" /> 
+```
 
-  
-  
 
-Checkbox
---------
+### <a id="checkbox"></a> Checkbox
+
 
 This attribute behaves in the same way as boolean does -actually is an
 alternative of the Boolean attribute- but is rendered with a checkbox in
 the administration interface;
 
-    <attribute name="Importante" attributetype="Checkbox" /> 
-    <attribute name="EventoPermanente" attributetype="Checkbox" /> 
-
+```xml
+<attribute name="Importante" attributetype="Checkbox" /> 
+<attribute name="EventoPermanente" attributetype="Checkbox" /> 
+```
   
 
-Date
-----
+### <a id="date"></a> Date
 
 This attribute represents a date, tracks time within a content; it's
 often used to filter contents in list by publication date etc.
 
-  
-  
+```xml
+<attribute name="EventDate" attributetype="Date" searcheable="true" /> 
+<attribute name="EndPublicationDate" attributetype="Date" searcheable="true" />
+```
 
-      <attribute name="EventDate" attributetype="Date" searcheable="true" /> 
-      <attribute name="EndPublicationDate" attributetype="Date" searcheable="true" /> 
 
-  
+### <a id="enum"></a> Enumerator
 
-Enumerator
-----------
 
 The enumerator attribute represents a textual information which has a
 predefined set of choices.; it is rendered in the form a select in the
@@ -350,24 +350,25 @@ enumerator. By default the comma “,” is used.
 
 this attributes represents the name of the **Spring** bean to use to
 process the values of the enumerator. The name must exactly match the
-*id*******of the bean as defined in the Spring configuration file.
+**id** of the bean as defined in the Spring configuration file.
 
 A real life example would be the following, with an enumerator
 containing a list of nations:
 
-    <attribute name="Country" attributetype="Enumerator"> 
-    <![CDATA[Italy,France,Germany,U.K.,Switzerland,Belgium,Netherland]]> 
-    </attribute> 
-
-  
-  
+```xml
+<attribute name="Country" attributetype="Enumerator"> 
+  <![CDATA[Italy,France,Germany,U.K.,Switzerland,Belgium,Netherland]]> 
+</attribute> 
+```
 
 This is the simplest form of an enumerator; the next uses a minus “-” as
 separator
 
-    <attribute name="Country" separator="-" attributetype="Enumerator"> 
-    <![CDATA[Italy-France-Germany-U.K.-Switzerland-Belgium-Netherland]]> 
-    </attribute> 
+```xml
+<attribute name="Country" separator="-" attributetype="Enumerator"> 
+<![CDATA[Italy-France-Germany-U.K.-Switzerland-Belgium-Netherland]]> 
+</attribute> 
+```
 
   
   
