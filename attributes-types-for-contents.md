@@ -303,8 +303,8 @@ This attribute is rendered as two radio buttons labeled with 'yes' or
 'no'.
 
 ```xml
-<attribute name="Importante" attributetype="Boolean" /> 
-<attribute name="EventoPermanente" attributetype="Boolean" /> 
+<attribute name="Important" attributetype="Boolean" /> 
+<attribute name="RecurringEvent" attributetype="Boolean" /> 
 ```
 
 
@@ -316,8 +316,8 @@ alternative of the Boolean attribute- but is rendered with a checkbox in
 the administration interface;
 
 ```xml
-<attribute name="Importante" attributetype="Checkbox" /> 
-<attribute name="EventoPermanente" attributetype="Checkbox" /> 
+<attribute name="Important" attributetype="Checkbox" /> 
+<attribute name="RecurringEvent" attributetype="Checkbox" /> 
 ```
   
 
@@ -366,28 +366,26 @@ separator
 
 ```xml
 <attribute name="Country" separator="-" attributetype="Enumerator"> 
-<![CDATA[Italy-France-Germany-U.K.-Switzerland-Belgium-Netherland]]> 
+  <![CDATA[Italy-France-Germany-U.K.-Switzerland-Belgium-Netherland]]> 
 </attribute> 
 ```
 
-  
-  
 
 In the following example the name of the Spring bean which will handle
 the nations list, “MyExtractorBean” is explicitly declared:
 
-    <attribute name="Country" extractorBean="MyExtractorBean" attributetype="Enumerator"> 
-    <![CDATA[Italy,France,Germany,U.K.,Switzerland,Belgium,Netherland]]> 
-    </attribute> 
+```xml
+<attribute name="Country" extractorBean="MyExtractorBean" attributetype="Enumerator"> 
+  <![CDATA[Italy,France,Germany,U.K.,Switzerland,Belgium,Netherland]]> 
+</attribute> 
+```
 
-  
-  
 
 Again, the name must exactly match the the id of the bean as defined in
 the Spring configuration file.
 
-Hypertext
----------
+### <a id="html"></a> Hypertext
+
 
 This attributes holds an text which can contain HTML tags.
 
@@ -400,13 +398,13 @@ if the FCKEditor is active then the administrator can easily insert
 external links, links to page to other contents with an apposite
 toolbar.
 
-    <attribute name="CompleteDescription" attributetype="Hypertext" /> 
+```xml
+  <attribute name="CompleteDescription" attributetype="Hypertext" /> 
+```
 
-  
-  
 
-Image
------
+### <a id="image"></a> Image
+
 
 This attribute binds an image resource to the content.
 
@@ -419,38 +417,30 @@ The editor will need to specify the description accompanying the image.
 Usually the attributes of type Image are not indexed and are not used to
 filter contents.
 
-       <attribute name="Pic" attributetype="Image" /> 
+```xml
+<attribute name="Pic" attributetype="Image" /> 
+```
 
-  
-  
-
-  
-  
-
-Link
-----
+### <a id="link"></a> Link
 
 This attribute represents a hypertext link; it is normally used to
 include a link in your content: it is possible to define up to three
 types of links:
 
-1.  external links: a link which point to a location external to the
+1.  **external links**: a link which point to a location external to the
     Entando portal
+2.  **link to page**: a link which points to a page of the portal
+3.  **link to a content**: a link to another content
 
-2.  link to page: a link which points to a page of the portal
-
-3.  link to a content: a link to another content
-
-<!-- -->
-
-       <attribute name="companyEmail" attributetype="Link" /> 
-        <attribute name="Homepage" attributetype="Link" /> 
-
+```xml
+<attribute name="companyEmail" attributetype="Link" /> 
+<attribute name="Homepage" attributetype="Link" /> 
+```
   
   
 
-Longtext
---------
+### <a id="longtext"></a> Longtext
+
 
 This attribute represents a simple test; it supports several languages
 and it is normally used for small descriptions or text longer than a
@@ -460,10 +450,12 @@ It supports *maxLength*, *minLength* and *regexp*. These are shared with
 the Text attribute, which behaves in the same way, and are discussed
 later on.
 
-     <attribute name="Abstract" attributetype="Longtext" /> 
+```xml
+<attribute name="Abstract" attributetype="Longtext" /> 
+```
 
-Monotext
---------
+### <a id="monotext"></a> Monotext
+
 
 Monotext represents the information in textual form, but it supports
 only a language; it is used for all those fields which do not require
@@ -471,27 +463,34 @@ localization.
 
 Again, this supports *maxLength*, *minLength* and *regexp* .
 
-     <attribute name="CompanyName" attributetype="Monotext" /> 
+```xml
+<attribute name="CompanyName" attributetype="Monotext" /> 
+```
 
-Number
-------
+
+### <a id="number"></a> Number
+
 
 This attributes holds a number; it retains a single value for all the
 languages.
 
-       <attribute name="PracticeNumber" attributetype="Number" required="true" /> 
-        <attribute name="UserCode" attributetype="Number" /> 
-        <attribute name="MilesNumber" attributetype="Number" /> 
+```xml
+<attribute name="PracticeNumber" attributetype="Number" required="true" /> 
+<attribute name="UserCode" attributetype="Number" /> 
+<attribute name="MilesNumber" attributetype="Number" /> 
+```
 
-Text
-----
+
+### <a id="text"></a> Text
+
 
 This attribute holds a simple generic text and and supports several
 languages.
 
-       <attribute name="Title" attributetype="Text" /> 
-        <attribute name="EventPlace" attributetype="Text" /> 
-
+```xml
+<attribute name="Title" attributetype="Text" /> 
+<attribute name="EventPlace" attributetype="Text" /> 
+```
   
   
 
@@ -508,33 +507,33 @@ a number of properties are supported by all the text-like attributes:
     against the given regular expression; note how the regular
     expression is contained on a child tag on its own.
 
-<!-- -->
 
-     <attribute name="Abstract" attributetype="Text" minLength="10" maxLength="100" /> 
+```xml
+<attribute name="Abstract" attributetype="Text" minLength="10" maxLength="100" />
+```
 
-  
-  
 
-       <attribute name="eMail" attributetype="Text" > 
-            <regexp><![CDATA[[.+@\w.*]]></regexp> 
-        </attribute> 
+```xml
+<attribute name="eMail" attributetype="Text" > 
+  <regexp><![CDATA[[.+@\w.*]]></regexp> 
+</attribute> 
+```
 
-  
-  
 
-ThreeState
-----------
+### <a id="threestate"></a> ThreeState
+
 
 Similar conceptually to the Boolean attribute, this attributes allows a
 third status “unspecified” (or “none”) to be present.
 
-       <attribute name="PetAllowed" attributetype="ThreeState" required="true" /> 
+```xml
+<attribute name="PetAllowed" attributetype="ThreeState" required="true" /> 
+```
 
-  
-  
+[top](#top)
 
-Composed attribute types
-========================
+##  <a id="composed"></a> Composed attribute types
+
 
 All the attributes of the previous chapter could only retain a single
 type of information, but sometimes it is desirable to aggregate
