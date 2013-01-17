@@ -363,7 +363,7 @@ In the example above we have an Internal Page with 12 frames (again, 0 → 11)
 
 We have a number of default showlet namely *search_form*, *navigation_breadcrumbs*, *navigation_menu* while the remaining Frames were left free.
 
-Once again. The menu placed in Column 1, Box 1 (frame \#2) has been configured to display the page derived from the homepage and in the menu in the footer displays the site map e the contact-us page.
+The menu placed in the Box #1 of the first column has been configured to display all the child pages originating from the homepage, while the menu in the footer displays the site map e the contact-us page.
 
 #### <a id="inter_mkup"></a> Markup
 
