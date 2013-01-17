@@ -157,8 +157,6 @@ In this chapter we show two working Page Model examples, one for the homepage an
 
 ### <a id="home"></a> Homepage
 
-This is a possible example for the homepage; this is taken from 
-
 #### <a id="home_xml"></a> XML configuration
 
 Please do not copy and paste blindly from this document because embedded elements of the document can corrupt the resulting XML!
