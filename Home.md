@@ -7,7 +7,7 @@ Here you should find some useful guides about the development cycle of a softwar
 * [[Setup a Java development environment for the Entando Framework]]
 * [[The Entando Model]]
 * [[Mini-howtos]]
-* [[Attribute types for Contents]]
+* [[attribute types for contents]]
 
 ## Some quick links and use cases:
 * [[How to start my own portal based on _mavenized_ Entando|How to start my own portal based on mavenized Entando]]
