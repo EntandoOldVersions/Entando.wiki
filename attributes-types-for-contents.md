@@ -614,8 +614,7 @@ a person:
     <attribute name="Name" attributetype="Monotext" required="true" /> 
     <attribute name="Age" attributetype="Number" required="true" /> 
 </list> 
-xml
-
+```
 
 It is worth noting that the attributes **Name** and **Age** so that the
 system will consider the attribute valid only when both of them are
