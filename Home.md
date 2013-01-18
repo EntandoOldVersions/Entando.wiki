@@ -1,9 +1,9 @@
 # Welcome to the Entando wiki on GitHub!
-Here you should find some useful guides about the development cycle of a software based on Entando.
+
+This is the community wiki of the [Entando Platform](http://www.entando.com/portal/). [[Before starting]] you might want to read a brief introduction to the documents here contained.
 
 
 ## General Documentation
-* [[Before starting]] (a.k.a. read me first)
 * [[Setup a Java development environment for the Entando Framework]]
 * [[The Entando Model]]
 * [[Mini-howtos]]
