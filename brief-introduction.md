@@ -17,8 +17,9 @@ In the *General Documents* section are listed the following documents, mini-howt
   - [[Mini howtos]]  
   The documents contained in this page resume some of the concepts already seen in the Entando Model to deepen subjects such as Page Models, Content Types and Content Models and Showlets.
   - **[[Attributes Types for Contents]]** This document shows all the attributes that can be used to build Content Types.
-  - **[[Pattern for application services creation and integration]]** This developers-oriented document shows the way and the conventions adopted to create Application Services in the Entando core.
-  - **[[Plugins]]**
+  - **[[Pattern for application services creation and integration]]**  
+  This developers-oriented document shows the way and the conventions adopted to create Application Services in the Entando core.
+  - **[[Plugins]]**  
   This documents explains ho to create applications services in for of Entando plugins.
 
 
