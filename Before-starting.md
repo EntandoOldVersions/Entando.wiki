@@ -7,11 +7,11 @@ Please consider all the documents of this wiki as a work in progress, we are alw
 __Note__: as of Jan 2013, we are in the process of releasing new documents for the community.  
 If you follow us on [Twitter](http://twitter.com/#!/EntandoSrl), [Facebook](http://www.facebook.com/Entando) and [LinkedIn](http://www.linkedin.com/groups?about=&gid=2570784) you'll be kept informed as soon as we upload new material.
 
-## Documents organization
+## <a id="gen_doc"></a> Documents organization
 
 We are uploading and arranging the documents (and the mini-howtos) so to meet the needs of the newcomers:
 
-- in the *General Documents* section are listed the following documents, mini-howtos and guides:
+In the *General Documents* section are listed the following documents, mini-howtos and guides:
   - **Setup a Java development environment**  
     This document explains how to setup a development environment for Java developers. Those who are approaching "Entando" for the first time will find all the software needed in the first place to _run_, and then a few configuration hints to develop _on_ the Entando platform.
   - **The Entando model**  
@@ -23,7 +23,21 @@ We are uploading and arranging the documents (and the mini-howtos) so to meet th
   - **Pattern for application services creation and integration**  
   This developers-oriented document shows the way and the conventions adopted to create Application Services in the Entando core.
 
-- in the **Some quick links and use cases** we propose several step-by-step guides which address some of the most common beginner questions.
+In the **Some quick links and use cases** we propose several step-by-step guides which address some of the most common beginner questions. These documents assume that the developer already knows how to use Maven and have read the [general documentation](#gen_doc) above. The following documents are relevant to developers:
+
+- **How to start my own portal based on _mavenized_ Entando**  
+  This short guide explains how to deploy a new Entando portal project *in minutes*.
+- **How to add some Plugins to my own portal based on mavenized Entando**  
+This guide explains how to add a plugin to the Entando portal created in the previous guide
+- **What if I want to write and test a new feature in my own portal?**  
+As the portal grows, every good programmer should test new features: this short guide shows how to proceed
+- **How to port a Plugin from basic Entando to mavenized Entando**  
+This guides helps developers to port a plugin to a Mavenized version of Entando
+- **How to start a brand new Plugin**  
+The title pretty says it all!
+- **Entando in production: how to prepare a server, how to deploy your Entando based application**  
+This step-by-step guide shows to system or network administrators how to setup a _basic_ server.
+
   
 ## I need help!
 
