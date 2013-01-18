@@ -8,7 +8,6 @@ First of all welcome to the wiki of the [Entando Platform](http://www.entando.co
 * [[The Entando Model]]
 * [[Mini-howtos]]
 * [[Attributes Types for Contents]]
-* [[Pattern for application services creation and integration]]
 * [[Developers guides]]
 
 ## Some quick links and use cases:
