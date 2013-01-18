@@ -1,4 +1,4 @@
-# Before starting (a.k.a. Read Me First)
+# <a id="top"></a> Before starting (a.k.a. Read Me First)
 
 Please consider all the material of this wiki as a work in progress: we are always tuning the documentation as soon as we receive feedback from users: we consider these pages as a starting point toward a better documentation (which makes Entando a _better_ platform)
 
@@ -36,10 +36,13 @@ The title pretty says it all!
 - **[[Entando in production: how to prepare a server, how to deploy your Entando based application]]**  
 This step-by-step guide shows to system or network administrators how to setup a _basic_ server where to deploy your project.
 
-  
+[top](#top)
+
 ## I need help!
 
 The best place to ask for help is [Google groups](https://groups.google.com/forum/?fromgroups#!forum/entando)  
 All our effort is aimed at building a community so we always try our hardest to answer as soon as possible.
 
 All the relevant questions in the forum will be included in the FAQ section
+
+[top](#top) [[home]]
