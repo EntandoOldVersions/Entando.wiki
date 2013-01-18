@@ -649,7 +649,7 @@ directory  `main/webapp/WEB-INF/<PROJECT_NAME>/apsadmin/jsp/`.
 
 #### <a id="ex_card"></a> Example of the Card service JSP
 
--   `cardFinder.jsp`: this is the interface for the search card service; the search itself is handled by the Action class CardFinderAction.
+-   `cardFinder.jsp`: this is the interface for the search card service; the search itself is handled by the Action class `CardFinderAction`.
 
 -   `entryCard.jsp` generates the Card add/remove interface, handled by the Action class `CardAction`.
 
