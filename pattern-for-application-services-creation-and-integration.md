@@ -1,0 +1,1 @@
+#Pattern for application services creation and integration
