@@ -207,8 +207,7 @@ classes, JSP files, configurations, etc).
 
 For the purpose of this document we use the Personal Card Service (or
 simply `Card`) as example: you can find the actual code in the project
-portalExample
-([https://github.com/entando/portalexample](https://github.com/entando/portalexample)).  
+**portalExample** in our [Github page](https://github.com/entando/portalexample).  
 You are strongly advised to consult the implemented code as you proceed
 reading on, to have a look to the code in its entirety.
 
