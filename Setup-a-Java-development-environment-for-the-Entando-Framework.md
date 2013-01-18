@@ -292,4 +292,4 @@ To modify the *PATH* system variable is it sufficient to follow these steps:
 ;%M2%;%JAVA_HOME%;%CATALINA_HOME%\bin;
 ```
 
-[top](#toc)
+[Top](#toc) [[Home]]
