@@ -372,42 +372,27 @@ between the default **portDataSource** or **servDataSource** (which always
 exist in a Entando installation) and the new data sources eventually
 created for the new service.
 
-### jUnit tests for the Data Layer and Business Layer
+### <a id="junit"></a> jUnit tests for the Data Layer and Business Layer
 
 Every service in the DAO must be tested in its public methods. In other
 words it's necessary to:
 
--   create a java class named `<PROJECT_NAME>ConfigUtils` (in the
-    package `org.entando.entando.<PROJECT_NAME>`) which extends the
-    class `ConfigUtils`; the methods `getSpringConfigFilePaths` must be
-    overridden as well; you may want to override the method
-    `closeDataSources` too.  
-    The former provides the path for the configuration files of the new
-    service needed by Spring, the latter handles the database connection
-    closure of the new datasources.
+-   create a java class named `<PROJECT_NAME>ConfigUtils` (in the package `org.entando.entando.<PROJECT_NAME>`) which extends the class `ConfigUtils`.  
+The methods `getSpringConfigFilePaths` must be  overridden as well; you might also want to override the method `closeDataSources` too.  
+The former provides the path for the configuration files of the new service needed by Spring, the latter handles the database connection closure of the new datasources.
 
--   create a java class `<PROJECT_NAME>BaseTestCase` (in the package
-    `org.entando.entando.<PROJECT_NAME>.aps`) which extends the class
-    `com.agiletec.aps.BaseTestCase`.  
-    Override the method `getConfigUtils` so that it returns an instance
-    of `<PROJECT_NAME>ConfigUtils` (that is, the class previously
-    created).
+-   create a java class `<PROJECT_NAME>BaseTestCase` (in the package `org.entando.entando.<PROJECT_NAME>.aps`) which extends the class `com.agiletec.aps.BaseTestCase`.  
+Override the method `getConfigUtils` so that it returns an instance of `<PROJECT_NAME>ConfigUtils` (that is, the class previously created).
 
--   Create the test classes `Test<NAME_OF_THE_HANDLED_OBJECT>Manager`
-    and, if needed, the `Test<NAME_OF_THE_HANDLED_OBJECT>DAO` in the
-    package
-    `org.entando.entando.<PROJECT_NAME>.aps.system.services.<NAME_OF_THE_HANDLED_OBJECT>`Such
-    classes must extend the classes previously created; remember to test
-    all the public methods of the new service.  
-    Under normal circumstances you don't have to make specific tests for
-    the DAO methods: DAO problems will eventually emerge testing against
-    the manager itself.
+-   Create the test classes `Test<NAME_OF_THE_HANDLED_OBJECT>Manager` and, if needed, the `Test<NAME_OF_THE_HANDLED_OBJECT>DAO` in the package `org.entando.entando.<PROJECT_NAME>.aps.system.services.<NAME_OF_THE_HANDLED_OBJECT>`.  
+Such classes must extend the classes previously created; remember to test all the public methods of the new service. Under normal circumstances you don't have to make specific tests for the DAO methods: DAO problems will eventually emerge testing against the manager itself.
 
 To check a service we have to invoke it in every test class; this is
 done with a code similar to the following:
 
+```
     ImyServiceManager myServiceManager =  (ImyServiceManager)  this.getService(MyProjectSystemConstants.MY_SERVICE_MANAGER);
-
+```
   
 In order to test a DAO you have to explicitly create it in the same way
 Spring does, declaring the datasource as well as the beans required as
@@ -415,8 +400,12 @@ dependencies.
 That is, you have to code something similar to the following code in
 your test class:
 
-    DataSource dataSource = (DataSource)  this.getApplicationContext().getBean("dataSourceName");MyServiceDAO myServiceDao = new MyServiceDAO();myServiceDao.setDataSource(dataSource);
-
+```
+    DataSource dataSource = (DataSource)  this.getApplicationContext().getBean("dataSourceName");
+    ...
+    MyServiceDAO myServiceDao = new MyServiceDAO();
+    myServiceDao.setDataSource(dataSource);
+```
   
 Two databases, namely `<PROJECT_NAME>testPort` and
 `<PROJECT_NAME>testServ`, are provided for testing purposes. They
@@ -425,7 +414,11 @@ reflect their "production" counterparts, the `<PROJECT_NAME>Port` and
 If the new service requires additional databases they all must have a
 test and a production version as well.
 
-    public void testNomeMetodoDaTestare() {    ........}
+```
+    public void testNameOfMethodToTest() {
+      ........
+    }
+```
 
 When creating test methods it's important to plan the restore of the
 data in the state they were prior the execution of the tests, whatever
@@ -434,7 +427,7 @@ This assures the coherence and the correctness of the following tests:
 you don't want a failed test to cause a succession of failures in
 different classes whose tests previously where successful!
 
-### How to extend existing Entando Managers
+### <a id="extend"></a> How to extend existing Entando Managers
 
 If the newly born service alters existing managers (by either
 integrating or modifying functionalities) you are strongly advised *to
@@ -445,16 +438,28 @@ Spring configuration file of your service the ID of the service must
 perfectly match the name of the core service that we are going to
 extend.
 
-#### Example of a possible extension of the core UserManager
+#### <a id="ex_ext"></a> Example of a possible extension of the core UserManager
 
-    <bean id="UserManager"  class="it.projectname.aps.system.services.user.UserManager" parent="abstractService" > <property name="userDAO" > <bean class="it.projectname.aps.system.services.user.UserDAO"> <property name="dataSource" ref="servDataSource" /> </bean> </property> <property name="configManager" ref="BaseConfigManager"/></bean>
-
+```xml
+  <bean id="UserManager" class="it.projectname.aps.system.services.user.UserManager" 
+    	parent="abstractService" >
+  	<property name="userDAO" >
+  		<bean class="it.projectname.aps.system.services.user.UserDAO">
+  			<property name="dataSource" ref="servDataSource" />
+  			<property name="encrypter">
+  				<bean class="com.agiletec.aps.util.DefaultApsEncrypter"></bean>
+  			</property>
+  		</bean>
+  	</property>
+  	<property name="configManager" ref="BaseConfigManager"/>
+  </bean>
+```
   
 In example above, the new `UserManager` bean substitutes, having the
 same name, the one of the Entando core. Remember to insert all the
 properties found in the declaration of the core bean in the new one.
 
-### Presentation Layer - Administration Area
+### <a id="admin_area"></a> Presentation Layer - Administration Area
 
 The most of the Application services will need an administration
 interface.  
@@ -466,7 +471,7 @@ whose controls are displayed in the Administration Area.
 The new service must present the sources to manage the back-end
 interfaces developed following the same structure used in the core.
 
-### Implementation
+### <a id="implement"></a> Implementation
 
 Create the package -outside the Core path!- respecting the schema used
 in Entando 3.0, as stated earlier.
@@ -499,9 +504,13 @@ create the finder action class which manages the search operations.
 Any action class must have a corresponding Spring configuration file;
 the syntax to use is close to the one shown in the example below:
 
-    <bean id="cardAction" scope=”prototype”  class="org.entando.entando.projectname.apsadmin.card.CardAction"  parent="abstractBaseAction" ></bean>
+```xml
+  <bean id="cardAction" scope=”prototype”  
+    class="org.entando.entando.projectname.apsadmin.card.CardAction"  parent="abstractBaseAction" >
+  </bean>
+```
 
-Important: the scope of the bean of the action classes must be
+**Important**: the scope of the bean of the action classes must be
 "*prototype*" and care must be taken when defining the bean: it must not
 match any other bean id of the core, unless we are extending an existing
 service, as we have already seen.
@@ -522,8 +531,35 @@ implemented. These definitions follow the Struts² rules: there is one
 definition for every action which can be triggered by users from the
 user interface.
 
-    <struts>    <package name="projectname_do/Card" namespace="/do/Card" extends="japs-default"> ....        <action name="list" class="cardFinderAction">            <result type="tiles">admin.Card.list</result>          <interceptor-ref name="japsDefaultStack"><param  name="requestAuth.requiredPermission">superuser</param></interceptor-ref>        </action>        <action name="search" class="cardFinderAction">            <result type="tiles">admin.Card.list</result>           <interceptor-ref name="japsDefaultStack"><param      name="requestAuth.requiredPermission">superuser</param></interceptor-ref>        </action>        <action name="new" class="cardAction" method="newCard">            <result type="tiles">admin.Card.entry</result>            <interceptor-ref name="japsDefaultStack"><param name="requestAuth.requiredPermission">superuser</param></interceptor-ref>        </action>        ....    </package></struts>
+````xml
+<struts>
+  <package name="projectname_do/Card" namespace="/do/Card"
+		extends="entando-default">
+    ....
+  	<action name="list" class="cardFinderAction">
+			<result type="tiles">admin.Card.list</result>
+			<interceptor-ref name="entandoDefaultStack">
+				<param name="requestAuth.requiredPermission">superuser</param>
+			</interceptor-ref>
+		</action>
 
+		<action name="search" class="cardFinderAction">
+			<result type="tiles">admin.Card.list</result>
+			<interceptor-ref name="entandoDefaultStack">
+				<param name="requestAuth.requiredPermission">superuser</param>
+			</interceptor-ref>
+		</action>
+
+		<action name="new" class="cardAction" method="newCard">
+			<result type="tiles">admin.Card.entry</result>
+			<interceptor-ref name="entandoDefaultStack">
+				<param name="requestAuth.requiredPermission">superuser</param>
+			</interceptor-ref>
+		</action>
+		....
+	</package>
+</struts>
+```
   
 Note: the name of the Struts² package must present as prefix the name of
 the project.  
@@ -531,24 +567,13 @@ Furthermore, we can see how Entando enforces privilege checks on backend
 interface using the various stacks:
 
   
+-   `entandoDefaultStack`: this is the default for the actions of the Administration view which need specific permissions to be executed (eg. check for the user permission when accessing the Administration area). This stack does not enforce validation or range check of the submitted parameters. This stack requires the explicit declaration of the permission needed to execute the action in the requiredPermission tag.
 
--   `japsDefaultStack`: this is the default for the actions of the
-    Administration view which need specific permissions to be executed
-    (eg. check for the user permission when accessing the Administration
-    area). This stack does not enforce validation or range check of the
-    submitted parameters. This stack requires the explicit declaration
-    of the permission needed to execute the action in the
-    requiredPermission tag.
+-   `entandoValidationStack`: extension of the entandoDefaultStack with the addition of validation checks.
 
--   `japsValidationStack`: extension of the japsDefaultStack with the
-    addition of validation checks.
+-   `entandoFreeStack`: this stack is to be used for actions both internal and external to the Administration area, which require neither permission nor validation checks.
 
--   `japsFreeStack`: this stack is to be used for actions both internal
-    and external to the Administration area, which require neither
-    permission nor validation checks.
-
--   `japsFreeValidationStack`: extension of the japsFreeStack stack with
-    validation check enabled.
+-   `entandoFreeValidationStack`: extension of the entandoFreeValidationStack stack with validation check enabled.
 
   
 
@@ -562,17 +587,17 @@ Create a new `<PROJECT_NAME>-struts.xml` in the directory
 configuration files of the new actions of the project and is similar to
 the following example:
 
+```xml
     <struts> <include file="org/entando/entando/projectname/apsadmin/card/card.xml"/></struts>
+```
 
-  
-  
 
 The xml file containing the definitions of the various actions of the
 project must be declared in the parameter `Struts2Config` within the
 `main/webapp/WEB-INF/web.xml` file.  
 As always the definition must be inserted in the last position.
 
-### Internationalization and localization
+### <a id="local"></a>  Internationalization and localization
 
 The property files reside in the same directory of the newly created
 Action classes and provide support for the Internationalization
@@ -601,52 +626,32 @@ following groups:
 
 -   string used by the validation files
 
-### Testing Actions with jUnit
+### <a id="test"></a> Testing Actions with jUnit
 
-  
-  
 
 To create the proper environment and the classes to test new newly
 created actions you have to:  
   
-  
 
--   create a java class named `<PROJECT_NAME>ConfigUtils` (or use the
-    class used to test the manager methods) which extends the class
-    `ConfigUtils`, in
-    `test/java/org/entando/entando/<``PROJECT_NAME>`.The methods
-    `getSpringConfigFilePaths` and, optionally, `closeDataSources` must
-    be extended as well. The former provide the path for the
-    configuration files of the new service needed by Spring, the latter
-    handles the database connection closure of the new datasources.
+-   create a java class named `<PROJECT_NAME>ConfigUtils` (or use the class used to test the manager methods) which extends the class `ConfigUtils`, in `.../src/test/java/org/entando/entando/<``PROJECT_NAME>`.  
+The methods `getSpringConfigFilePaths` and, optionally, `closeDataSources` must be extended as well.  
+The former provide the path for the configuration files of the new service needed by Spring, the latter handles the database connection closure of the new datasources.
 
--   Create a java class `<PROJECT_NAME>ApsAdminTestCase` in
-    `test/java/org/entando/entando/<PROJECT_NAME>/apsadmin` which
-    extends the class `com.agiletec.apsadmin.ApsAdminBaseTestCase`, then
-    override the method `getConfigUtils` (so that it returns an instance
-    of the class previously created) and the `setInitParameters` (so to
-    load the definitions stored in the various Struts XML files needed
-    to test your actions.)
+-   Create a java class `<PROJECT_NAME>ApsAdminTestCase` in `.../src/test/java/org/entando/entando/<PROJECT_NAME>/apsadmin` which extends the class `com.agiletec.apsadmin.ApsAdminBaseTestCase`, then override the method `getConfigUtils` (so that it returns an instance of the class previously created) and the `setInitParameters` (so to load the definitions stored in the various Struts XML files needed to test your actions.)
 
--   Create the Action classes named
-    `Test<NAME_OF_THE_HANDLED_OBJECT>Action` which extends the class of
-    the previous step.  
-    Here you will place and organize your unit test having care to
-    always restore the database(if any) at the end of each test.
+-   Create the Action classes named `Test<NAME_OF_THE_HANDLED_OBJECT>Action` which extends the class of the previous step.  
+Here you will place and organize your unit test having care to always restore the database(if any) at the end of each test.
 
-### Creation of the JSP for the Administration area
+### <a id="jsp"></a> Creation of the JSP for the Administration area
 
 All the JSP files composing the user interfaces are located in the
-directory  
-`main/webapp/WEB-INF/<PROJECT_NAME>/apsadmin/jsp/`.
+directory  `main/webapp/WEB-INF/<PROJECT_NAME>/apsadmin/jsp/`.
 
-#### Example of the Card service JSP
+#### <a id="ex_card"></a> Example of the Card service JSP
 
--   `cardFinder.jsp`: this is the interface for the search card service;
-    the search itself is handled by the Action class CardFinderAction.
+-   `cardFinder.jsp`: this is the interface for the search card service; the search itself is handled by the Action class CardFinderAction.
 
--   `entryCard.jsp` generates the Card add/remove interface, handled by
-    the Action class `CardAction`.
+-   `entryCard.jsp` generates the Card add/remove interface, handled by the Action class `CardAction`.
 
 The (JSP) interfaces must be declared inside the template called
 `main.layout` in the file `main/webapp/WEB-INF/apsadmin/tiles.xml` that
@@ -664,13 +669,9 @@ The tiles configuration must be declared within the parameter
 descriptor file `web.xml` of the web application.  
 Once again, it must be placed in the last position.
 
-  
-  
 
-### Creation of a new voice in the Administration Area
+### <a id="new"></a> Creation of a new voice in the Administration Area
 
-  
-  
 
 To add a new element in the Plugin menu create in the directory
 `main/webapp/WEB-INF/<PROJECT_NAME>/apsadmin/jsp/common/template/` a
@@ -683,13 +684,20 @@ created.
 
 A possible declaration of the menu is the following:
 
-    <bean id="cardPluginSubMenu" class="com.agiletec.apsadmin.system.plugin.PluginSubMenuContainer" > <property name="subMenuFilePath"> <value>/WEB-INF/projectname/apsadmin/jsp/common/template/subMenu.jsp</value> </property></bean>
-
+```xml
+  <bean id="cardPluginSubMenu"
+		class="com.agiletec.apsadmin.system.plugin.PluginSubMenuContainer">
+		<property name="subMenuFilePath">
+			<value>/WEB-INF/projectname/apsadmin/jsp/common/template/subMenu.jsp
+			</value>
+		</property>
+	</bean>
+```
   
 Following carefully these steps the new menu item will be included in
 the `Plugin` menu in the administration area.
 
-### Modify the existing administration area interfaces
+### <a id="modify"></a> Modify the existing administration area interfaces
 
 If the Application service is going to modify exinsting interfaces for
 any reason (eg. integration of new modules, link or whatever) you are
@@ -702,10 +710,16 @@ An example of a possible redefinition of the "Pages Tree" interface
 would be to copy the following definition in the files
 `<PROJECT_NAME>-tiles.xml`:
 
-    <definition extends="main.layout" name="admin.Page.viewTree">    <put-attribute name="title" value="title.pageManagement" />   <put-attribute name="extraResources"       value="/WEB-INF/apsadmin/jsp/common/template/extraresources/pageTree.jsp" />   <put-attribute name="body"         value="/WEB-INF/<PROJECT_NAME>/apsadmin/jsp/page/pageTree.jsp" /></definition>
+```xml
+<definition extends="main.layout" name="admin.Page.viewTree">
+  <put-attribute name="title" value="title.pageManagement" />
+	<put-attribute name="extraResources"
+		value="/WEB-INF/apsadmin/jsp/common/template/extraresources/pageTree.jsp" />
+	<put-attribute name="body"
+		value="/WEB-INF/projectname/apsadmin/jsp/page/pageTree.jsp" />
+</definition>
+```
 
-  
-  
 
 where the `admin.Page.viewTree` is the ID of the interface of the page
 tree handler.
@@ -714,13 +728,10 @@ The path of the JSP must be the same of the JSP files of the interface
 to extend *with the solely exclusion* of the root directory of your
 project.
 
-  
-  
 
 Whenever it's possible please follow these guidelines: if the new
 service adds some new functionality extending the existing ones, a good
 practice is to use the submenu technique showed for the plugins so to
 create the entry point for the new service.
 
-  
-
+[top](#top)
