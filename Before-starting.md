@@ -30,13 +30,13 @@ In the **Some quick links and use cases** we propose several step-by-step guides
 - **[[How to add some Plugins to my own portal based on mavenized Entando]]**  
 This guide explains how to add a plugin to the Entando portal created in the previous guide
 - **[[What if I want to write and test a new feature in my own portal?]]**  
-As the portal grows, every good programmer should test new features: this short guide shows how to proceed
+As the portal grows, every good programmer should test new features: this short guide gives very useful hints
 - **[[How to port a Plugin from basic Entando to mavenized Entando]]**  
 This guides helps developers to port a plugin to a Mavenized version of Entando
 - **[[How to start a brand new Plugin]]**  
 The title pretty says it all!
 - **[[Entando in production: how to prepare a server, how to deploy your Entando based application]]**  
-This step-by-step guide shows to system or network administrators how to setup a _basic_ server.
+This step-by-step guide shows to system or network administrators how to setup a _basic_ server where to deploy your project.
 
   
 ## I need help!
