@@ -12,7 +12,7 @@ If you follow us on [Twitter](http://twitter.com/#!/EntandoSrl), [Facebook](http
 We are uploading and arranging the documents (and the mini-howtos) so to meet the needs of the newcomers:
 
 In the *General Documents* section are listed the following documents, mini-howtos and guides:
-  - **[[Setup a Java development environment]]**  
+  - **[[Setup a Java development environment for the Entando Framework]]**  
     This document explains how to setup a development environment for Java developers. Those who are approaching "Entando" for the first time will find all the software needed in the first place to _run_, and then a few configuration hints to develop _on_ the Entando platform.
   - **[[The Entando model]]**  
     This is an overall view of the model of the framework. Users, Groups, Contents etc. are introduced from an high level perspective, without going too deep in the subject.
