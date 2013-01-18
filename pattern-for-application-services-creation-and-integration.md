@@ -231,7 +231,7 @@ Create the package, external to the core classes, respecting the same
 schema used by the core.
 
 For instance, if the new service is called *Card*, the resulting name
-will be  `org.entando``.entando.<PROJECT_NAME>.aps.system.services.card.CardManager`.
+will be  `org.entando.entando.<PROJECT_NAME>.aps.system.services.card.CardManager`.
 
 Create an interface, namely known as *service signature*, which respects
 the following syntax `I<NAME_OF_THE_HANDLED_OBJECT>Manager`.
