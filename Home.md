@@ -8,6 +8,7 @@ Here you should find some useful guides about the development cycle of a softwar
 * [[The Entando Model]]
 * [[Mini-howtos]]
 * [[Attributes Types for Contents]]
+* [[Pattern for application services creation and integration]]
 
 ## Some quick links and use cases:
 * [[How to start my own portal based on _mavenized_ Entando|How to start my own portal based on mavenized Entando]]
