@@ -8,8 +8,8 @@ First of all welcome to the wiki of the [Entando Platform](http://www.entando.co
 * [[The Entando Model]]
 * [[Mini-howtos]]
 * [[Attributes Types for Contents]]
-* Developers guide - [[Pattern for application services creation and integration]]
-* Developers guide - [[Plugins]]
+* [[Pattern for application services creation and integration]]
+* [[Plugins]]
 
 ## Some quick links and use cases:
 * [[How to start my own portal based on _mavenized_ Entando|How to start my own portal based on mavenized Entando]]
