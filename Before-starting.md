@@ -25,7 +25,7 @@ In the *General Documents* section are listed the following documents, mini-howt
 
 In the **Some quick links and use cases** we propose several step-by-step guides which address some of the most common beginner questions. These documents assume that the developer already knows how to use Maven and have read the [general documentation](#gen_doc) above. The following documents are relevant to developers:
 
-- **[[How to start my own portal based on _mavenized_ Entando]]**  
+- **[[How to start my own portal based on mavenized Entando]]**  
   This short guide explains how to deploy a new Entando portal project *in minutes*.
 - **[[How to add some Plugins to my own portal based on mavenized Entando]]**  
 This guide explains how to add a plugin to the Entando portal created in the previous guide
