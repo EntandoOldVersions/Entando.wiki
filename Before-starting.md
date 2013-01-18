@@ -11,13 +11,17 @@ If you follow us on [Twitter](http://twitter.com/#!/EntandoSrl), [Facebook](http
 
 We are uploading and arranging the documents (and the mini-howtos) so to meet the needs of the newcomers:
 
-- in the **General Documents** section are listed
-  - Setup a Java development environment  
+- in the *General Documents* section are listed the following documents, mini-howtos and guides:
+  - **Setup a Java development environment**  
     This document explains how to setup a development environment for Java developers. Those who are approaching "Entando" for the first time will find all the software needed in the first place to _run_, and then a few configuration hints to develop _on_ the Entando platform.
-  - The Entando model  
+  - **The Entando model**  
     This is an overall view of the model of the framework. Users, Groups, Contents etc. are introduced from an high level perspective, without going too deep in the subject.
-  - Mini howtos  
+  - **Mini howtos**  
   The documents contained in this page resume some of the concepts already seen in the Entando Model to deepen subjects such as Page Models, Content Types and Content Models and Showlets.
+  - **Attributes Types for Contents**  
+ This document shows all the attributes that can bge used to build Content types.
+  - **Pattern for application services creation and integration**  
+  This developers-oriented document shows the way and the conventions adopted to create Application Services in the Entando core.
 
 - in the **Some quick links and use cases** we propose several step-by-step guides which address some of the most common beginner questions.
   
