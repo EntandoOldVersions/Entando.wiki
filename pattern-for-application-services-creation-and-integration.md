@@ -733,4 +733,4 @@ service adds some new functionality extending the existing ones, a good
 practice is to use the submenu technique showed for the plugins so to
 create the entry point for the new service.
 
-[top](#top)
+[Top](#top) [[Home]]
