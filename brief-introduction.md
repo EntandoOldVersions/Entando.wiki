@@ -16,10 +16,11 @@ In the *General Documents* section are listed the following documents, mini-howt
     This is an overall view of the model of the framework. Users, Groups, Contents etc. are introduced from an high level perspective, without going too deep in the subject.
   - [[Mini howtos]]  
   The documents contained in this page resume some of the concepts already seen in the Entando Model to deepen subjects such as Page Models, Content Types and Content Models and Showlets.
-  - **[[Attributes Types for Contents]]**  
- This document shows all the attributes that can bge used to build Content types.
-  - **[[Pattern for application services creation and integration]]**  
-  This developers-oriented document shows the way and the conventions adopted to create Application Services in the Entando core.
+  - **[[Attributes Types for Contents]]** This document shows all the attributes that can be used to build Content Types.
+  - **[[Pattern for application services creation and integration]]** This developers-oriented document shows the way and the conventions adopted to create Application Services in the Entando core.
+  - **[[plugins]]**
+  This documents explains ho to create applications services in for of Entando plugins.
+
 
 In the **Some quick links and use cases** we propose several step-by-step guides which address some of the most common beginner questions. These documents assume that the developer already knows how to use Maven and have read the [general documentation](#gen_doc) above. The following documents are relevant to developers:
 
