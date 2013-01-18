@@ -1,4 +1,4 @@
-# Pattern for application services creation and integration**
+# Pattern for application services creation and integration
 
 
 ***Provide Entando with new application services***
@@ -165,7 +165,7 @@ whose primary target is to invoke a precise succession of services
 (coherency of the URL, user privilege checks etc) which will finally
 result in the rendering of the requested page.
 
-### <a id="top"></a> Administration View
+### <a id="admin_view"></a> Administration View
 
 
 This is the area reserved for administration of the various elements of
