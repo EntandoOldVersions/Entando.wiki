@@ -16,7 +16,8 @@ In the *General Documents* section are listed the following documents, mini-howt
     This is an overall view of the model of the framework. Users, Groups, Contents etc. are introduced from an high level perspective, without going too deep in the subject.
   - [[Mini howtos]]  
   The documents contained in this page resume some of the concepts already seen in the Entando Model to deepen subjects such as Page Models, Content Types and Content Models and Showlets.
-  - **[[Attributes Types for Contents]]** This document shows all the attributes that can be used to build Content Types.
+  - **[[Attributes Types for Contents]]**  
+This document shows all the attributes that can be used to build Content Types.
   - **[[Pattern for application services creation and integration]]**  
   This developers-oriented document shows the way and the conventions adopted to create Application Services in the Entando core.
 
