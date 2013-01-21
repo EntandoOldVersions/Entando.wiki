@@ -548,4 +548,4 @@ This produces a list configured by the CMS.
 <c:set var="group" value="${null}" scope="request" />
 ```
 
-[Top](#top) [[Home]]
+[top](#top)

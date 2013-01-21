@@ -413,4 +413,4 @@ As you can see, the Search Form and the Breadcrumbs menu have been included insi
 
 The following \<div\> tags organize the page in two columns: four Frames available in the first and five in the second. The last frame (\#11) is inside a \<div\> on its own.
 
-[Top](#top) [[Home]]
+[top](#top)

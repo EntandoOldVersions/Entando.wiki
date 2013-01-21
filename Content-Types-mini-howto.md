@@ -356,4 +356,4 @@ same task, this is just an example taken from an actual portal.
 </contenttype>
 ```
 
-[Top](#top) [[Home]]
+[top](#top)
