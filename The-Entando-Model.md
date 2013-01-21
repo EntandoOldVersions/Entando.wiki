@@ -451,4 +451,4 @@ The plugin introducing new functionalities without affecting in any manner the e
 
 The Plugins that extend or modify the existing core functionalities are defined Modification .
 
-[Top](#top) [[Home]]
+[top](#top)
