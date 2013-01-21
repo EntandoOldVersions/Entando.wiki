@@ -451,4 +451,4 @@ administration area with the following values:
 </p>
 ```
 
-[Top](#top) [[Home]]
+[top](#top)
