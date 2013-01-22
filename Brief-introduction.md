@@ -14,10 +14,8 @@ In the *General Documents* section are listed the following documents, mini-howt
     This document explains how to setup a development environment for Java developers. Those who are approaching "Entando" for the first time will find all the software needed in the first place to _run_, and then a few configuration hints to develop _on_ the Entando platform.
   - **[[The Entando model]]**  
     This is an overall view of the model of the framework. Users, Groups, Contents etc. are introduced from an high level perspective, without going too deep in the subject.
-  - [[Mini howtos]]  
-  The documents contained in this page resume some of the concepts already seen in the Entando Model to deepen subjects such as Page Models, Content Types and Content Models and Showlets.
-  - **[[Attributes Types for Contents]]**  
-This document shows all the attributes that can be used to build Content Types.
+  - [[Build an Entando portal]]  
+  The documents contained in this page resume some of the concepts already seen in the Entando Model, to deepen subjects such as Pages, Contents and Showlets; the aim is to provide quick information to build a portal.
   - **[[Pattern for application services creation and integration]]**  
   This developers-oriented document shows the way and the conventions adopted to create Application Services in the Entando core.
   - **[[Plugins]]**  
