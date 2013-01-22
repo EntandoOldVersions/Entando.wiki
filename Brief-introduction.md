@@ -44,4 +44,4 @@ All our effort is aimed at building a community so we always try our hardest to 
 
 All the relevant questions in the forum will be included in the FAQ section
 
-[Top](#top) [[Home]]
+[Top](#top)
