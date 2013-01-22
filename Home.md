@@ -6,7 +6,7 @@ First of all welcome to the wiki of the [Entando Platform](http://www.entando.co
 ## General Documentation
 * [[Setup a Java development environment for the Entando Framework]]
 * [[The Entando Model]]
-* [[Mini-howtos]]
+* [[Build Entando portal]]
 * [[Attribute Types for Contents]]
 * [[Pattern for application services creation and integration]]
 
