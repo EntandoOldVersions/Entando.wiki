@@ -48,7 +48,7 @@ Since Maven helps us a lot in the project management, you must have a strong und
 ### <a id="prereq"></a> Prerequisites
 
 
-This document assumes that reader has at least a grasp on the document [[Pattern for application services creation and integration]]
+This document assumes that reader has a a grasp on the document [[Pattern for application services creation and integration]] and a working development environment as described in [[Setup a Java development environment for the Entando Framework]]
 
 [top](#top)
 
