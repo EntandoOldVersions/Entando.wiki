@@ -16,14 +16,13 @@
   - [What about plugin dependencies?](#plug_dep)
 - [Plugin pattern](#plug_pattern)
   - [Sources](#sources)
-  - [Documentation](#documentation)
   - [Naming conventions](#naming)
   - [Beans (Spring Objects) of the Plugin core] (#bean_core)
   - [Beans (Spring Objects) of the Actions (Struts² Objects)](#bean_obj)
   - [Tiles](#tiles)
   - [I18n](#i18)
   - [Permissions](#permissions)
-  - [Bean for a sub-menu in the admin area](#admin)
+  - [Bean for a sub-menu in the administration area](#admin)
   - [Database tables](#db_table)
   - [Configuration items](#config)
   - [Static resources](#resources)
@@ -253,103 +252,91 @@ This chapter shows the general rules to follow when developing a plugin. Using t
 Let's have a look to the `entando-plugin-myspecialthingy`:
 
 
-└── src  
-├── main  
-│ ├── java  
-│ │ └── com  
-│ │ └── mycompany  
-│ │ └── plugins  
-│ │ └── jpmyspecialthingy  
-│ │ ├── aps  
-│ │ └── apsadmin  
-│ ├── resources  
-│ │ ├── api  
-│ │ │ └── plugins  
-│ │ │ └── jpmyspecialthingy  
-│ │ │ └── aps  
-│ │ ├── shortcuts  
-│ │ │ └── plugins  
-│ │ │ └── jpmyspecialthingy  
-│ │ │ └── apsadmin  
-│ │ └── spring  
-│ │ └── plugins  
-│ │ └── jpmyspecialthingy  
-│ │ ├── aps  
-│ │ │ └── managers  
-│ │ └── apsadmin  
-│ ├── sql  
-│ │ ├── mysql  
-│ │ └── postgresql  
-│ ├── tld  
-│ │ └── plugins  
-│ │ └── jpmyspecialthingy  
-│ └── webapp  
-│ ├── resources  
-│ │ └── plugins  
-│ │ └── jpmyspecialthingy  
-│ │ └── administration  
-│ │ ├── css  
-│ │ ├── img  
-│ │ └── js  
-│ └── WEB-INF  
-│ └── plugins   
-│ └── jpmyspecialthingy  
-│ ├── aps  
-│ │ └── jsp  
-│ └── apsadmin  
-│ └── jsp  
-│ └── common  
-│ └── template  
-│ └── extraresources  
-└── test  
-├── java  
-│ └── com  
-│ └── mycompany  
-│ └── plugins  
-│ └── jpmyspecialthingy  
-│ ├── aps  
-│ └── apsadmin  
-├── resources  
-│ └── spring  
-└── sql  
-├── mysql  
-└── postgresql  
+```
+└── src
+    ├── main
+    │ ├── java
+    │ │ └── com
+    │ │     └── mycompany
+    │ │         └── plugins
+    │ │             └── jpmyspecialthingy
+    │ │                 ├── aps
+    │ │                 └── apsadmin
+    │ ├── resources
+    │ │ ├── api
+    │ │ │ └── plugins
+    │ │ │     └── jpmyspecialthingy
+    │ │ │         └── aps
+    │ │ ├── shortcuts
+    │ │ │ └── plugins
+    │ │ │     └── jpmyspecialthingy
+    │ │ │         └── apsadmin
+    │ │ └── spring
+    │ │     └── plugins
+    │ │         └── jpmyspecialthingy
+    │ │             ├── aps
+    │ │             │ └── managers
+    │ │             └── apsadmin
+    │ ├── sql
+    │ │ ├── mysql
+    │ │ └── postgresql
+    │ ├── tld
+    │ │ └── plugins
+    │ │     └── jpmyspecialthingy
+    │ └── webapp
+    │     ├── resources
+    │     │ └── plugins
+    │     │     └── jpmyspecialthingy
+    │     │         └── administration
+    │     │             ├── css
+    │     │             ├── img
+    │     │             └── js
+    │     └── WEB-INF
+    │         └── plugins
+    │             └── jpmyspecialthingy
+    │                 ├── aps
+    │                 │ └── jsp
+    │                 └── apsadmin
+    │                     └── jsp
+    │                         └── common
+    │                             └── template
+    │                                 └── extraresources
+    └── test
+        ├── java
+        │ └── com
+        │     └── mycompany
+        │         └── plugins
+        │             └── jpmyspecialthingy
+        │                 ├── aps
+        │                 └── apsadmin
+        ├── resources
+        │ └── spring
+        └── sql
+            ├── mysql
+            └── postgresql
+```
 
 
-If you have read the Maven standard directory layout
-[here](http://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html)
+If you have read the Maven standard 
+[directory layout](http://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html)
 you will find yourself comfortable with the layout above.
 
 The `src` directory contains all the sources and resources of the
 artifact:
 
--   `main`: contains the sources organized by technology, `java`, in
-    directories which are the reversed domain of your company. Sources
-    are entirely contained in the directory matching the plugin code,
-    inside `plugins`. This is to put all the artifacts of the same
-    organization inside in the same place. The usual arrangement of the
-    code in `aps` and `apsadmin` shouldn't surprise you.
+-   `main`: contains the sources organized by technology, `java`, in     directories which are the reversed domain of your company. Sources are entirely contained in the directory matching the plugin code, inside `plugins`. This is to put all the artifacts of the same organization inside in the same place. The usual arrangement of the code in `aps` and `apsadmin` shouldn't surprise you.
 
--   `resources`: the resources needed by the plugin to work. They are
-    divided in `api` (declaration of the web API supported), `shortcuts`
-    (declaration of the shortcut available) and `spring` (definitions of
-    the beans of the system services)
+-   `resources`: the resources needed by the plugin to work. They are divided in `api` (declaration of the web API supported), `shortcuts` (declaration of the shortcut available) and `spring` (definitions of the beans of the system services)
 
--   `sql`: contains the database update scripts either for `mysql` and
-    `postgres`
+-   `sql`: contains the database update scripts either for `mysql` and `postgres`
 
--   `tld`: as for sources, TLD files are organized inside a `plugins`
-    directory and grouped by plugin code
+-   `tld`: as for sources, TLD files are organized inside a `plugins` directory and grouped by plugin code
 
--   `webapp`: here are contained the web application sources. Static
-    resources images, CSS and javascripts are grouped in `resources`;
-    finally `WEB-INF` contains the JSP files, tiles definitions etc.
+-   `webapp`: here are contained the web application sources. Static resources images, CSS and javascripts are grouped in `resources`; finally `WEB-INF` contains the JSP files, tiles definitions etc.
 
--   `test`: contains the sources needed to run the jUnit tests. The
-    sub-directories have the same arrangement -when present- of the main
-    folder, with the solely exception of webapp which doesn't exist.
+-   `test`: contains the sources needed to run the jUnit tests. The sub-directories have the same arrangement -when present- of the main folder, with the solely exception of webapp which doesn't exist.
 
-### Sources
+### <a id="sources"></a> Sources
 
 
 If Maven worked properly – and I don't have any doubt about that – we
@@ -362,36 +349,14 @@ person...) of the Plugin. For `myspecialthingy` we should have this
 package `com.mycompany.plugins.jpmyspecialthingy.`whatever. The same
 apply for the test classes.
 
-Every class must come with proper Javadoc in english for an easy
+Every class should come with proper Javadoc in English for an easy
 understanding of the code and of the application flow. Every
-*interface***and *concrete class***must have its Javadoc in the head
-part, and for every *method***and *public or private variable*. You may
-also want to write some Javadoc for complex or not-so-readable *private
-methods*.
+**interface** and **concrete class** should have the Javadoc in the head
+part, and for every **method** and **public or private variable**. You may
+also want to write some Javadoc for complex or not-so-readable **private
+methods**.
 
-### Documentation
-
-The directory contains all the documentation for the Plugin.
-
-There must be a document presenting the technical and functional
-characteristics, written in English, and containing the following
-information:
-
--   The complete description of all the features and services provided
-    by the Plugin
-
--   The declaration of the version of the Plugin; again, from Entando
-    3.0 the version of the plugin will match the version of Entando
-    core.
-
--   The type of the Plugin (*PurePlugin***or *Modification*). If the
-    Plugin is a Modification, you must declare and give detailed
-    explanation of each and every feature of the core of Entando 3.0
-    which is subject of changes; you must also declare each and every
-    Bean (Spring Object) overwritten by the Modification and the
-    modified GUI.
-
-### Naming conventions
+### <a id="naming"></a> Naming conventions
 
 
 The naming conventions shows how to properly name plugin components to
@@ -403,23 +368,23 @@ to place the various elements in their standardized positions; as
 result, many of the path constraints are not needed anymore in Entando
 3.0.
 
-A plugin is identified by a *plugin* *code* (or *ID*) and a *plugin*
-*name*: the former is the unique name used within the code and in
+A plugin is identified by a **plugin** **code** (or **ID**) and a **plugin**
+**name**: the former is the unique name used within the code and in
 configuration files, the latter is the human readable name used in the
 documentation.
 
-For example *jpmyspecialthingy* is the code (or ID), “*My special
-thingy*” is the name.
+For example **jpmyspecialthingy** is the code (or ID), “**My special
+thingy**” is the name.
 
 The Java classes of the Plugin must be written following the coding
 standard of Entando 3.0 framework. They must be gathered under the
-package *\<R\_DOMAIN\>.plugins.\<PLUGIN\_ID\>* where \<R\_DOMAIN\> is
+package **\<R\_DOMAIN\>.plugins.\<PLUGIN\_ID\>** where \<R\_DOMAIN\> is
 the reversal of the domain name of the developer (company, association,
 web site, person...) of the Plugin.
 
 Example: From a domain name to a package name
 
-Company: MyCompany.com, package: com.mycompany.plugins.\<PLUGIN\_ID\>
+Company: `MyCompany.com`, package: `com.mycompany.plugins.<PLUGIN_ID>`
 
 The same apply for the test classes.
 
@@ -427,7 +392,7 @@ This syntax resembles the one defined in the Java Language Specification
 by Oracle.
 
 
-### Beans (Spring Objects) of the Plugin core
+### <a id="bean_core"></a> Beans (Spring Objects) of the Plugin core
 
 
 The name of the beans definition files are left to the user because,
@@ -437,9 +402,9 @@ startup.
 What must be taken care of is the name of the bean ID: it must be
 preceded by the plugin code. In the particular case of a Manager, the ID
 must be *\<PLUGIN\_ID\>\<SERVICE\_NAME\>Manager*. For jpmyspecialthingy
-a correct name can be `jpmyspecialthingyBookserviceManage`r.
+a correct name can be `jpmyspecialthingyBookserviceManager`.
 
-### Beans (Spring Objects) of the Actions (Struts² Objects)
+### <a id="bean_obj"></a> Beans (Spring Objects) of the Actions (Struts² Objects)
 
 
 In addition to what was said in the previous paragraph, when Struts²
@@ -461,22 +426,19 @@ following:
 
 `jpmyspecialthingy_do/jpmyspecialthingy/CurrentUser`.
 
-### Tiles
+### <a id="tiles"></a> Tiles
 
-The Tiles definition file, placed in
-*src/main/webapp/WEB-INF/plugins/\<PLUGIN\_ID\>/apsadmin*,
+The Tiles definition file, placed in *src/main/webapp/WEB-INF/plugins/\<PLUGIN\_ID\>/apsadmin*,
 
 must have a name that ends with the postfix “*-tiles*'; e.g. valid file
-names would be `jpmyspecialthingy1-tiles.xml`,
-`jpmyspecialthingy2-tiles.xml` end so on.
+names would be `jpmyspecialthingy1-tiles.xml`, `jpmyspecialthingy2-tiles.xml` end so on.
 
 The definition itself must follow this pattern:
 *\<PLUGIN\_ID\>.\<FEATURE\>.\<NAME\_OF\_THE\_VIEW\>*:
-`jpmyspecialthingy.edit.editForm` could be used to reference the JSP for
-the hypothetical edit action showed in the example above.
+`jpmyspecialthingy.edit.editForm` could be used to reference the JSP for the hypothetical edit action showed in the example above.
 
 
-### I18n
+### <a id="i18"></a> I18n
 
 
 If the Plugin has its own GUI for the public frontend, you must provide
@@ -486,27 +448,17 @@ forms, subtitles, notes, and so on.
 
 Example of some valid labels for the frontend
 
--   `jpmyspecialthingy_SEARCH_FORM     `= Search
-
+-   `jpmyspecialthingy_SEARCH_FORM`= Search
 -   `jpmyspecialthingy_ADDRESS_COUNTRY` = Country
 
 
-The same is for any GUI in the administration area. In this case you
-must provide the files *package\_\<LANG\_CODE\>*.properties as described
-in the document *Pattern for application services creation and
-integration*. As always, both frontend and backend keys must avoid any
-overlapping of the ones in the main core or other Plugins. This can be
-achieved properly using the id of the Plugin as a prefix.
+The same is for any GUI in the administration area. In this case you must provide the files *package\_\<LANG\_CODE\>*.properties as described in the document *Pattern for application services creation and integration*. As always, both frontend and backend keys must avoid any overlapping of the ones in the main core or other Plugins. This can be achieved properly using the id of the Plugin as a prefix.
 
 Example of valid labels for the administration area
 
 -   `jpmyspecialthingy.mylabel` = My really simple lable
+-   `jpmyspecialthingy.myarea.myotherlabel` = This is a note, just like the one up there
 
--   `jpmyspecialthingy.myarea.myotherlabel` = This is a note, just like
-    the one up there
-
-  
-  
 
 Furthermore, in `src/main/java/com/agiletec/plugins/jpsurvey/apsadmin/`
 there at least always one property file for the default language, namely
@@ -514,27 +466,26 @@ there at least always one property file for the default language, namely
 `global_messages_en.properties`.
 
 
-### Permissions
+### <a id="permissions"></a> Permissions
 
 
-If a plugin must add  one or  several permissions in the system, their ID must
-always be preceded by the plugin id and by an underscore e.g.
+If a plugin must add  one or  several permissions in the system, their ID must always be preceded by the plugin id and by an underscore e.g.
 *jpmyspecialthingy\_edit*. Please take care of the length of the
 permission name that, as of Entando 3.0, is 30 characters long.
 
-### Bean for a sub-menu in the admin area
+### <a id="admin"></a> Bean for a sub-menu in the administration area
 
 
 The id of the Bean for a *sub-menu*of the *Plugins*menu item, must be as
 follows: `<PLUGIN_ID>SubMenu`.
 
-### Database tables
+### <a id="db_table"></a> Database tables
 
 The names of the tables in either the `*Port` or `*Serv` database, must
 be prefixed by the ID of the Plugin followed by an underscore (`_`
 character).
 
-### Configuration items
+### <a id="config"></a> Configuration items
 
 
 Configuration items must be placed in the table sysconfig belonging to
@@ -544,7 +495,7 @@ item with the the ID of the Plugin followed by an underscore.
 A valid example is *jpmyspecialthingy\_config*.
 
 
-### Static resources
+### <a id="resources"></a> Static resources
 
 
 Optional static resources must be placed in
