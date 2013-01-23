@@ -462,7 +462,7 @@ Example of valid labels for the administration area
 
 Furthermore, in `src/main/java/com/agiletec/plugins/jpsurvey/apsadmin/`
 there at least always one property file for the default language, namely
-*global\_messages\_\<LANG\_CODE\>.properties,*e.g.
+ *global\_messages\_\<LANG\_CODE\>.properties,* e.g.
 `global_messages_en.properties`.
 
 
@@ -476,7 +476,7 @@ permission name that, as of Entando 3.0, is 30 characters long.
 ### <a id="admin"></a> Bean for a sub-menu in the administration area
 
 
-The id of the Bean for a *sub-menu*of the *Plugins*menu item, must be as
+The id of the Bean for a *sub-menu* of the *Plugins* menu item, must be as
 follows: `<PLUGIN_ID>SubMenu`.
 
 ### <a id="db_table"></a> Database tables
