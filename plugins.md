@@ -54,7 +54,7 @@ This document assumes that reader has a a grasp on the document [[Pattern for ap
 
 ## <a id="intro"></a> Introduction
 
-A plugin is a *module* which can add new features to the Entando framework or modify existing ones; they are best viewed as service, thus the principles guiding the process of writing a plugin are basically the same guiding the development of a new service as described in the document *Developer's Guide - Developing a new Service*.
+A plugin is a *module* which can add new features to the Entando framework or modify existing ones; they are best viewed as service, thus the principles guiding the process of writing a plugin are basically the same guiding the development of a new service, but with precise naming and path constraints.
 
 Plugins come in two flavors:
 
