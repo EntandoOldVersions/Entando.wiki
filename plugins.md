@@ -502,3 +502,5 @@ Optional static resources must be placed in
 *src/main/webapp/resources/plugins/\<PLUGIN\_ID\>/static*, and like the
 `administration` directory at the same level, it should contain the
 usual subdirectories in `css`, `img`, `js`.
+
+[top](#top)
