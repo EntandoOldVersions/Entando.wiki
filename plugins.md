@@ -132,7 +132,7 @@ We are almost done: the only thing left, before restarting the server, is to upd
 -   You can use the brand new ant target `PG-db-restore-plugins`.
 
 1.  Install `ant-contrib` in your system, following [these instructions](http://ant-contrib.sourceforge.net/).  
-Check if your Linux distribution provides the package for an immediate installation: e.g. for Ubuntu just type `sudo apt-get install ant-contrib` from the shell terminal.
+Linux users might want to check whether their distribution provides the package for an immediate installation: e.g. in Ubuntu just type `sudo apt-get install ant-contrib` from the shell terminal.
 
 2.  Check where you put the jar, and edit in `buildProperties.xml`, the property  `ant-contrib.jar.path` accordingly (Ubuntu users don't need to configure anything).
 
