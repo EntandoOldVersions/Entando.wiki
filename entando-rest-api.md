@@ -1,6 +1,6 @@
 # Developer's Guide - The Web API system
 
-***REST API a la Entando***
+***REST API in Entando***
   
 
 <a id="top"></a> **Table of Contents**
