@@ -35,7 +35,7 @@ PortalExample project, contained entirely in the package
 `org.entando.entando.portalexample` of the Java classes and in the
 directory `src/main/webapp/WEB-INF/portalexample/`.
 
-### What this document is not
+### <a id="what"></a> What this document is not
 
 This document neither exposes the concept of API (usage scenarios and
 possible applications) nor describes the advantages of REST interfaces;
@@ -44,24 +44,23 @@ for the basics have a look at
 for a *funny* introduction consult
 - [this article](http://tomayko.com/writings/rest-to-my-wife).
 
-### Intended audience
+### <a id="target"></a> Intended audience
 
 
 This document is aimed to those developers who created an application
 service willing to expose, in a flexible and secure manner) their own
 service using the API engine of the platform.
 
-### Prerequisites
+### <a id="prereq"></a> Prerequisites
 
 
 This document assumes the reader has a working development environment,
-as explained in the document **Setup a Java development Environment for
-the Entando framework**; another recommended reading is **The Entando
+as explained in the document **Setup a Java development Environment for the Entando framework**; another recommended reading is **The Entando
 model**.
 
 - [top](#top)
 
-## Create a new API Resource
+## <a id="create"></a>  Create a new API Resource
 
 
 To create a new REST resource for the Entando platform the first thing
@@ -79,65 +78,36 @@ PortalExample.
 
 - [top](#top)
 
-## Resource definition
+## <a id="definition"></a> Resource definition
 
 The file *apiMethids.xml* must obey the schema defined in the file
 - [apiMethodsDef-3.0.xsd](https://github.com/entando/entando-core-engine/blob/master/src/main/java/org/entando/entando/aps/system/services/api/apiMethodsDef-3.0.xsd)
 
 Each definition of a REST resource may present the following elements:
 
--   name of the resource is specified in the attribute *name* of the
-    *resource* tag. Optional namespace specification must use the
-    *namespace* attribute. The *name* attribute is mandatory.
+-   name of the resource is specified in the attribute *name* of the *resource* tag. Optional namespace specification must use the *namespace* attribute. The *name* attribute is mandatory.
 
--   the resource description is mandatory, must be declared in the tag
-    *description*
+-   the resource description is mandatory, must be declared in the tag *description*
 
--   the source of the service can be either '*plugin*', '*core*', or the
-    *\<CUSTOM\_PROJECT\_CODE\>* for customization; if the source is a
-    plugin the attribute *plugin* must be used to specify the plugin
-    code (or ID). The source specification is mandatory.
+-   the source of the service can be either *plugin*, *core*, or the *\<CUSTOM\_PROJECT\_CODE\>* for customization; if the source is a plugin the attribute *plugin* must be used to specify the plugin code (or ID). The source specification is mandatory.
 
 -   A list of the available HTTP methods: you must specify at least one.
 
 Each available method for the resource presents:
 
--   The method type through '*httpMethod'* attribute, is mandatory.
+-   The method type through *httpMethod* attribute, is mandatory.
 
--   The default state of the method: we have the *'active'* attribute
-    (true|false) for the activation status, *'requiredAuth'* is used to
-    restrict access to users authenticated with OAuth while
-    *'requiredPermission'* is needed when a specific authorization is
-    required for users authenticated with OAuth to use the method. It is
-    worth noticing that *none* of the attributes above is mandatory; if
-    they are omitted the the method is by default active and available
-    to everyone (neither authentication nor authorization required!)
+-   The default state of the method: we have the `active` attribute (true|false) for the activation status, `requiredAuth` is used to restrict access to users authenticated with OAuth while  `requiredPermission` is needed when a specific authorization is required for users authenticated with OAuth to use the method. It is worth noticing that *none* of the attributes above is mandatory; if they are omitted the the method is by default active and available to everyone (neither authentication nor authorization required!)
 
--   The attribute *'canSpawnOthers'* (true|false) toggles the
-    possibility to create services based on the current method; it can
-    be used with the GET method only. In other words this attribute
-    indicates the possibility to specialize the method to create
-    shortcuts -through the Entando back office interface for the REST
-    services – to serve data or services of interest. Such data or
-    services will be made available through to the default REST
-    resources like *'getServices'* and *'getService'*. This attribute is
-    not mandatory.
+-   The attribute `canSpawnOthers` (true|false) toggles the  possibility to create services based on the current method; it can be used with the GET method only. In other words this attribute indicates the possibility to specialize the method to create shortcuts -through the Entando back office interface for the REST services – to serve data or services of interest. Such data or services will be made available through to the default REST resources like `getServices` and `getService`. This attribute is not mandatory.
 
--   the description of the method, done through the tag '*description*'.
-    This is mandatory.
+-   the description of the method, done through the tag '*description*'. This is mandatory.
 
--   the name of the Spring bean and the method of the Java class used to
-    implement the service. They are declared using the tag *springBean*
-    and its attributes *name* and *method*. This tag is mandatory.
+-   the name of the Spring bean and the method of the Java class used to implement the service. They are declared using the tag `springBean` and its attributes `name` and `method`. This tag is mandatory.
 
--   The expected type. The tag 'expectedType' can be used only with the
-    POST or PUT method, It specifies the Java class whose body
-    represents the request (of either POST or PUT), coded following the
-    JAXB 2.0 specifications
+-   The expected type. The tag 'expectedType' can be used only with the POST or PUT method, It specifies the Java class whose body represents the request (of either POST or PUT), coded following the JAXB 2.0 specifications
 
--   The class that encapsulates the response of the GET methods. The
-    tag, '*responseClass*' is the implementation of the class
-    `org.entando.entando.aps.system.services.api.model.AbstractApiResponse`;
+-   The class that encapsulates the response of the GET methods. The tag, `responseClass` is the implementation of the class `org.entando.entando.aps.system.services.api.model.AbstractApiResponse`;  
     The response has a standard form, as shown below
 
 ```xml
