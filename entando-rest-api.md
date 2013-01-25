@@ -181,8 +181,8 @@ defined in the portalExample demo project.
 
 ### <a id="get"></a> GET method
 
-Inside the bean referred by the “*springBean* ” tag and by the “*name* ”
-attribute, must be present a method with the same name of the “*method* ”
+Inside the bean referred by the *springBean* tag and by the *name*
+attribute, must be present a method with the same name of the *method*
 attribute:
 
 Such method must have:
