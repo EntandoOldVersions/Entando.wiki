@@ -14,7 +14,7 @@
 - [Method signature](#signature)
 - [GET method](#get)
 - [Representation of the HTML response](#response)
-- [Implementation of the __ToHtml method](#master)
+- [Implementation of the \<MASTER_METHOD_NAME\>ToHtml method](#master)
 - [Insertion of velocity template](#velocity)
 - [POST method](#post)
 - [PUT method](#put)
