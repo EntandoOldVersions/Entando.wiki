@@ -227,12 +227,9 @@ Such method must have:
 -   a `public` access modifier
 -   the returned object, a java Class that can be represented using JAXB 2.0 specs (the annotation *@XmlRootElemen*t must be present as minimum requirement)
 -   A unique argument of type `java.util.Properties` containing the parameters of the request:
-
-1.  the code of the current language (constant `API_LANG_CODE_PARAMETER` defined in the class `com.agiletec.aps.system.SystemConstants`
-
-2.  the object `com.agiletec.aps.system.services.user.UserDetails` for the current user, whose parameter name is defined through the constant `API_USER_PARAMETER` and implemented in the class `com.agiletec.aps.system.SystemConstants,` for OAuth trusted users
-
-3.  the object `net.oauth.OAuthConsumer` for the “OAuth Consumer” whose parameter name is defined through the constant `API_OAUTH_CONSUMER_PARAMETER` and implemented in the class `com.agiletec.aps.system.SystemConstants`, for OAuth trusted users.
+  1.  the code of the current language (constant `API_LANG_CODE_PARAMETER` defined in the class `com.agiletec.aps.system.SystemConstants`
+  2.  the object `com.agiletec.aps.system.services.user.UserDetails` for the current user, whose parameter name is defined through the constant `API_USER_PARAMETER` and implemented in the class `com.agiletec.aps.system.SystemConstants,` for OAuth trusted users
+  3.  the object `net.oauth.OAuthConsumer` for the “OAuth Consumer” whose parameter name is defined through the constant `API_OAUTH_CONSUMER_PARAMETER` and implemented in the class `com.agiletec.aps.system.SystemConstants`, for OAuth trusted users.
 
 -   An optional `throws` clause to manage caught exceptions. Throw the
     system exception `org.entando.entando.aps.system.services.api.model.ApiException` if you are willing to handle errors in the response of the service.
