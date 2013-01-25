@@ -95,20 +95,22 @@ Each definition of a REST resource may present the following elements:
 
 Each available method for the resource presents:
 
--   The method type through *httpMethod* attribute, is mandatory.
+-   The method type through **httpMethod** attribute, is mandatory.
 
--   The default state of the method: we have the `active` attribute (true|false) for the activation status, `requiredAuth` is used to restrict access to users authenticated with OAuth while  `requiredPermission` is needed when a specific authorization is required for users authenticated with OAuth to use the method. It is worth noticing that *none* of the attributes above is mandatory; if they are omitted the the method is by default active and available to everyone (neither authentication nor authorization required!)
+-   The default state of the method: we have the **active** attribute (true|false) for the activation status, **requiredAuth** is used to restrict access to users authenticated with OAuth while **requiredPermission** is needed when a specific authorization is required for users authenticated with OAuth to use the method.  
+It is worth noting that *none* of the attributes above is mandatory; if they are omitted the the method is by default active and available to everyone (neither authentication nor authorization required!)
 
--   The attribute `canSpawnOthers` (true|false) toggles the  possibility to create services based on the current method; it can be used with the GET method only. In other words this attribute indicates the possibility to specialize the method to create shortcuts -through the Entando back office interface for the REST services – to serve data or services of interest. Such data or services will be made available through to the default REST resources like `getServices` and `getService`. This attribute is not mandatory.
+-   The attribute **canSpawnOthers** (true|false) toggles the  possibility to create services based on the current method; it can be used with the GET method only.  
+In other words this attribute indicates the possibility to specialize the method to create shortcuts -through the Entando back office interface for the REST services – to serve data or services of interest. Such data or services will be made available through to the default REST resources like **getServices** and **getService**. This attribute is not mandatory.
 
--   the description of the method, done through the tag '*description*'. This is mandatory.
+-   the description of the method, done through the tag **description**. This is mandatory.
 
--   the name of the Spring bean and the method of the Java class used to implement the service. They are declared using the tag `springBean` and its attributes `name` and `method`. This tag is mandatory.
+-   the name of the Spring bean and the method of the Java class used to implement the service. They are declared using the tag **springBean** and its attributes **name** and **method**. This tag is mandatory.
 
--   The expected type. The tag 'expectedType' can be used only with the POST or PUT method, It specifies the Java class whose body represents the request (of either POST or PUT), coded following the JAXB 2.0 specifications
+-   The expected type. The tag **expectedType** can be used only with the POST or PUT method, It specifies the Java class whose body represents the request (of either POST or PUT), coded following the JAXB 2.0 specifications
 
 -   The class that encapsulates the response of the GET methods. The tag, `responseClass` is the implementation of the class `org.entando.entando.aps.system.services.api.model.AbstractApiResponse`;  
-    The response has a standard form, as shown below
+The response has a standard form, as shown below
 
 ```xml
         <response>
@@ -132,15 +134,9 @@ Each available method for the resource presents:
         </response>
 ```
 
-    The '*responseClass*' tag is not mandatory; if omitted the response
-    is the representation of the class following the JAXB 2.0
-    specifications.
+The '*responseClass*' tag is not mandatory; if omitted the response is the representation of the class following the JAXB 2.0 specifications.
 
--   The list of the request parameters; they are declared in the form of
-    a list of '*parameter*' inside the '*parameters*' element. Every
-    '*parameter*' must specify the following attributes: '*key*' for the
-    parameter name, '*required*' (true|false) and the sub element
-    '*description*'.
+-   The list of the request parameters; they are declared in the form of a list of '*parameter*' inside the '*parameters*' element. *Every parameter* must specify the following attributes: '*key*' for the parameter name, *required* (true|false) and the sub element *description*.
 
 Here is an example of the representation of the 'Card' resources, as
 defined in the portalExample demo project.
@@ -183,10 +179,10 @@ defined in the portalExample demo project.
 
 - [top](#top)
 
-## Method signature
+## <a id="signature"></a> Method signature
 
 
-### GET method
+### <a id="get"></a> GET method
 
 Inside the bean referred by the “*springBean*” tag and by the “*name*”
 attribute, must be present a method with the same name of the “*method*”
@@ -195,7 +191,7 @@ attribute:
 Such method must have:
 
 -   a `public` access modifier
--   the returned object, a java Class that can be represented using JAXB 2.0 specs (the annotation *@XmlRootElemen*t must be present as minimum requirement)
+-   the returned object, a java Class that can be represented using JAXB 2.0 specs (the annotation `@XmlRootElement` must be present as minimum requirement)
 -   A unique argument of type `java.util.Properties` containing the parameters of the request:
   1.  the code of the current language (constant `API_LANG_CODE_PARAMETER` defined in the class `com.agiletec.aps.system.SystemConstants`
   2.  the object `com.agiletec.aps.system.services.user.UserDetails` for the current user, whose parameter name is defined through the constant `API_USER_PARAMETER` and implemented in the class `com.agiletec.aps.system.SystemConstants,` for OAuth trusted users
@@ -224,9 +220,7 @@ A possible implementation of the GET method:
         }
 ```
 
-
-### Response HTML representation
-
+### <a id="response"></a> Response HTML representation
 
 If the responseClass of the GET method implements the class
 `org.entando.entando.aps.system.services.api.model.AbstractApiResponse`
@@ -239,7 +233,7 @@ There are currently two options to get the HTML of the returned object:
 -   implementing the method `<MASTER_METHOD_NAME>ToHtml`
 -   defining a Velocity template
 
-### Implementation of the \<MASTER\_METHOD\_NAME\>ToHtml method
+### <a id="master"></a> Implementation of the \<MASTER\_METHOD\_NAME\>ToHtml method
 
 Inside the bean referred to by the “*springBean* ” tag and by the
 “*name* ” attribute, must be present a method with the same name of the
@@ -250,14 +244,11 @@ difference that the returned object must always be a string of type
 `java.lang.String`.
 
 
-### Insertion of velocity template
+### <a id="velocity"></a> Insertion of velocity template
 
 
 If the method of the previous paragraph is not present then a template
-is searched in the classpath
-`classpath*:/api/aps/get/<RESOURCE_NAME>/description-item.vm`, for
-resources defined in the Entando core.   
-
+is searched in the classpath `classpath*:/api/aps/get/<RESOURCE_NAME>/description-item.vm`, for resources defined in the Entando core.   
 
 This file contains the representation of the object (called *item* in
 the example below) to be returned.
@@ -290,10 +281,10 @@ is searched in
 
 `classpath*:/api/aps/get/<NAMESPACE>/<RESOURCE_NAME>/description-item.vm`
 
-### POST method
+### <a id="post"></a> POST method
 
-Inside the bean referred by the “*springBean*” tag and by the “*name*”
-attribute, must be present a method with the same name of the “*method*”
+Inside the bean referred by the *springBean* tag and by the **name**
+attribute, must be present a *method with the same name of the method*
 attribute.
 
 Such method must have:
@@ -312,17 +303,16 @@ Such method must have:
 A possible implementation:
 
 ```
-    public void addCardForApi(Card card) throws ApiException, ApsSystemException {
-        if (null != this.getCard(card.getId())) {
-            throw new ApiException(IApiErrorCodes.API_VALIDATION_ERROR, "Card with id " + card.getId() + " already exists", Response.Status.CONFLICT);
-        }
-        this.addCard(card);
-    }
+  public void addCardForApi(Card card) throws ApiException, ApsSystemException {
+      if (null != this.getCard(card.getId())) {
+          throw new ApiException(IApiErrorCodes.API_VALIDATION_ERROR, "Card with id " + card.getId() + " already exists", Response.Status.CONFLICT);
+      }
+      this.addCard(card);
+  }
 ```
-  
-  
 
-### PUT method
+
+### <a id="put"></a> PUT method
 
 Please take the POST method as reference because POST and PUT share the
 same utilization.
@@ -340,7 +330,7 @@ A possible implementation:
         }
 ```
 
-### DELETE method
+### <a id="delete"></a> DELETE method
 
 Inside the bean referred by the “*springBean*” tag and by the “*name*”
 attribute, must be present a method with the same name of the “*method*”
@@ -350,26 +340,15 @@ This method must present:
 
 -   a `public` access modifier
 
--   A unique argument of type `java.util.Properties` containing the
-    parameters of the request:
+-   A unique argument of type `java.util.Properties` containing the parameters of the request:
 
-1.  the code of the current language (constant `API_LANG_CODE_PARAMETER`
-    defined in the class `com.agiletec.aps.system.SystemConstants`
+1.  the code of the current language (constant `API_LANG_CODE_PARAMETER`  defined in the class `com.agiletec.aps.system.SystemConstants`
 
-2.  the object `com.agiletec.aps.system.services.user.UserDetails` for
-    the current user, whose parameter name is defined through the
-    constant `API_USER_PARAMETER` and implemented in the class
-    `com.agiletec.aps.system.SystemConstants` ,for OAuth trusted users
+2.  the object `com.agiletec.aps.system.services.user.UserDetails` for the current user, whose parameter name is defined through the constant `API_USER_PARAMETER` and implemented in the class `com.agiletec.aps.system.SystemConstants` ,for OAuth trusted users
 
-3.  the object `net.oauth.OAuthConsumer` for the “OAuth Consumer”, whose
-    parameter name is defined through the constant
-    `API_OAUTH_CONSUMER_PARAMETER` and implemented in the class
-    `com.agiletec.aps.system.SystemConstants`, for OAuth trusted users.
+3.  the object `net.oauth.OAuthConsumer` for the “OAuth Consumer”, whose parameter name is defined through the constant `API_OAUTH_CONSUMER_PARAMETER` and implemented in the class `com.agiletec.aps.system.SystemConstants`, for OAuth trusted users.
 
--   An optional `throws` clause to manage caught exceptions. Throw the
-    system exception
-    `org.entando.entando.aps.system.services.api.model.ApiException` if
-    you are willing to handle errors in the response of the service.
+-   An optional `throws` clause to manage caught exceptions. Throw the system exception `org.entando.entando.aps.system.services.api.model.ApiException` if you are willing to handle errors in the response of the service.
 
 
 
