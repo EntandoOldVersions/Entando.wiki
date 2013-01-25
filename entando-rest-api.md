@@ -6,19 +6,19 @@
 <a id="top"></a> **Table of Contents**
 
 - [Scope of the document](#scope)
-- [What this document is not](#what)
-- [Intended audience](#target)
-- [Prerequisites](#prereq)
+  - [What this document is not](#what)
+  - [Intended audience](#target)
+  - [Prerequisites](#prereq)
 - [Create a new API Resource](#create)
-- [Resource definition](#definition)
-- [Method signature](#signature)
-- [GET method](#get)
-- [Representation of the HTML response](#response)
-- [Implementation of the \<MASTER_METHOD_NAME\>ToHtml method](#master)
-- [Insertion of the velocity template](#velocity)
-- [POST method](#post)
-- [PUT method](#put)
-- [DELETE method](#delete)
+  - [Resource definition](#definition)
+  - [Method signature](#signature)
+      - [GET method](#get)
+      - [Representation of the HTML response](#response)
+      - [Implementation of the \<MASTER_METHOD_NAME\>ToHtml method](#master)
+      - [Insertion of the velocity template](#velocity)
+      - [POST method](#post)
+     - [PUT method](#put)
+      - [DELETE method](#delete)
 
 
 
