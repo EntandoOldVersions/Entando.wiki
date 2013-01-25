@@ -264,10 +264,6 @@ the example below) to be returned.
 For plugins the template is searched in
 `classpath*:/api/plugins/<PLUGIN_CODE>/aps/get/<RESOURCE_NAME>/description-item.vm`
 
-Nel caso la risorsa sia definita sotto un namespace, il template viene
-cercato attraverso il percorso:
-`classpath*:/api/aps/get/<NAMESPACE>/<RESOURCE_NAME>/description-item.vm`
-
 If the resources was defined under a namespace, the template is searched
 in  
 `classpath*:/api/aps/get/<NAMESPACE>/<RESOURCE_NAME>/description-item.vm`
@@ -275,7 +271,6 @@ in
 
 If the resource was defined in a custom project extension, the template
 is searched in
-
 `classpath*:/api/aps/get/<NAMESPACE>/<RESOURCE_NAME>/description-item.vm`
 
 ### <a id="post"></a> POST method
