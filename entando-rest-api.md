@@ -5,7 +5,7 @@
 
 <a id="top"></a> **Table of Contents**
 
-- [Scope of the document 4](#scope)
+- [Scope of the document](#scope)
 - [What this document is not](#what)
 - [Intended audience](#target)
 - [Prerequisites](#prereq)
