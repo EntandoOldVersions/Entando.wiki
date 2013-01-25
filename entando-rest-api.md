@@ -15,7 +15,7 @@
 - [GET method](#get)
 - [Representation of the HTML response](#response)
 - [Implementation of the \<MASTER_METHOD_NAME\>ToHtml method](#master)
-- [Insertion of velocity template](#velocity)
+- [Insertion of the velocity template](#velocity)
 - [POST method](#post)
 - [PUT method](#put)
 - [DELETE method](#delete)
@@ -241,7 +241,7 @@ difference that the returned object must always be a string of type
 `java.lang.String`.
 
 
-### <a id="velocity"></a> Insertion of velocity template
+### <a id="velocity"></a> Insertion of the velocity template
 
 
 If the method of the previous paragraph is not present then a template
