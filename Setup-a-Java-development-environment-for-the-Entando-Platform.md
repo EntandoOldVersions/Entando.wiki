@@ -25,7 +25,7 @@
 ## <a id="intro"></a> Introduction
 
 The purpose of this document is to
-provide a complete list of the software prerequisites needed to setup the proper environment to run and develop for the Entando Framework.  
+provide a complete list of the software prerequisites needed to setup the proper environment to run and develop for the Entando platform.  
 <br>This document does *not* show how to configure Entando.
 
 ### <a id="target"></a> Target Audience
