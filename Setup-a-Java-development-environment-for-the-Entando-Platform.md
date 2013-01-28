@@ -30,7 +30,7 @@ provide a complete list of the software prerequisites needed to setup the proper
 
 ### <a id="target"></a> Target Audience
 
-This document is intended for **Java developers** who wish to setup a development environment or run an instance of the Entando Framework; we take as reference two opensource mainstream IDE, Eclipse and Netbeans, but the same concepts apply to others IDEs too.
+This document is intended for **Java developers** who wish to setup a development environment or run an instance of the Entando Platform; we take as reference two opensource mainstream IDE, Eclipse and Netbeans, but the same concepts apply to others IDEs too.
 
 _As a general concept developers are not required to change the development tools of choice_.
 
@@ -38,7 +38,7 @@ _As a general concept developers are not required to change the development tool
 
 ## <a id="prerequisistes"></a> Software prerequisites
 
-The Entando Framework requires the following
+The Entando Platform requires the following
 software to be installed and operational. Unless otherwise specified,
 the version must be strictly observed.  
 
@@ -71,7 +71,7 @@ Please make sure that the system variable ANT\_HOME points to the Ant installati
   1. **PostgreSQL** \>= 8.4.x. It can be downloaded form the [PostgreSQL website](http://www.postgresql.org/download/) 
   2. **MySQL Community Server** >= 5.x ([Community edition download page](http://www.mysql.com/downloads/))
   
-  **Important**: Entando runs happily with all the mainstream databases; but it is _currently_ distributed with the scripts for PostgreSQL and MySQL only. The incoming release will _greatly_ improve the installation of the framework with any DBMS of choice, through the smart use of Maven bundles.
+  **Important**: Entando runs happily with all the mainstream databases; but it is _currently_ distributed with the scripts for PostgreSQL and MySQL only. The incoming release will _greatly_ improve the installation of the platform with any DBMS of choice, through the smart use of Maven bundles.
 
   **Note**: the scripts which restore the database use the user **agile** (with password **agile** ) to establish a connection with the DBMS.
 
