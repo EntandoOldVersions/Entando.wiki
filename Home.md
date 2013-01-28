@@ -1,10 +1,10 @@
 # Welcome to the Entando wiki on GitHub!
 
-First of all welcome to the wiki of the [Entando Platform](http://www.entando.com/portal/). Before starting you might want to read a [[brief introduction]] to the documents here contained.
+Welcome to the wiki of the [Entando Platform](http://www.entando.com/portal/). Before starting you might want to read a [[brief introduction]] to the documents here contained.
 
 
 ## General Documentation
-* [[Setup a Java development environment for the Entando Framework]]
+* [[Setup a Java development environment for the Entando Platform]]
 * [[The Entando Model]]
 * [[Build an Entando portal]]
 * [[Pattern for application services creation and integration]]
