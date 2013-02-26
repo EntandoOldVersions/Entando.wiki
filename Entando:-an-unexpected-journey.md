@@ -16,9 +16,9 @@ Hey! That's **exactly** the reason why I'm writing this guide for you to enjoy!
 ### Get this party started
 Also known as *prerequisites*.
 
-This journey through Entando is expecially tailored for a Linux development environment but if you know the moves, you could also follow me from a Mac OSX or Windows machine easily enough.
+This journey through Entando is expecially tailored for a Linux development environment but if you know the moves, you could also follow me from a Mac OS X or Windows machine easily enough.
 
-We will be using Entando 4, which comes with an awesome lot of improvements we'll take advantage of.
+We will be using Entando 3.2, which comes with an awesome lot of improvements we'll take advantage of.
 
 In your backpack, you will need:
 
@@ -90,7 +90,7 @@ We'll see how to activate and use them in a minute, but before that it's now tim
 
 As you may - and should - already know, Entando sports a bunch of key concepts: Content Types, Page Models, Showlets, and so on.
 
-If you're familiar with Entando, you already know how to configure Content Types, manage Pages, put Showlets in place. Since version 4, using Bundles you can configure and customize your Entando based application even faster.
+If you're familiar with Entando, you already know how to configure Content Types, manage Pages, put Showlets in place. Since version 3.2, using Bundles you can configure and customize your Entando based application even faster.
 
 Adding a Bundle to `myportal` is as simple as inserting an XML snippet at the very top of the `dependencies` section of the `pom.xml`.
 
@@ -111,18 +111,11 @@ Open `pom.xml`, locate the very top of the `dependencies` section and insert thi
       <version>${entando.version}</version>
       <type>war</type>
     </dependency>
-    <dependency>
-      <groupId>org.entando.entando.bundles.contents</groupId>
-      <artifactId>entando-content-news</artifactId>
-      <version>${entando.version}</version>
-      <type>zip</type>
-      <classifier>misc</classifier>
-    </dependency>
 
 ### Pages
-So far, the fresh generated `myportal` is ready to activate the awesome and flexible `entando-page-bootstrap-hero` which is loosely based on the famous *Hero Unit* example from Twitter Bootstrap.
+So far, the freshly generated `myportal` is ready to activate the awesome and flexible `entando-page-bootstrap-hero` Page Model which is loosely based on the famous *Hero Unit* example from Twitter Bootstrap.
 
-Sure enough, you could argue that another Page Model with default Showlets et al will be useful.
+Sure enough, you could argue that another Page Model with default Showlets et al would be useful.
 
 So add the proper XML snippet to the `pom.xml`, maybe just near `entando-page-bootstrap-hero` for added order, like this:
 
@@ -134,23 +127,9 @@ So add the proper XML snippet to the `pom.xml`, maybe just near `entando-page-bo
     </dependency>
     <dependency>
       <groupId>org.entando.entando.bundles.pages</groupId>
-      <artifactId>entando-page-bootstrap-hero</artifactId>
-      <version>${entando.version}</version>
-      <type>zip</type>
-      <classifier>misc</classifier>
-    </dependency>
-    <dependency>
-      <groupId>org.entando.entando.bundles.pages</groupId>
       <artifactId>entando-page-2columns-left</artifactId>
       <version>${entando.version}</version>
       <type>war</type>
-    </dependency>
-    <dependency>
-      <groupId>org.entando.entando.bundles.pages</groupId>
-      <artifactId>entando-page-2columns-left</artifactId>
-      <version>${entando.version}</version>
-      <type>zip</type>
-      <classifier>misc</classifier>
     </dependency>
 
 ### Showlets and more
@@ -165,10 +144,7 @@ Time to finalize the work done so far, and activate the Bundles.
 ```
 mvn clean jetty:run
 ```
-2. open another terminal in the same directory and - guess what - activate the Bundles:  
-```
-ant restore-bundles
-```
+2. Relax.
 
 Well done! From now on, you will proceed using and customizing `myportal` until it's exactly how you want it.
 
@@ -181,10 +157,10 @@ First of all, sign in and go to the administration area.
     username: admin
     password: adminadmin
   
-Proceed to the `Pages` section, select the `Home` from the page tree and then `Edit`.  
-Change the Page Model to one of the two coming from Bundles: `Bootstrap - Hero Unit`, check `Apply default Showlets`, and save.
+Proceed to the `Pages` section, select `Home` from the page tree and then `Edit`.  
+Change the Page Model to one of the two coming from the installed Bundles: `Bootstrap - Hero Unit`, check `Apply default Showlets`, and save.
 
-In another browser tab, go back to `http://localhost:8080/myportal` to see what's changed.
+In another browser tab, go back to `http://localhost:8080/myportal` to see what has changed.
 
 But don't linger there too much because we are not yet done with the Home.
 
@@ -192,6 +168,7 @@ Go back to the administration area, `Pages`, select `Home` again but this time c
 
 See that fairly long table? It sports all the positions available in the current Page Model, and some of them are already filled with the Showlets you placed when you checked `Apply default Showlets`.
 
+*write about adding some Contents and content lists to the homepage*
 
 ### The other pages
 ### Taking care of the Content Types
