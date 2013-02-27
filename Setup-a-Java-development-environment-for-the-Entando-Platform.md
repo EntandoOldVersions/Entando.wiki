@@ -64,14 +64,14 @@ create them both. <br/><br/>
 *Note for Windows users*: even if the instructions target older Windows
 versions, the same concepts apply to both Windows Vista and 7.<br/><br/>
 
-* **Ant** \>= 1.8.x It can be downloaded from the [Ant website](http://ant.apache.org/bindownload.cgi). A nice but optional addition to ANT is the ant-contrib package, which can be download from [here](http://ant-contrib.sourceforge.net/). This package helps with the installation of Entando plugins.
+* **Ant** \>= 1.8.x It can be downloaded from the [Ant website](http://ant.apache.org/bindownload.cgi). A nice addition to ANT is the ant-contrib package, which can be download from [here](http://ant-contrib.sourceforge.net/). This package helps with the installation of Entando plugins.
 Please make sure that the system variable ANT\_HOME points to the Ant installation directory, otherwise create it. <br/><br/>
 
 * Though Entando supports many Database Management Systems, for the purpose of the current document we have the following options:
   1. **PostgreSQL** \>= 8.4.x. It can be downloaded form the [PostgreSQL website](http://www.postgresql.org/download/) 
   2. **MySQL Community Server** >= 5.x ([Community edition download page](http://www.mysql.com/downloads/))
   
-  **Important**: Entando runs happily with all the mainstream databases; but it is _currently_ distributed with the scripts for PostgreSQL and MySQL only. The incoming release will _greatly_ improve the installation of the platform with any DBMS of choice, through the smart use of Maven bundles.
+  **Important**: Entando runs happily with all the mainstream databases; but it is _currently_ distributed with the scripts for PostgreSQL and MySQL only. The incoming release will _greatly_ improve the installation of the platform with any DBMS of choice, through the smart use of bundles.
 
   **Note**: the scripts which restore the database use the user **agile** (with password **agile** ) to establish a connection with the DBMS.
 
