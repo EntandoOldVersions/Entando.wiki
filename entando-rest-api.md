@@ -39,7 +39,7 @@ directory `src/main/webapp/WEB-INF/portalexample/`.
 
 This document neither exposes the concept of API (usage scenarios and
 possible applications) nor describes the advantages of REST interfaces;
-for the basics have a look at [this page](http://www.infoq.com/articles/rest-introduction); for a *funny* introduction consult [this article](http://tomayko.com/writings/rest-to-my-wife).
+for the basics have a look at [this page](http://www.infoq.com/articles/rest-introduction); for a *catchy* introduction consult [this article](http://tomayko.com/writings/rest-to-my-wife).
 
 ### <a id="target"></a> Intended audience
 
