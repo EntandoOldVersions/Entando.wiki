@@ -405,7 +405,7 @@ Do it now, because in the next section you'll be customising that very file.
 Yo Dawg, I herd you like Bootstrap in your portal, so I put a portal in your Bootstrap so you can swatch it while you swatch it.
 
 Enter the amazing [Bootswatch](http://bootswatch.com/).  
-Enter the even more amazing [Bootswatch CDN](http://www.bootstrapcdn.com/#tab_bootswatch)
+Enter the even more amazing [Bootswatch CDN](http://www.bootstrapcdn.com/#tab_bootswatch).
 
 Choose one swatch from the Bootswatch CDN, say `Cerulean`, and copy its URL:  
 `//netdna.bootstrapcdn.com/bootswatch/2.3.0/cerulean/bootstrap.min.css`
