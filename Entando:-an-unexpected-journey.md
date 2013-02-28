@@ -1,6 +1,6 @@
 # Entando: an unexpected journey
 ## Disclaimer
-This guide is a work in progress. 
+This guide is a work in progress.  
 Consider it unstable at least till the release of Entando 3.2.
 
 ## My portal from scratch
@@ -159,7 +159,7 @@ mvn clean jetty:run
 [INFO] Starting scanner at interval of 5 seconds.
 ```
 
-Those two lines mean that Entando is up and running and Jetty is now ready to accept connection. 
+Those two lines mean that Entando is up and running and Jetty is now ready to accept connection.  
 That is, point your web browser to `http://localhost:8080/myportal` and behold the almost empty placeholder page.
 
 Well done! From now on, you will proceed using and customizing `myportal` until it's exactly how you want it.
@@ -175,7 +175,7 @@ Ok, actually it will be exactly as *I* want it. But if everything goes as expect
 
 ## Structure
 ### Home sweet home (Alabama)
-First of all, sign in to enter the Administration area. 
+First of all, sign in to enter the Administration area.  
 There's a link in the placeholder page your browser is currently showing.
 
 ```
@@ -190,7 +190,7 @@ There's a link in the placeholder page your browser is currently showing.
 > - Choose `Normal` for a strictly accessible interface
 > - Choose `Advanced` for a more powerful and modern experience
 
-Proceed to the `Pages` section, select `Home` from the page tree and then `Edit`. 
+Proceed to the `Pages` section, select `Home` from the page tree and then `Edit`.  
 Change the Page Model to one of the two coming from the installed Bundles: `Bootstrap - Hero Unit`, check `Apply default Widgets`, and save.
 
 In another browser tab, go back to `http://localhost:8080/myportal` to see what has changed.
@@ -202,7 +202,7 @@ Go back to the Administration area, `Pages`, select `Home` again but this time c
 
 See that fairly long table? It sports all the positions available in the current Page Model, and some of them are already filled with the Widgets you placed when you checked `Apply default Widgets`.
 
-One of those is descripted as `Hero Unit`. Follow its link. 
+One of those is descripted as `Hero Unit`. Follow its link.  
 Still with me? It gets easier, just follow these steps:
 
 - choose the Widget `Contents - Publish a Content`
@@ -250,14 +250,14 @@ Supplying proper target Pages for those buttons, it's the goal of the next secti
 >
 > `News - Latest News` comes from `entando-content-news` and it is a **User Widget**: a pre-configured logical Widget created as a saved configuration from a `Custom`, `Plugin`, or `Stock Widget`.
 >
-> In fact, `News - Latest News` is created from `Contents - Publish a List of Content`. 
+> In fact, `News - Latest News` is created from `Contents - Publish a List of Content`.  
 Thus, if you're feeling confident enough, you could go on experimenting by putting a `Contents - Publish a List of Contents` in `Side 2` and tinkering with its configuration by yourself, this time without going the `User Widget` route.
 
 ### The other pages
 In this section you'll create two new Pages, and configure them to properly act as target pages for the `View Details` and `Archive` buttons from the previous section.
 
 #### Page for on-the-fly publishing
-This mythological animal is one of the smartest guys in Entando as a platform. 
+This mythological animal is one of the smartest guys in Entando as a platform.  
 Every Content Type has one, and thanks to it - no matter *where or if* a Content is published - there will always be a Page able to show that Content to a visitor of your portal (once the authorization policies are applied).
 
 1. Administration Area → `Pages`
@@ -272,7 +272,7 @@ Check:
 `SEO: When available, use extra titles`  
 4. `Save`
 
-If you want, take a look at `Configure` on the new Page and you'll see that by checking `Configure for on-the-fly publishing` you told Entando to put a specially pre-configured `Contents - Publish a Content` in the Main Position marked by an orange exclamation mark icon. 
+If you want, take a look at `Configure` on the new Page and you'll see that by checking `Configure for on-the-fly publishing` you told Entando to put a specially pre-configured `Contents - Publish a Content` in the Main Position marked by an orange exclamation mark icon.  
 And this is exactly how you prepare a Page for the ever honorable job of being a Page for on-the-fly publishing.
 
 Now, instruct the `News` Content Type on how to use it.
@@ -282,7 +282,7 @@ Now, instruct the `News` Content Type on how to use it.
 3. While you are here, also change the `Default Content Model` to `Full - Default`
 4. `Save`
 
-Hey, done! 
+Hey, done!  
 Go back to the public side of `myportal`, reload the Home to let Entando update the links for the `View Details` buttons, and try to use one.
 
 You'll be in a Page with the following highlights:
@@ -327,11 +327,11 @@ Go back to that ugly empty page, reload & rejoyce for its new fulfillment.
 
 > **Pro Tip**
 >
-> Looking lazily at the Breadcrumbs, You may have noticed that `Read the News` and `News Archive` are sister Pages in the same level of the Page Tree. 
+> Looking lazily at the Breadcrumbs, You may have noticed that `Read the News` and `News Archive` are sister Pages in the same level of the Page Tree.  
 You may also have started wondering if having `Home` → `News Archive` → `Read the News` wouldn't have been a better choice.
 >
-> Well, as it happens, you are right. 
-It **is** better and much more clean; also, it is even better to change the title `News Archive` in just `News`, thus ending up with: 
+> Well, as it happens, you are right.  
+It **is** better and much more clean; also, it is even better to change the title `News Archive` in just `News`, thus ending up with:  
 > `Home` → `News` → `Read the News`
 >
 > So - if you're feeling brave - it's now up to you as an exercise to delete those two sister Pages (check the Page Tree for the `Delete` option on a Page) and re-do the steps described in this section applying the proper tiny modifications in order to get that fancier Page Tree layout.
@@ -339,32 +339,32 @@ It **is** better and much more clean; also, it is even better to change the titl
 ### Taking care of the Contents
 In the previous section you learned how to take care of a Content Type: you created, configured, and set a Page for on-the-fly publishing and set the default Content Model for the News.
 
-Cool. Now go and do it all also for the Generic Content. 
-No need to hurry, take your time. 
+Cool. Now go and do it all also for the Generic Content.  
+No need to hurry, take your time.  
 I'll still be here when you come back.
 
 #### Strippers gonna strip
-As you may have noticed wandering through the public side of `myportal`, when you are logged in and a Content is directly or on-the-fly published via `Contents - Publish a Content`, a nice purple `Edit` button appears on the top left of the Content. 
+As you may have noticed wandering through the public side of `myportal`, when you are logged in and a Content is directly or on-the-fly published via `Contents - Publish a Content`, a nice purple `Edit` button appears on the top left of the Content.  
 Using it, will gracefully land you in `Administration Area` → `Contents` → `Edit Content`, where you can - wait for it - edit that Content.
 
 > **Pro Tip**
 >
 > That happens because you are in as `admin`, which is the almighty superuser.
-> In real world scenarios, it's not unusual to have some `Editor` role assigned to users who can only access the Administration Area and edit Contents. 
+> In real world scenarios, it's not unusual to have some `Editor` role assigned to users who can only access the Administration Area and edit Contents.  
 Check `Administration Area` → `Accounts` and experiment for a while, if you want.
 
-Now to the real job. 
+Now to the real job.  
 We all know those News have way too long texts when they're gathered in lists, right?
 
-That's because their `Abstract` is too long. 
-Go on, edit some of the sample News and strip down their `Abstract` until you are fine with their length. 
-You'll find the button for saving your modifications on the bottom of the edit interface; it's the one with the *Sun* icon. 
+That's because their `Abstract` is too long.  
+Go on, edit some of the sample News and strip down their `Abstract` until you are fine with their length.  
+You'll find the button for saving your modifications on the bottom of the edit interface; it's the one with the *Sun* icon.  
 While you are there, it's a good idea to hover over all the buttons and wait for the tooltip to show up and describe what each button is for.
 
 When you are done, you will have a much nicer `News - Latest News` and `News Archive`.
 
 ### Searching
-One my favourite features in Entando is the embedded Search Engine. 
+One my favourite features in Entando is the embedded Search Engine.  
 Now that you got the basics, putting it up and running is a matter of three simple steps:
 
 1. Place a `Search Form` in a suitable position (already done by the Page Bundles in use)
@@ -373,13 +373,13 @@ Also remember to always choose one of the Page Models coming from the Page Bundl
 3. Initialise the search index:  
 `Administration Area` → `Contents` → `Reload Contents` → `Reload references` & `Reload indexes`
 
-Go back to the Homepage and try a search. 
+Go back to the Homepage and try a search.  
 If you didn't edit the sample Contents that much, `news` could be a good test word.
 
 > **Pro Tip**
 >
-> In a development environment, the search index is kept in /target/temp/indexdir. 
-Thus, whenever your run `mvn clean`, the indexdir is gone and you'll have to rebuild the index. 
+> In a development environment, the search index is kept in /target/temp/indexdir.  
+Thus, whenever your run `mvn clean`, the indexdir is gone and you'll have to rebuild the index.  
 Keeping that in mind, and acting accordingly, will contribute in keeping you away from mental hospitals.
 
 ## Dressing up for the party
@@ -388,7 +388,7 @@ In this section you'll learn the basics of overriding some default interfaces an
 ### Override at will
 To override one file of Entando, *one does simply* copy it from the sources into `myportal`.
 
-Say you'd like to customize the Page Model `Bootstrap - Hero Unit`, currently used for the Homepage, which comes from the Bundle `entando-page-bootstrap-hero`. 
+Say you'd like to customize the Page Model `Bootstrap - Hero Unit`, currently used for the Homepage, which comes from the Bundle `entando-page-bootstrap-hero`.  
 There are a bunch of ways to accomplish this. Here's the easier:
 
 1. Launch `myportal` with Jetty
@@ -404,10 +404,10 @@ Do it now, because in the next section you'll be customising that very file.
 ### Pimp my portal
 Yo Dawg, I herd you like Bootstrap in your portal, so I put a portal in your Bootstrap so you can swatch it while you swatch it.
 
-Enter the amazing [Bootswatch](http://bootswatch.com/). 
+Enter the amazing [Bootswatch](http://bootswatch.com/).  
 Enter the even more amazing [Bootswatch CDN](http://www.bootstrapcdn.com/#tab_bootswatch)
 
-Choose one swatch from the Bootswatch CDN, say `Cerulean`, and copy its URL: 
+Choose one swatch from the Bootswatch CDN, say `Cerulean`, and copy its URL:  
 `//netdna.bootstrapcdn.com/bootswatch/2.3.0/cerulean/bootstrap.min.css`
 
 Now open `/src/main/webapp/WEB-INF/aps/jsp/models/entando-page-bootstrap-hero.jsp` and place a new link to that stylesheet right before the closing `</head>`, just like this:
@@ -427,9 +427,9 @@ Reload the Homepage and behold the switch from the default Entando Bootstrap the
 
 > **Pro Tip**
 >
-> That was the quickest path, and a path also useful for showing you the fundamentals about overriding and customizing. 
-But if you try the responsive features of Bootstrap now, you'll see that something broke when we added Cerulean. 
-That's because the best place where to put the new stylesheet is not the file we put it in. 
+> That was the quickest path, and a path also useful for showing you the fundamentals about overriding and customizing.  
+But if you try the responsive features of Bootstrap now, you'll see that something broke when we added Cerulean.  
+That's because the best place where to put the new stylesheet is not the file we put it in.  
 Try this instead:
 >
 > 1. Delete the new `<link>` element from `entando-page-bootstrap-hero.jsp`
@@ -438,7 +438,7 @@ Try this instead:
 That will override the look and feel of Bootstrap, while preserving the responsive part.
 
 ### Embrace Ethernity
-Here we are, at the end of the journey. You learned how to: 
+Here we are, at the end of the journey. You learned how to:  
 - Create a new portal
 - Launch it
 - Add some Bundles
@@ -450,7 +450,7 @@ Here we are, at the end of the journey. You learned how to:
 - Quickly go to edit a Content from the public side of a portal
 - Override and customize your portal
 
-That's quite a lot of basic concepts, for such a quick journey. 
+That's quite a lot of basic concepts, for such a quick journey.  
 You're just beginning to grasp the amazing power that comes with Entando, and the best is yet to come.
 
 I release thee, go!
