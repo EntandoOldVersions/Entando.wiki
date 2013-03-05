@@ -1,4 +1,4 @@
-# Entando – Upgrade from 2.4.0 to 3.0.
+# Entando – Upgrade from 2.4.0 to 3.0.0
 
 ***Step-by-step guide to upgrade your existing 2.4.x installation to 3.0.0***
 
