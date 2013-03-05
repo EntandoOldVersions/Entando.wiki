@@ -36,9 +36,7 @@ These two installations are going to share the same artifact ID so that *newPort
 
 Please note that this document refers to the upgrade *from Entando 3.0.0 to 3.2.0 only*: to update older versions please refer to the proper documentation to make incremental upgrade(s) until the version 3.0.0.
 
-<!-- non cancellare che potrebbe sempre servire 
-Furthermore, for the purpose of the current document we refer to both Entando versions 3.0.1 and 3.0.2 indistinctly. 
--->
+(????) Furthermore, for the purpose of the current document we refer to both Entando versions 3.0.1 and 3.0.2 indistinctly (????).
 
 Except when otherwise specified, the word **system** always refers to your Entando installation and not the underlying operating system. Before proceeding with the installation process you are strongly advised to make a full backup of both the system database and the installation directory.
 
@@ -57,9 +55,17 @@ Note: please make sure that the servlet container is not running.
 
 4.  copy the content of the directory *oldPortal/src/main/webapp/resources/static* into *newPortal/src/main/webapp/resources/static*
 
-5.  Insert in the `pom.xml` of the *newPortal* project all the references of the plugins of *oldPortal*.
+5.  Aggiungi nel pom.xm del nuovo progetto le dependencies di tutti i plugin installati nel progetto *pldPortal. Esempio (singola dipendenza del plugin "Front Shortcut")
+```xml
+  	<dependency>
+			<groupId>org.entando.entando.plugins</groupId>
+			<artifactId>entando-plugin-jpfrontshortcut</artifactId>
+			<version>${entando.version}</version>
+			<type>war</type>
+		</dependency>
+```
 
-6.  update the system database with the scripts provided below.
+6. update the system database with the scripts provided below.
 
 ## Update scripts
 
@@ -333,4 +339,6 @@ ALTER TABLE authusers MODIFY COLUMN lastpasswordchange datetime;
 
 ```
 
+7) Per ciascuna tabella dei plugin installati nel portale *oldPortal, cambiare i tipi delle colonne da "date" a "timestamp without time zone" per PostgreSQL, e da "date" a "datetime" per MySQL.
 
+8) Nel caso che nel portale *oldPortal sia presente il plugin "Web Dynamic Form", eseguire le seguenti query nel db "serv"
