@@ -36,7 +36,9 @@ These two installations are going to share the same artifact ID so that *newPort
 
 Please note that this document refers to the upgrade *from Entando 3.0.0 to 3.2.0 only*: to update older versions please refer to the proper documentation to make incremental upgrade(s) until the version 3.0.0.
 
-<!-- Furthermore, for the purpose of the current document we refer to both Entando versions 3.0.1 and 3.0.2 indistinctly. -->
+<!-- non cancellare che potrebbe sempre servire 
+Furthermore, for the purpose of the current document we refer to both Entando versions 3.0.1 and 3.0.2 indistinctly. 
+-->
 
 Except when otherwise specified, the word **system** always refers to your Entando installation and not the underlying operating system. Before proceeding with the installation process you are strongly advised to make a full backup of both the system database and the installation directory.
 
@@ -55,7 +57,9 @@ Note: please make sure that the servlet container is not running.
 
 4.  copy the content of the directory *oldPortal/src/main/webapp/resources/static* into *newPortal/src/main/webapp/resources/static*
 
-5.  update the system database with the scripts provided below.
+5.  Insert in the `pom.xml` of the *newPortal* project all the references of the plugins of *oldPortal*.
+
+6.  update the system database with the scripts provided below.
 
 ## Update scripts
 
