@@ -344,7 +344,8 @@ For example, assume that *oldPortal* has the `Front shortcut` plugin installed: 
 8. Execute the following update scripts in the **\*Serv** database if the plugin `Web Dynamic Form` is installed in *oldPortal*:
 
 ```sql
--- SCRIPT UPDATE QUI
+ALTER TABLE jpwebdynamicform_messagesearch RENAME TO jpwebdynamicform_search;	
+ALTER TABLE jpwebdynamicform_messageanswers RENAME TO jpwebdynamicform_answers;
 
 ```
 
