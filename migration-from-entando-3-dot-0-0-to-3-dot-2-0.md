@@ -343,10 +343,10 @@ For example, assume that *oldPortal* has the `Front shortcut` plugin installed: 
 
 8. Execute the following update scripts in the **\*Serv** database if the plugin `Web Dynamic Form` is installed in *oldPortal*:
 
-```sql
-ALTER TABLE jpwebdynamicform_messagesearch RENAME TO jpwebdynamicform_search;	
-ALTER TABLE jpwebdynamicform_messageanswers RENAME TO jpwebdynamicform_answers;
+	```sql
+	ALTER TABLE jpwebdynamicform_messagesearch RENAME TO jpwebdynamicform_search;	
+	ALTER TABLE jpwebdynamicform_messageanswers RENAME TO jpwebdynamicform_answers;
 
-```
+	```
 
 At this pont the migration process is completed.
