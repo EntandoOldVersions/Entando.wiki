@@ -153,7 +153,7 @@ ALTER TABLE workcontentsearch ALTER COLUMN datevalue TYPE timestamp without time
 
 ```sql
 
-ALTER TABLE apicatalog_methods ALTER authorizationrequired TYPE character varying(30);
+ALTER TABLE apicatalog_methods MODIFY COLUMN authorizationrequired character varying(30);
 ALTER TABLE apicatalog_methods
   ADD CONSTRAINT apicatalog_methods_authorizationrequired_fkey FOREIGN KEY (authorizationrequired)
       REFERENCES authpermissions (permissionname);
@@ -276,9 +276,9 @@ INSERT INTO localstrings(keycode, langcode, stringvalue) VALUES ('ENTANDO_API_SE
 INSERT INTO localstrings(keycode, langcode, stringvalue) VALUES ('ENTANDO_API_SERVICE_PARAM_DEFAULT_VALUE', 'it', 'Default');
 INSERT INTO localstrings(keycode, langcode, stringvalue) VALUES ('ENTANDO_API_SERVICE_PARAM_DEFAULT_VALUE', 'en', 'Default');
 
-ALTER TABLE contentsearch ALTER COLUMN datevalue TYPE datetime;
+ALTER TABLE contentsearch MODIFY COLUMN datevalue datetime;
 
-ALTER TABLE workcontentsearch ALTER COLUMN datevalue TYPE datetime;
+ALTER TABLE workcontentsearch MODIFY COLUMN datevalue datetime;
 
 ```
 
