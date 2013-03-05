@@ -55,13 +55,23 @@ Note: please make sure that the servlet container is not running.
 
 4.  copy the content of the directory *oldPortal/src/main/webapp/resources/static* into *newPortal/src/main/webapp/resources/static*
 
-5.  update the system database with the scripts provided below.
+5.  Aggiungi nel pom.xm del nuovo progetto le dependencies di tutti i plugin installati nel progetto *pldPortal. Esempio (singola dipendenza del plugin "Front Shortcut")
+```xml
+  	<dependency>
+			<groupId>org.entando.entando.plugins</groupId>
+			<artifactId>entando-plugin-jpfrontshortcut</artifactId>
+			<version>${entando.version}</version>
+			<type>war</type>
+		</dependency>
+```
+
+6. update the system database with the scripts provided below.
 
 ## Update scripts
 
 ### Postgres \*Port database
 
-```sql
+```slq
 
 UPDATE showletcatalog SET parameters = '<config>
   <parameter name="contentType">Content Type (mandatory)</parameter>
@@ -329,4 +339,13 @@ ALTER TABLE authusers MODIFY COLUMN lastpasswordchange datetime;
 
 ```
 
+7) Per ciascuna tabella dei plugin installati nel portale *oldPortal, cambiare i tipi delle colonne da "date" a "timestamp without time zone" per PostgreSQL, e da "date" a "datetime" per MySQL.
 
+8) Nel caso che nel portale *oldPortal sia presente il plugin "Web Dynamic Form", eseguire le seguenti query nel db "serv"
+
+```sql
+
+ALTER TABLE jpwebdynamicform_messagesearch RENAME TO jpwebdynamicform_search;
+ALTER TABLE jpwebdynamicform_messageanswers RENAME TO jpwebdynamicform_answers;
+
+```
