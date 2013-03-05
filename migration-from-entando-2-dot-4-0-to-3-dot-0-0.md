@@ -6,13 +6,13 @@
 ## Introduction
 
 
-The purpose of this document is to provide all the information needed in order to upgrade your installation of Entando 2.4.0 (or 2.4.0.1) to Entando 3.0.0.0
+The purpose of this document is to provide all the information needed in order to upgrade your installation of Entando 2.4.0 (or 2.4.0.1) to Entando 3.0.0
 
-## Target Audience
+### Target Audience
 
 This document is intended for system administrators who want to upgrade Entando installations.
 
-## Prerequisites
+### Prerequisites
 
 In order to take maximum advantage from the present document, it is necessary to have basic knowledge about Apache Tomcat servlet container and the PosgreSQL or MySQL DBMS.
 
