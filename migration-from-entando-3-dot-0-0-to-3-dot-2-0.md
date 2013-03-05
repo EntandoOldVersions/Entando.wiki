@@ -71,7 +71,7 @@ Note: please make sure that the servlet container is not running.
 
 ### Postgres \*Port database
 
-```slq
+```sql
 
 UPDATE showletcatalog SET parameters = '<config>
   <parameter name="contentType">Content Type (mandatory)</parameter>
