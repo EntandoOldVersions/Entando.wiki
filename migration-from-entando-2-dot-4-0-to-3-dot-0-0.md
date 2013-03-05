@@ -1,28 +1,20 @@
-# Entando – Upgrade from 2.4.0 to 3.0.0**
+# Entando – Upgrade from 2.4.0 to 3.0.
 
-***Step-by-step guide to upgrade your existing 2.4.x installation to
-3.0.0***
+***Step-by-step guide to upgrade your existing 2.4.x installation to 3.0.0***
 
 
 ## Introduction
 
 
-The purpose of this document is to provide all the information needed in
-order to upgrade your installation of Entando 2.4.0 (or 2.4.0.1) to
-Entando 3.0.0.0
+The purpose of this document is to provide all the information needed in order to upgrade your installation of Entando 2.4.0 (or 2.4.0.1) to Entando 3.0.0.0
 
 ## Target Audience
 
-
-This document is intended for system administrators who want to upgrade
-Entando installations.
+This document is intended for system administrators who want to upgrade Entando installations.
 
 ## Prerequisites
 
-
-In order to take maximum advantage from the present document, it is
-necessary to have basic knowledge about Apache Tomcat servlet container
-and the PosgreSQL or MySQL DBMS.
+In order to take maximum advantage from the present document, it is necessary to have basic knowledge about Apache Tomcat servlet container and the PosgreSQL or MySQL DBMS.
 
 ## Upgrade
 
@@ -30,7 +22,7 @@ and the PosgreSQL or MySQL DBMS.
 ### Concepts
 
 
-This document is a step by step guide to update a base version of Entando 2.4.0 to the latest 3.0.0. Is a responsibility of the developers or the system administrators to port custom developments to the new portal.
+This document is a step by step guide to update a base version of Entando 2.4.0 to the latest 3.0.0. Is a responsibility of the developers or the syste administrators to port custom developments to the new portal.
 
 Both version are managed with Maven so we are going to take advantage of its characteristics to make the transition process as smooth as possible; basically we are going to a) instantiate a new portal based on the latest version available b) make porting of the layout, showlets and models to the new portal. In other words we are about to create a new Entando portal with the look of the old version.
 
@@ -59,15 +51,11 @@ Note: please make sure that the servlet container is not running.
 
     This is typically done with the Maven command `mvn archetype:generate`; when asked for the name of the artifact type the same name of **myPortal**, in this case.
 
-    _Do not restore the database! We are going to update the database
-    tables manually._
+    _Do not restore the database! We are going to update the database tables manually._
 
-    Optionally Entando can be downloaded from SourceForge. How and what
-    files are to be installed is beyond the scope of the present
-    document.
+    Optionally Entando can be downloaded from [our Github page](https://github.com/entando). For further information consult the [community wiki](https://github.com/entando/Entando/wiki).
 
-2.  copy the content of the folder *oldPortal/src/main/webapp/WEB-INF/aps/jsp/models* into
-    *newPortal/src/main/webapp/WEB-INF/aps/jsp/models*
+2.  copy the content of the folder *oldPortal/src/main/webapp/WEB-INF/aps/jsp/models* into  *newPortal/src/main/webapp/WEB-INF/aps/jsp/models*
 
 3.  copy the content of the folder *oldPortal/src/main/webapp/WEB-INF/aps/jsp/showlets* into
     *newPortal/src/main/webapp/WEB-INF/aps/jsp/showlets*
