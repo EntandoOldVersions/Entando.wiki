@@ -47,7 +47,7 @@ Note: please make sure that the servlet container is not running.
 
     This is typically done with the Maven command `mvn archetype:generate`; when asked for the name of the artifact type the same name of **myPortal**, in this case.
 
-    *Do not restore the database! We are going to update the database tables manually*.
+    *Do not restore the database! We are going to update the database tables manually*. Optionally Entando can be downloaded from [our Github page](https://github.com/entando). For further information consult the [community wiki](https://github.com/entando/Entando/wiki).
 
 2.  copy the content of the folder *oldPortal/src/main/webapp/WEB-INF/aps/jsp/models* into *newPortal/src/main/webapp/WEB-INF/aps/jsp/models*
 
