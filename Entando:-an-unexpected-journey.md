@@ -386,7 +386,7 @@ In this section you'll learn the basics of overriding some default interfaces an
 To override one file of Entando, [one does simply](http://knowyourmeme.com/photos/157116) copy it from the sources into `myportal`.
 
 Say you'd like to customize the Page Model `Bootstrap - Hero Unit`, currently used for the Homepage, which comes from the Bundle `entando-page-bootstrap-hero`.  
-There are a bunch of ways to accomplish this. Here's the easier:
+There are a bunch of ways to accomplish this. Here's the easiest one:
 
 1. Launch `myportal` with Jetty
 2. Copy  
@@ -457,3 +457,8 @@ And boast a little.
 ![Bart like a boss](bart.gif)
 
 You deserve it.
+
+## One more thing
+When you're ready to deploy `myportal` on a server, go read [Entando in production: how to prepare a server, how to deploy your Entando based application](Entando in production: how to prepare a server, how to deploy your Entando based application).
+
+Ready? Steady... Go!
