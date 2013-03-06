@@ -9,7 +9,7 @@ Welcome to the wiki of the [Entando Platform](http://www.entando.com/portal/). B
 * [[Build an Entando portal]]
 * [[Pattern for application services creation and integration]]
 * [[Plugin Pattern]]
-* [[Entando REST API]]
+* [[Entando REST API Engine]]
 
 ## Community plugins
 * [Action Logger](entando-plugin-action-logger)
