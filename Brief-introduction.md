@@ -13,7 +13,7 @@ In the *General Documents* section are listed the following documents, mini-howt
   - **[[Setup a Java development environment for the Entando Platform]]**  
     This document explains how to setup a development environment for Java developers. Those who are approaching "Entando" for the first time will find all the software needed in the first place to _run_, and then a few configuration hints to develop _on_ the Entando platform.
   - **[[The Entando model]]**  
-    This is an overall view of the model of the framework. Users, Groups, Contents etc. are introduced from an high level perspective, without going too deep in the subject.
+    This is an overall view of the model of the platform. Users, Groups, Contents etc. are introduced from an high level perspective, without going too deep in the subject.
   - [[Build an Entando portal]]  
   The documents contained in this page resume some of the concepts already seen in the Entando Model, to deepen subjects such as Pages, Contents and Showlets; the aim is to provide quick information to build a portal.
   - **[[Pattern for application services creation and integration]]**  
@@ -46,6 +46,6 @@ This step-by-step guide shows to system or network administrators how to setup a
 The best place to ask for help is [Google groups](https://groups.google.com/forum/?fromgroups#!forum/entando)  
 All our effort is aimed at building a community so we always try our hardest to answer as soon as possible.
 
-All the relevant questions in the forum will be included in the FAQ section
+All the relevant questions in the Google Groups will be included in the FAQ section
 
 [Top](#top)
