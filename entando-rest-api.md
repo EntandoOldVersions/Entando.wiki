@@ -1,4 +1,4 @@
-# Entanto REST API Engine
+# Entando REST API Engine
 
 ***REST API in Entando***
   
@@ -324,8 +324,8 @@ A possible implementation:
 
 ### <a id="delete"></a> DELETE method
 
-Inside the bean referred by the “*springBean*” tag and by the “*name*”
-attribute, must be present a method with the same name of the “*method*”
+Inside the bean referred by the *springBean* tag and by the *name*
+attribute, must be present a method with the same name of the *method*
 attribute.
 
 This method must present:
