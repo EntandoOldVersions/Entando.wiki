@@ -1,4 +1,4 @@
-# Developer's Guide - The Web API system
+# Entanto REST API Engine
 
 ***REST API in Entando***
   
@@ -52,7 +52,7 @@ service using the API engine of the platform.
 
 
 This document assumes the reader has a working development environment,
-as explained in the document **Setup a Java development Environment for the Entando framework**; another recommended reading is **The Entando
+as explained in the document [[Setup a Java development Environment for the Entando platform]]; another recommended reading is **The Entando
 model**.
 
 - [top](#top)
