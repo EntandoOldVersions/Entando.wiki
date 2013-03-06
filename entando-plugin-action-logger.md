@@ -53,10 +53,7 @@ jpactionlogger is a *pure* plugin, thus it neither affects the core of the syste
 ### Packages
 
 
-jpactionlogger directories are organized following the [Maven Standard
-Directory
-Layout](http://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html)
-as shown in the *Developers guide – Plugin document*.
+jpactionlogger directories are organized following the [Maven Standard Directory Layout](http://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html) as shown in the [[Plugin Pattern]].
 
 ### Installation in a production environment
 
