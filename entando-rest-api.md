@@ -52,8 +52,8 @@ service using the API engine of the platform.
 
 
 This document assumes the reader has a working development environment,
-as explained in the document [[Setup a Java development Environment for the Entando platform]]; another recommended reading is **The Entando
-model**.
+as explained in the document [[Setup a Java development Environment for the Entando platform]]; another recommended reading is [[The Entando
+model]].
 
 - [top](#top)
 
