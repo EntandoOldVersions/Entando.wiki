@@ -1,4 +1,4 @@
-# Entando plugin Action Logger
+# Entando plugin: Action Logger
 
 ***Installation and configuration of the Entando jpactionlogger plugin***
 
