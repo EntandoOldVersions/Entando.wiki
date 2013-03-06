@@ -19,7 +19,8 @@ In the *General Documents* section are listed the following documents, mini-howt
   - **[[Pattern for application services creation and integration]]**  
   This developers-oriented document shows the way and the conventions adopted to create Application Services in the Entando core.
   - **[[Plugin Pattern]]**  
-  This documents explains ho to create applications services in form of Entando plugins.
+  This guide explains how to create applications services in form of Entando plugins.
+ - **[[Entando Rest API Engine|Entando REST API Engine]]** this guide shows to implement a REST based service
 
 In the **Community Plugins** section we are going to list the guides to the community plugins.
 - **[[Action logger | Entando plugin Action Logger]]** tracks all the operations performed in the administration area
