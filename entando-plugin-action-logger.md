@@ -1,6 +1,6 @@
 # Entando plugin: Action Logger
 
-***Installation and configuration of the entando-plugin-jpactionlogger plugin***
+***Installation and configuration of the entando-plugin-jpactionlogger***
 
 
 <a id="toc"></a> ***Table of Contents***
@@ -31,6 +31,8 @@ This guide is intended for both administrators and developers who wish to explor
 In order to take maximum advantage from the present guide, it is necessary to have basic knowledge of the Java platform, the servlet engine Apache Tomcat, PostgreSQL (or MySQL) DBMS and the Entando platform.
 
 Moreover, it's necessary to have read the [[Plugin pattern]] for the installation procedure and an explanation of the standard directory layout.
+
+[top](#toc)
 
 ## <a id="oview"></a> Overview
 
@@ -114,6 +116,8 @@ The last step is to update the database tables: if you have previously installed
 To obtain the database scripts just go to Maven Central and locate the **misc** package of your plugin, selecting the correct version e.g. `entando-plugin-jpactionlogger-3.0.0-misc.zip`. This file contains the scripts, namely `port.sql` and `serv.sql` for both MySQL and PostgrSQL DBMS.
 
 You are done! You can verify the correct installation of the plugin going to the administration area and checking for the new item in the *Plugins* menu.
+
+[top](#toc)
 
 ## <a id="config"></a> Configuration
 
@@ -213,3 +217,5 @@ The correct configuration of the parameters to be excluded is shown below:
          <param name="excludeParams">password,passwordConfirm</param>
     </interceptor-ref>
 ```
+
+[top](#toc)
