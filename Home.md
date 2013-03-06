@@ -12,7 +12,7 @@ Welcome to the wiki of the [Entando Platform](http://www.entando.com/portal/). B
 * [[Entando REST API]]
 
 ## Community plugins
-* [Action Logger](entando-plugin-eaction.logger)
+* [Action Logger](entando-plugin-action-logger)
 
 ## Some quick links and use cases:
 * [[How to start my own portal based on _mavenized_ Entando|How to start my own portal based on mavenized Entando]]
