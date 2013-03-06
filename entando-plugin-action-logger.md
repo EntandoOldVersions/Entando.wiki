@@ -20,19 +20,19 @@
 
 ## <a id="intro"></a> Introduction
 
-The purpose of this document is to provide a complete description of the *Entando Action Logger Plugin* whose code is *jpactionlogger* for the *Entando* platform.
+The purpose of this guide is to provide a complete description of the *Entando Action Logger Plugin* whose code is *jpactionlogger* for the *Entando* platform.
 
 ### <a id="target"></a> Target Audience
 
 
-This document is intended for both administrators and developers who wish to explore the capabilities of the Entando Plugin Action Logger and are considering a possible integration into a running production environment or in a Development Environment.
+This guide is intended for both administrators and developers who wish to explore the capabilities of the Entando Plugin Action Logger and are considering a possible integration into a running production environment or in a Development Environment.
 
 ### <a id="prerequisistes"></a> Prerequisites
 
 
-In order to take maximum advantage from the present document, it is necessary to have basic knowledge of the Java platform, the servlet engine Apache Tomcat, PostgreSQL (or MySQL) DBMS and the Entando platform.
+In order to take maximum advantage from the present guide, it is necessary to have basic knowledge of the Java platform, the servlet engine Apache Tomcat, PostgreSQL (or MySQL) DBMS and the Entando platform.
 
-Moreover, it's necessary to have read the [[Plugin pattern]] document for the installation procedure and an explanation of the standard directory layout.
+Moreover, it's necessary to have read the [[Plugin pattern]] for the installation procedure and an explanation of the standard directory layout.
 
 ## <a id="oview"></a> Overview
 
