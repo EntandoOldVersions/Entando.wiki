@@ -23,7 +23,7 @@
 ## Introduction
 
 
-The purpose of this document is to provide a complete description of the  **Content Versioning Plugin** whose code is **entando-plugin-jpversioning** (simply jpversioning throughout this document) for the *Entando* platform.
+The purpose of this document is to provide a complete description of the  **Content Versioning Plugin** whose code is **entando-plugin-jpversioning** (simply *jpversioning* throughout this document) for the *Entando* platform.
 
 ### Target Audience
 
