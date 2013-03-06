@@ -22,7 +22,7 @@ In the *General Documents* section are listed the following documents, mini-howt
   This documents explains ho to create applications services in form of Entando plugins.
 
 In the **Plugins** section we are going to list the guides to the community plugins.
-- **[Action Logger](Entando plugin: Action Logger)** tracks all the administration interface operations
+- **[Action Logger](entando-plugin-action-logger)** tracks all the administration interface operations
 
 In the **Some quick links and use cases** we propose several step-by-step guides which address some of the most common beginner questions. These documents assume that the developer already knows how to use Maven and have read the [general documentation](#gen_doc) above. The following documents are relevant to developers:
 
