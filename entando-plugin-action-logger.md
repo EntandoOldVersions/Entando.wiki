@@ -61,12 +61,9 @@ jpactionlogger directories are organized following the [Maven Standard Directory
 From now we will use the name *myportal* when referring to your deployed Entando application or, in other words, to the artifact ID of the deployed portal.
 
 All Entando plugins can be downloaded from the Maven Central repository
-([http://search.maven.org/\#search|ga|1|entando-plugin](http://search.maven.org/#search)),
-just filter by code and by version.
+([http://search.maven.org/\#search|ga|1|entando-plugin](http://search.maven.org/#search)), just filter by code and by version.
 
-To install jpactionlogger in a production environment two files are needed:
-
-[entando-plugin-jpactionlogger-3.0.0.war](http://search.maven.org/remotecontent?filepath=org/entando/entando/plugins/entando-plugin-jpactionlogger/3.0.0/entando-plugin-jpactionlogger-3.0.0.war) and [entando-plugin-jpactionlogger-3.0.0-misc.zip](http://search.maven.org/remotecontent?filepath=org/entando/entando/plugins/entando-plugin-jpactionlogger/3.0.0/entando-plugin-jpactionlogger-3.0.0-misc.zip); we will refer to these file as WAR and ZIP package, respectively.
+To install jpactionlogger in a production environment two files are needed: [entando-plugin-jpactionlogger-3.0.0.war](http://search.maven.org/remotecontent?filepath=org/entando/entando/plugins/entando-plugin-jpactionlogger/3.0.0/entando-plugin-jpactionlogger-3.0.0.war) and [entando-plugin-jpactionlogger-3.0.0-misc.zip](http://search.maven.org/remotecontent?filepath=org/entando/entando/plugins/entando-plugin-jpactionlogger/3.0.0/entando-plugin-jpactionlogger-3.0.0-misc.zip); we will refer to these file as WAR and ZIP package, respectively.
 
 The WAR package might contain the dependencies of other plugins; when performing copy operations you may accidentally overwrite your previous customizations of the JSP files, so you are warmly recommended to create a backup of your installation.
 
@@ -87,7 +84,6 @@ Note: that the integration activity must be performed after the servlet containe
 It is worth noticing that the plugin installation is greatly changed from the previous releases (thank you, Maven!).
 
 As always when it comes down to install new things, stop your servlet container before moving on.
-
 
 
 Open the `pom.xml` of your project: locate the *dependencies* tag toward the end of the file, after the *build* tag; if the tag *dependencies* doesn't exist just create a new one just after the closure of *build*.
