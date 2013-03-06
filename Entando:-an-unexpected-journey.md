@@ -459,6 +459,6 @@ And boast a little.
 You deserve it.
 
 ## One more thing
-When you're ready to deploy `myportal` on a server, go read [[Entando-in-production%3A-how-to-prepare-a-server%2C-how-to-deploy-your-Entando-based-application|Entando in production: how to prepare a server, how to deploy your Entando based application]].
+When you're ready to deploy `myportal` on a server, go read [[Entando in production: how to prepare a server, how to deploy your Entando based application|Entando-in-production%3A-how-to-prepare-a-server%2C-how-to-deploy-your-Entando-based-application]].
 
 Ready? Steady... Go!
