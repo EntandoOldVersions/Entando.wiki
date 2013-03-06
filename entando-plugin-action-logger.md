@@ -205,12 +205,12 @@ This approach is slightly different from the example file; multiple excluded par
 
 Create a new user whose name and password are “Matteo” and “mypassword”, respectively. Access interface from *Plugins* → *Action Logger*: you are presented with all the actions tracked.
 
-[[img/Entando%20Action%20Logger%20plugin_html_m587fdeac.png]]
+[[img/plugin-action-logger/Entando_Action_Logger_plugin_html_m587fdeac.png]]
 
 
 Action Logger behaved as expected: we see that the “admin” created a new user named “Matteo”. The careful reader might have noticed that though the “password” parameter was not recorded, the password used for confirmation is clearly displayed, and this is not what we intended: adding the exclusion for the “passwordConfirm” parameter solves the problem:
 
-[[img/Entando%20Action%20Logger%20plugin_html_m16435ded.png]]
+[[img/plugin-action-logger/Entando_Action_Logger_plugin_html_m16435ded.png]]
 
 
 
