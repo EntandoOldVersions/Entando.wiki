@@ -45,17 +45,17 @@ Though the plugin installation is not difficult at all, we are going to modify t
 
 For the purpose of the current document, a few Maven and Ant commands are shown: your IDE has probably the ability to execute those commands for you in background.
 
-### Technical specification
+### <a id="specs"></a> Technical specification
 
 
 jpactionlogger is a *pure* plugin, thus it neither affects the core of the system nor the existing functionality.
 
-### Packages
+### <a id="packages"></a> Packages
 
 
 jpactionlogger directories are organized following the [Maven Standard Directory Layout](http://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html) as shown in the [[Plugin Pattern]].
 
-### Installation in a production environment
+### <a id="installprod"></a> Installation in a production environment
 
 
 From now we will use the name *myportal* when referring to your deployed Entando application or, in other words, to the artifact ID of the deployed portal.
@@ -79,7 +79,7 @@ Note: that the integration activity must be performed after the servlet containe
 -   update the Port database using the *serv.sql* script, located in the
     *sql/[PostgreSQL|MySQL]* directory of the ZIP package.
 
-### Installation in a development environment
+### <a id="installdev"></a>  Installation in a development environment
 
 It is worth noticing that the plugin installation is greatly changed from the previous releases (thank you, Maven!).
 
@@ -117,7 +117,7 @@ To obtain the database scripts just go to Maven Central and locate the **misc** 
 
 You are done! You can verify the correct installation of the plugin going to the administration area and checking for the new item in the *Plugins* menu.
 
-## Configuration
+## <a id="config"></a> Configuration
 
 
 To configure jpactionlogger you are required to locate the Struts² file which declares the actions to trace.
