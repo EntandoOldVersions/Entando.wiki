@@ -5,7 +5,7 @@ This guide is aimed at a well defined environment:
 
 * Ubuntu 12.04 LTS - Server - @32bit
 * Fresh install, no additions but openssh-server
-* Application based on Entando 3.0.0
+* Application based on Entando 3.2.0
 
 BTW, we'll be very glad to review any proposed addition for different environments (and bug fixes for this environment, of course)!
 
@@ -98,7 +98,6 @@ Then log back in as `myuser`
 ```
 sudo apt-get install --yes openjdk-7-jdk
 ```
-ref: https://help.ubuntu.com/community/Java#Oracle_.28Sun.29_Java_6
 
 #### Ant
 ```
@@ -323,10 +322,32 @@ profile.application.baseurl.port.separator=
 # [... ignorable snippet ...]
 profile.tomcat.home=/var/lib/tomcat6
 # [... ignorable snippet ...]
-#Sample Configuration: PostgreSQL                                             #
+```
+
+Then comment out the default Derby snippet and uncomment the wanted PostgreSQL snippet, ending up with something like this:
+
+```properties
+# --------------------- Database Configuration: DERBY ---------------------
+#profile.database.hostname=localhost
+#profile.database.port=1527
+#profile.database.username=agile
+#profile.database.password=agile
+
+#usually no need to change the following group of 3 properties:
+#profile.database.driverClassName=org.apache.derby.jdbc.EmbeddedDriver
+#profile.database.url.portdb=jdbc:derby:${profile.tomcat.home}/webapps/${profile.application.name}/derby/production/${profile.application.name}Port;create=true
+#profile.database.url.servdb=jdbc:derby:${profile.tomcat.home}/webapps/${profile.application.name}/derby/production/${profile.application.name}Serv;create=true
+
+# --------------------- Database Configuration: PostgreSQL ---------------------
+profile.database.hostname=localhost
+profile.database.port=5432
 profile.database.username=myuser
 profile.database.password=mypassword
-# [... ignorable snippet ...]
+
+#usually no need to change the following group of 3 properties:
+profile.database.driverClassName=org.postgresql.Driver
+profile.database.url.portdb=jdbc:postgresql://${profile.database.hostname}:${profile.database.port}/${profile.application.name}Port
+profile.database.url.servdb=jdbc:postgresql://${profile.database.hostname}:${profile.database.port}/${profile.application.name}Serv
 ```
 
 #### 3. (Bonus) `src/main/config/systemParams.properties`
@@ -343,21 +364,23 @@ imagemagick.enabled=true
 ```
 
 ### Preparing the databases
-__WARNING! Please understand that the following command is destructive, will replace any existing databases with fresh new ones, and then will proceed to populate them with the data stored in__ `src/main/db/tar`.
+> **WARNING!**
+>
+> If the following command fails stating that the databases already exist, please delete them and retry.  
+> That's because Entando 3.2 automagically populates the databases for you, and all it asks to you it is to provide two empty databases.
+
 ```
-$> ant PG-db-full-update
+$> ant PG-db-create
 ```
 Done.  
 No really, it's done.
 
 ### Preparing the WAR
-Don't miss this fix and check if your application needs it too: https://github.com/entando/entando-archetype-portal-generic/commit/fe9af2de17b29b9ecba04808cfa88924247975e4#diff-1
+If this is the first time you use Maven on this machine, this could start the downloading of half a ton files... but it's perfectly fine and supposed to happen.  
 
-Somebody at the `tomcat7-maven-plugin` dev team thought it would have been funny reverting back some weeks worth of improvements in version 2.0-SNAPSHOT while releasing a full-featured 2.0
 ```
 $> ant WAR-build
 ```
-If it is the first time you use Maven on this machine, this could start the downloading of half a ton files... but it's perfectly fine and supposed to happen.  
 When Ant and Maven finish their job and exit without errors, you're done.
 
 ### Deploying the WAR
@@ -407,15 +430,20 @@ First of all, backup the current database.
 You can use `ant PG-db-backup` but it will replace the database dumps in `src/main/db/tar/` so you'll have to deal with it.  
 I personally use git and create proper local branches to circumvent this and other obvious issues.
 
+Another great tool which comes with Entando 3.2 is the embedded database backup & restore system, with a handy GUI in `Administration Area` → `Database`.
+
+Use that now and create a backup which you could easily restore later if anything goes wrong but Entando remains up.
+
 Now.
 
 If you have an up-to-date database dump in your updated sources, then:
-* if nobody wrote anything in the database of the currently deployed application, then go on and just `ant PG-db-full-update` away the current database replaceing it with the new dump from `src/main/db/tar/`.
+* if nobody wrote anything in the database of the currently deployed application, then go on and just `ant PG-db-full-update` away the current database replacing it with the new dump from `src/main/db/tar/`.  
+Or maybe your dump is in the form of a SQL script, properly placed in the path from where Entando 3.2 will automagically use it. If that's the case, just empty the databases and Entando will repopulate them for you.
 * if somebody **did** write anything in the database of the currently deployed application, then keep on reading
 
 If you happen to don't have an up-to-date database dump, then:
 * you **must** have the new data in some other form, right?  
-That form is a bunch of SQL queries sitting in `src/main/db/update/` or somewhere else, not necessarily on the server
+Usually that form is a bunch of SQL queries sitting in `src/main/db/update/` or somewhere else, not necessarily on the server
 * execute the queries, stopping tomcat if you think is necessary
 
 ### Taking care of the application
@@ -447,3 +475,7 @@ sudo -u tomcat6 rm -rf /var/lib/tomcat6/work/Catalina/localhost/myportal
 * start tomcat and lurk the logs for problems  
 `sudo service tomcat6 start && sudo -u tomcat6 tail -f logs/catalina.out`
 * MOAR Beer!
+
+> **Pro Tip**
+>
+> Remember to copy back in place the old resources (documents/attachments and images) from the backup, if you don't have them in the up-to-date sources you just used for the new deploy!
