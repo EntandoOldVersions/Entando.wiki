@@ -1,6 +1,6 @@
 # Welcome to the Entando wiki on GitHub!
 
-Welcome to the wiki of the [Entando Platform](http://www.entando.com/portal/). Before starting you might want to read a [[brief introduction]] to the documents here contained.
+Welcome to the wiki of the [Entando Platform](http://www.entando.com/portal/). Before starting you might want to read a [[brief introduction]] to the material here contained.
 
 
 ## General Documentation
