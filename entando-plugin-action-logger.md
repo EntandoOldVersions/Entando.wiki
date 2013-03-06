@@ -5,15 +5,15 @@
 
 ***Table of Contents***
 
-[Introduction](#intro)
-[Target Audience](#target)
-[Prerequisites](#prerequisistes)
-[Overview](#oview)
-[Technical specification](#specs)
-[Packages](#packages)
-[Installation in a production environment](#installprod)
-[Installation in a development environment](#installdev)
-[Configuration](#config)
+- [Introduction](#intro)
+  - [Target Audience](#target)
+  - [Prerequisites](#prerequisistes)
+- [Overview](#oview)
+  - [Technical specification](#specs)
+  - [Packages](#packages)
+  - [Installation in a production environment](#installprod)
+  - [Installation in a development environment](#installdev)
+- [Configuration](#config)
 
   
   
