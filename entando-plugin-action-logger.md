@@ -32,7 +32,7 @@ This document is intended for both administrators and developers who wish to exp
 
 In order to take maximum advantage from the present document, it is necessary to have basic knowledge of the Java platform, the servlet engine Apache Tomcat, PostgreSQL (or MySQL) DBMS and the Entando Framework.
 
-Moreover, it's necessary to have read the * Developer's Guide - Plugins * document for the installation procedure and an explanation of the standard directory layout.
+Moreover, it's necessary to have read the [[Plugin pattern]] document for the installation procedure and an explanation of the standard directory layout.
 
 ## <a id="oview"></a> Overview
 
