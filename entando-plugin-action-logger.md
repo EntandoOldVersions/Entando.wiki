@@ -6,17 +6,17 @@
 ***Table of Contents***
 
 - [Introduction](#intro)
-  - [Target Audience](#target)
-  - [Prerequisites](#prerequisistes)
+    - [Target Audience](#target)
+    - [Prerequisites](#prerequisistes)
 - [Overview](#oview)
-  - [Technical specification](#specs)
-  - [Packages](#packages)
-  - [Installation in a production environment](#installprod)
-  - [Installation in a development environment](#installdev)
+    - [Technical specification](#specs)
+    - [Packages](#packages)
+    - [Installation in a production environment](#installprod)
+    - [Installation in a development environment](#installdev)
 - [Configuration](#config)
 
-  
-  
+
+
 
 ## <a id="intro"></a> Introduction
 
@@ -32,7 +32,7 @@ This document is intended for both administrators and developers who wish to exp
 
 In order to take maximum advantage from the present document, it is necessary to have basic knowledge of the Java platform, the servlet engine Apache Tomcat, PostgreSQL (or MySQL) DBMS and the Entando Framework.
 
-Moreover, it's necessary to have read the *Developer's Guide - Plugins***document for the installation procedure and an explanation of the standard directory layout.
+Moreover, it's necessary to have read the * Developer's Guide - Plugins * document for the installation procedure and an explanation of the standard directory layout.
 
 ## <a id="oview"></a> Overview
 
@@ -61,28 +61,19 @@ as shown in the *Developers guide – Plugin document*.
 ### Installation in a production environment
 
 
-From now we will use the name *myportal* when referring to your deployed
-Entando application or, in other words, to the artifact ID of the
-deployed portal.
+From now we will use the name *myportal* when referring to your deployed Entando application or, in other words, to the artifact ID of the deployed portal.
 
 All Entando plugins can be downloaded from the Maven Central repository
 ([http://search.maven.org/\#search|ga|1|entando-plugin](http://search.maven.org/#search)),
 just filter by code and by version.
 
-To install jpactionlogger in a production environment two files are
-needed:
-[entando-plugin-jpactionlogger-3.0.0.war](http://search.maven.org/remotecontent?filepath=org/entando/entando/plugins/entando-plugin-jpactionlogger/3.0.0/entando-plugin-jpactionlogger-3.0.0.war)
-and
-[entando-plugin-jpactionlogger-3.0.0-misc.zip](http://search.maven.org/remotecontent?filepath=org/entando/entando/plugins/entando-plugin-jpactionlogger/3.0.0/entando-plugin-jpactionlogger-3.0.0-misc.zip);
-we will refer to these file as WAR and ZIP package, respectively.
+To install jpactionlogger in a production environment two files are needed:
 
-The WAR package might contain the dependencies of other plugins; when
-performing copy operations you may accidentally overwrite your previous
-customizations of the JSP files, so you are warmly recommended to create
-a backup of your installation.
+[entando-plugin-jpactionlogger-3.0.0.war](http://search.maven.org/remotecontent?filepath=org/entando/entando/plugins/entando-plugin-jpactionlogger/3.0.0/entando-plugin-jpactionlogger-3.0.0.war) and [entando-plugin-jpactionlogger-3.0.0-misc.zip](http://search.maven.org/remotecontent?filepath=org/entando/entando/plugins/entando-plugin-jpactionlogger/3.0.0/entando-plugin-jpactionlogger-3.0.0-misc.zip); we will refer to these file as WAR and ZIP package, respectively.
 
-Note: that the integration activity must be performed after the servlet
-container has been stopped.
+The WAR package might contain the dependencies of other plugins; when performing copy operations you may accidentally overwrite your previous customizations of the JSP files, so you are warmly recommended to create a backup of your installation.
+
+Note: that the integration activity must be performed after the servlet container has been stopped.
 
 -   copy the content of*WEB-INF/lib* directory of the WAR package, to
     *myportal/WEB-INF/lib/* directory.
@@ -96,21 +87,15 @@ container has been stopped.
 
 ### Installation in a development environment
 
-It is worth noticing that the plugin installation is greatly changed
-from the previous releases (thank you, Maven!).
+It is worth noticing that the plugin installation is greatly changed from the previous releases (thank you, Maven!).
 
-As always when it comes down to install new things, stop your servlet
-container before moving on.
+As always when it comes down to install new things, stop your servlet container before moving on.
 
-  
-  
 
-Open the *pom.xml* of your project: locate the *dependencies* tag toward
-the end of the file, after the *build* tag; if the tag *dependencies*
-doesn't exist just create a new one just after the closure of *build*.
 
-Add the following snippet inside the dependencies, having care to modify
-the version to your needs:
+Open the `pom.xml` of your project: locate the *dependencies* tag toward the end of the file, after the *build* tag; if the tag *dependencies* doesn't exist just create a new one just after the closure of *build*.
+
+Add the following snippet inside the dependencies, having care to modify the version to your needs:
 
 
 ```xml
@@ -126,39 +111,25 @@ the version to your needs:
         <version>3.0.0</version><!-- version. Don't remove this comment. -->
         <type>zip</type>
         <classifier>misc</classifier>
-    </dependency> 
+    </dependency>
 ```
-  
-  
 
-At this point we update the project references with a simple *mvn clean
-process-resources*.
 
-The last step is to update the database tables: if you have previously
-installed the optional *ant-contrib* package this is as easy as typing
-*ant PG-db-restore-plugins* from the terminal window; otherwise you have
-to update manually the tables, using your preferred DB management tool
-(e.g. PgAdmin).
 
-To obtain the database scripts just go to Maven Central and locate the
-*misc* package of your plugin, selecting the correct version e.g.
-*entando-plugin-jpactionlogger-3.0.0-misc.zip*. This file contains the
-scripts, namely *port.sql*and *serv.sql* for both MySQL and PostgrSQL
-DBMS.
+At this point we update the project references with a simple `mvn clean process-resources`.
 
-You are done! You can verify the correct installation of the plugin
-going to the administration area and checking for the new item in the
-*Plugins* menu.
+The last step is to update the database tables: if you have previously installed the optional *ant-contrib* package this is as easy as typing `ant PG-db-restore-plugins` from the terminal window; otherwise you have to update manually the tables, using your preferred DB management tool (e.g. PgAdmin).
+
+To obtain the database scripts just go to Maven Central and locate the **misc** package of your plugin, selecting the correct version e.g. `entando-plugin-jpactionlogger-3.0.0-misc.zip`. This file contains the scripts, namely `port.sql` and `serv.sql` for both MySQL and PostgrSQL DBMS.
+
+You are done! You can verify the correct installation of the plugin going to the administration area and checking for the new item in the *Plugins* menu.
 
 ## Configuration
 
 
-To configure jpactionlogger you are required to locate the Struts² file
-which declares the actions to trace.
+To configure jpactionlogger you are required to locate the Struts² file which declares the actions to trace.
 
-The first step is to open the Struts² file containing the actions to
-modify and add the declaration of the new interceptor inside the
-*package* declaration:
+The first step is to open the Struts² file containing the actions to modify and add the declaration of the new interceptor inside the *package* declaration:
 
 ```xml
     <interceptors>
@@ -167,8 +138,8 @@ modify and add the declaration of the new interceptor inside the
         apsadmin.system.ActionLoggerInterceptor" />
     </interceptors>
 ```
-  
-  
+
+
 
 and then insert the following reference
 
@@ -176,15 +147,9 @@ and then insert the following reference
 </interceptor-ref><interceptor-ref name="jpactionlogger_actionLogger" />
 ```
 
-  
-  
-
 inside the definition of the desired action.
 
-Lets say that we want to monitor the actions involved in the creation of
-a new user, namely *new* and *save*, excluding the password from being
-recorded. A correct Struts² action file *which overwrites the one of the
-core*, would be the following:
+Lets say that we want to monitor the actions involved in the creation of a new user, namely *new* and *save*, excluding the password from being recorded. A correct Struts² action file *which overwrites the one of the core*, would be the following:
 
 ```xml
     <?xml version="1.0" encoding="UTF-8" ?>
@@ -208,7 +173,7 @@ core*, would be the following:
                 <!-- we have no parameters -->
                 <interceptor-ref name="jpactionlogger_actionLogger" />
             </action>
-            
+
             <action name="save" class="userAction" method="save">
                 <result name="input" type="tiles">admin.User.entry</result>
                 <result type="redirectAction">list</result>
@@ -223,12 +188,10 @@ core*, would be the following:
         </package>
     </struts>
 ```
-  
-  
 
-Please note that when the interceptor is inserted in a stack the correct
-declaration that prevents a parameter from being recorded is the
-following:
+
+
+Please note that when the interceptor is inserted in a stack the correct declaration that prevents a parameter from being recorded is the following:
 
 ```xml
     <interceptor-ref name="jpactionlogger_actionLogger">
@@ -236,33 +199,22 @@ following:
     </interceptor-ref>
 ```
 
-This approach is slightly different from the example file; multiple
-excluded parameters are separated by a comma in both cases.
+This approach is slightly different from the example file; multiple excluded parameters are separated by a comma in both cases.
 
-  
-  
 
-Create a new user whose name and password are “Matteo” and “mypassword”,
-respectively. Access interface from *Plugins* → *Action Logger*: you are
-presented with all the actions tracked.
 
-![](Entando%20Action%20Logger%20plugin_html_m587fdeac.png)  
-  
-  
+Create a new user whose name and password are “Matteo” and “mypassword”, respectively. Access interface from *Plugins* → *Action Logger*: you are presented with all the actions tracked.
 
-Action Logger behaved as expected: we see that the “admin” created a new
-user named “Matteo”. The careful reader might have noticed that though
-the “password” parameter was not recorded, the password used for
-confirmation is clearly displayed, and this is not what we intended:
-adding the exclusion for the “passwordConfirm” parameter solves the
-problem:
+[[img/Entando%20Action%20Logger%20plugin_html_m587fdeac.png]]
 
-![](Entando%20Action%20Logger%20plugin_html_m16435ded.png)  
-  
-  
 
-The correct configuration of the parameters to be excluded is shown
-below:
+Action Logger behaved as expected: we see that the “admin” created a new user named “Matteo”. The careful reader might have noticed that though the “password” parameter was not recorded, the password used for confirmation is clearly displayed, and this is not what we intended: adding the exclusion for the “passwordConfirm” parameter solves the problem:
+
+[[img/Entando%20Action%20Logger%20plugin_html_m16435ded.png]]
+
+
+
+The correct configuration of the parameters to be excluded is shown below:
 
 ```xml
     <!-- we don't want to track the password! -->
