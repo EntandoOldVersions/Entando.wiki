@@ -48,7 +48,7 @@ For the purpose of the current document, a few Maven and Ant commands are shown:
 ### <a id="specs"></a> Technical specification
 
 
-jpactionlogger is a *pure* plugin, thus it neither affects the core of the system nor the existing functionality.
+jpactionlogger is a **pure** plugin, thus it neither affects the core of the system nor the existing functionality.
 
 ### <a id="packages"></a> Packages
 
