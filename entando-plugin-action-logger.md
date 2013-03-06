@@ -16,8 +16,6 @@
 - [Configuration](#config)
 
 
-
-
 ## <a id="intro"></a> Introduction
 
 The purpose of this guide is to provide a complete description of the *Entando Action Logger Plugin* whose code is *jpactionlogger* for the *Entando* platform.
