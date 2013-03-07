@@ -33,6 +33,8 @@ In order to take maximum advantage from the present document, it is necessary to
 
 Moreover, it's necessary to have read the [[Plugin Pattern]] document for the installation procedure and an explanation of the standard directory layout.
 
+[top](#toc)
+
 ## <a id="oview"></a> Overview
 
 The jpversioning allows to trace, and restore selectively, the versions of single contents. This plugin adds new administration interfaces related to the content tracking; the resources - here intended as attachments and images – receive a slightly different treatment: changes across the same element are not traced, instead a backup of all the deleted resources is kept.
@@ -139,8 +141,7 @@ Clicking on the content description we access to the history of that
 content
 
 [[/img/plugin-content-versioning/Entando_Content_Versioning_plugin_html_458ceb0c.png]]  
-  
-  
+
 
 A note on the version number: provided that the content version has the pattern \<major\_number\>.\<minor\_number\>, a new version of the content always increases the minor number. The major number is incremented (and the minor number is set to zero) only when a content is
 published.
