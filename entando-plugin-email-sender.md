@@ -126,7 +126,7 @@ we will refer to these files as WAR and ZIP package, respectively.
 ## <a id="config"></a> Configuration
 
 
-This plugin can be easily configured from the administration interface: basically we have to set up the network configuration and create at least one sender profile. Note: by sender profile we do not mean the users profile functionality as offered by the User Profile (entando-plugin-jpuserprofile) plugin: we will discuss later about that in the senders management paragraph.
+This plugin can be easily configured from the administration interface: basically we have to set up the network configuration and create at least one sender profile. it is worth noting that by sender profile we do not mean the users profile functionality as offered by the *User Profile* (entando-plugin-jpuserprofile) plugin: we will discuss later about that in the senders management paragraph.
 
 ### <a id="netw"></a> Network configuration
 
@@ -149,7 +149,7 @@ In the *Connection* section you must specify the SMTP *Host*, *Port*, type of th
 [[img/plugin-email-sender/Entando_Email_Sender_plugin_html_7c95b847.png]]  
   
 
-In the Authentication section you specify the *Username* and the *Password* if the smtp server requires it. Note: the password is saved in clear text in the email configuration item *jpmail\_config* in the *sysconfig* table of your Port database.
+In the Authentication section you specify the *Username* and the *Password* if the smtp server requires it. Please remember that the password is saved in clear text in the email configuration item *jpmail\_config* in the *sysconfig* table of your Port database.
 
 [[img/plugin-email-sender/Entando_Email_Sender_plugin_html_m59da4886.png]]  
 
