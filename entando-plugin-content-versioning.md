@@ -1,23 +1,21 @@
-
-
 # Entando plugin Content Versioning
 
 ***Installation and configuration of the Entando jpversioning plugin***
 
-***Table of Contents***
+## <a id="toc"></a> Table of Contents
 
 - [Introduction](#intro)
-- [Target Audience](#target)
-- [Prerequisites](#prereq)
-- [Resources](#resouurces)
+  - [Target Audience](#target)
+  - [Prerequisites](#prereq)
+  - [Resources](#resources)
 - [Overview](#oview)
-- [Technical specification](#specs)
-- [Packages](#packages)
-- [Installation in a production environment](#installprod)
-- [Installation in a development environment](#installdev)
+  - [Technical specification](#specs)
+  - [Packages](#packages)
+  - [Installation in a production environment](#installprod)
+  - [Installation in a development environment](#installdev)
 - [Content tracing](#tracing)
-- [Content revisions](#revisions)
-- [Resources](#resources)
+  - [Content revisions](#revisions)
+  - [Resources](#resources)
 
 
 ## Introduction
