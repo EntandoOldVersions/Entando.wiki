@@ -11,8 +11,8 @@
 - [Overview](#oview)
   - [Technical specification](#specs)
   - [Packages](#packages)
-  - [Installation in a production environment](#installprod)
   - [Installation in a development environment](#installdev)
+  - [Installation in a production environment](#installprod)
 - [Content tracing](#tracing)
   - [Content revisions](#revisions)
   - [Resources](#resources)
@@ -55,38 +55,7 @@ system nor the existing functionality.
 jpversioning directories are organized following the [Maven Standard Directory
 Layout](http://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html) as shown in the [[Plugin Pattern]].
 
-
-### <a id="installprod"></a> Installation
-
-
-#### Production
-
-From now we will use the name *myPortal* when referring to your deployed Entando application or, in other words, to the artifact ID of the deployed portal.
-
-All Entando plugins can be downloaded from the [Maven Central repository](http://search.maven.org/#search|ga|1|entando%20plugin), just filter by code and by version.
-
-To install jpversioning in a production environment two files are
-needed:
-[entando-plugin-jpversioning-3.0.0.war](http://search.maven.org/remotecontent?filepath=org/entando/entando/plugins/entando-plugin-jpversioning/3.0.0/entando-plugin-jpversioning-3.0.0.war) and [entando-plugin-jpversioning-3.0.0-misc.zip](http://search.maven.org/remotecontent?filepath=org/entando/entando/plugins/entando-plugin-jpversioning/3.0.0/entando-plugin-jpversioning-3.0.0-misc.zip); we will refer to these file as WAR and ZIP package, respectively.
-
-The WAR package might contain the dependencies of other plugins; when performing copy operations you may accidentally overwrite your previous customizations of the JSP files, so you are warmly recommended to create a backup of your installation.
-
-> the integration activity must be performed after the servlet container has been stopped.
-
--  copy the content of `WEB-INF/lib` directory of the WAR package, to `myportal/WEB-INF/lib/` directory.
-
--  Create the directory `myportal/WEB-INF/plugins/` if it does not exist.
-  Copy the content of `WEB-INF/plugins/` directory of the WAR package, to `myportal/**WEB-INF/plugins/`.
-
--  Create the directory `myportal/resources/plugins/` if it does not exist. Copy the content of the directory `resources/plugins` of the WAR package into `myportal/resources/plugins/` within the servlet container.
-
--   update the Port database using the `port.sql` script, located in the `sql/[PostgreSQL|MySQL]` directory of the ZIP package. The sript has the *version* parameter set to *production*; change it to your needs in the unlikely case that the portal has a different value.
-
-#### <a id="installdev"></a> Development
-
-<!--
-Installation in a development environment
--->
+### <a id="installdev"></a> Installation in a development environment
 
 It is worth noticing that the plugin installation is greatly changed from the previous releases (thank you, Maven!).
 
@@ -122,6 +91,31 @@ To obtain the database scripts just go to Maven Central and locate the *misc* pa
 DBMS.
 
 You are done! You can verify the correct installation of the plugin going to the administration area and checking for the new item in the *Plugins* menu.
+
+### <a id="installprod"></a> Installation in a production environment
+
+From now we will use the name *myPortal* when referring to your deployed Entando application or, in other words, to the artifact ID of the deployed portal.
+
+All Entando plugins can be downloaded from the [Maven Central repository](http://search.maven.org/#search|ga|1|entando%20plugin), just filter by code and by version.
+
+To install jpversioning in a production environment two files are
+needed:
+[entando-plugin-jpversioning-3.0.0.war](http://search.maven.org/remotecontent?filepath=org/entando/entando/plugins/entando-plugin-jpversioning/3.0.0/entando-plugin-jpversioning-3.0.0.war) and [entando-plugin-jpversioning-3.0.0-misc.zip](http://search.maven.org/remotecontent?filepath=org/entando/entando/plugins/entando-plugin-jpversioning/3.0.0/entando-plugin-jpversioning-3.0.0-misc.zip); we will refer to these file as WAR and ZIP package, respectively.
+
+The WAR package might contain the dependencies of other plugins; when performing copy operations you may accidentally overwrite your previous customizations of the JSP files, so you are warmly recommended to create a backup of your installation.
+
+> the integration activity must be performed after the servlet container has been stopped.
+
+-  copy the content of `WEB-INF/lib` directory of the WAR package, to `myportal/WEB-INF/lib/` directory.
+
+-  Create the directory `myportal/WEB-INF/plugins/` if it does not exist.
+  Copy the content of `WEB-INF/plugins/` directory of the WAR package, to `myportal/**WEB-INF/plugins/`.
+
+-  Create the directory `myportal/resources/plugins/` if it does not exist. Copy the content of the directory `resources/plugins` of the WAR package into `myportal/resources/plugins/` within the servlet container.
+
+-   update the Port database using the `port.sql` script, located in the `sql/[PostgreSQL|MySQL]` directory of the ZIP package. The sript has the *version* parameter set to *production*; change it to your needs in the unlikely case that the portal has a different value.
+
+[top](#toc)
 
 ## <a id="tracing"></a> Content tracing
 
@@ -183,3 +177,5 @@ You can restore and delete permanently the resources using the arrow and the rem
   
 
 The same concepts apply for the deleted attachments, whose management page is nearly identical to the image management page shown above.
+
+[top](#toc)
