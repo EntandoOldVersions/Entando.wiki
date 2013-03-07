@@ -2,43 +2,41 @@
 
 ***Installation and configuration of entando-plugin-jpmail***
 
-***Table of Contents***
+<a id="toc"></a> ***Table of Contents***
 
 - [Introduction](#intro)
-- [Target Audience](#target)
-- [Prerequisites](#prereq)
+  - [Target Audience](#target)
+  - [Prerequisites](#prereq)
 - [Overview](#oview)
-- [Technical specification](#tech)
-- [Packages](#pack)
-- [Installation in a development environment](#installdev)
-- [Integration in a production environment](#installprod)
+  - [Technical specification](#tech)
+  - [Packages](#pack)
+  - [Installation in a development environment](#installdev)
+  - [Integration in a production environment](#installprod)
 - [Configuration](#config)
-- [Network configuration](#netw)
-- [Sender management](#smtp)
+  - [Network configuration](#netw)
+  - [Sender management](#smtp)
 
   
   
 
-## Introduction
-
+## <a id="intro"></a> Introduction
 
 The purpose of this guide is to provide a complete description of the Entando **Email Sender** Plugin whose code is **entando-plugin-jpmail** (simply *jpmail* throughout this guide) for the
 *Entando* framework.
 
-### Target Audience
-
+### <a id="target"></a> Target Audience
 
 This guide is intended for both administrators and developers who wish to explore the capabilities of the Entando Plugin Mail and are considering a possible integration into a running production environment or in a Development Environment.
 
-### Prerequisites
-
+### <a id="prereq"></a> Prerequisites
 
 In order to take maximum advantage from the present guide, it is necessary to have basic knowledge of the Java platform, Java Servlet containers, PostgreSQL (or MySQL) DBMS and the Entando Framework.
 
 Moreover, it's necessary to have read the [[Plugin Pattern]] guide for the installation procedure and an explanation of the standard directory layout.
 
-## Overview
+[top](#toc)
 
+## <a id="oview"></a>  Overview
 
 The Email Sender plugin provides the basic email functionality to your *Entando* installation, so that it's possible to send emails both in plain text or HTML, with or without attachments. This service is the first prerequisite for all those plugins requiring email delivery.
 
@@ -46,18 +44,17 @@ Though the plugin installation is not difficult at all, we are going to modify t
 
 For the purpose of the current guide, a few Maven and Ant commands are shown: your IDE has probably the ability to execute those command for you in background.
 
-### Technical specification
+### <a id="tech"></a> Technical specification
 
 
 The Email Sender plugin is a *pure** plugin because its installation neither modifies nor alters any system functionality.
 
-## Packages
+## <a id="pack"></a> Packages
 
 
-jpmail directories are organized following the [Maven Standard Directory
-Layout](http://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html) as shown in the [[Plugin Pattern]]
+jpmail directories are organized following the [Maven Standard Directory Layout](http://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html) as shown in the [[Plugin Pattern]]
 
-### Installation in a development environment
+### <a id="installdev"></a> Installation in a development environment
 
 
 It is worth noticing that the plugin installation is greatly changed from the previous releases (thank you, Maven!).
@@ -89,9 +86,6 @@ Add the following snippet inside the dependencies, having care to modify the ver
 
 At this point we update the project references with a simple `mvn clean process-resources`.
 
-  
-  
-
 The last step is to update the database tables. If you have previously installed the `ant-contrib` package this is as easy as typing `ant PG-db-restore-plugins` from the terminal window; otherwise you have to update manually the tables, using your preferred DB management tool (e.g. PgAdmin).
 
 To obtain the database scripts just go to Maven Central and locate the *misc* package of your plugin, selecting the correct version e.g. `entando-plugin-jpmail-3.0.0-misc.zip`. This file contains the script, namely `port.sql`, for both MySQL and PostgrSQL DBMS.
@@ -100,7 +94,7 @@ You are done! You can verify the correct installation of the plugin going to the
 
   
 
-### Integration in a production environment
+### <a id="installprod"></a> Integration in a production environment
 
 
 From now we will use the name **myportal** when referring to your deployed Entando application or, in other words, to the artifact name of the portal.
@@ -116,8 +110,7 @@ and
 [entando-plugin-jpmail-3.0.0-misc.zip](http://search.maven.org/remotecontent?filepath=org/entando/entando/plugins/entando-plugin-jpmail/3.0.0/entando-plugin-jpmail-3.0.0-misc.zip);
 we will refer to these files as WAR and ZIP package, respectively.
 
-Note: that the integration activity must be performed after the servlet
-container has been stopped.
+> The integration activity must be performed after the servlet container has been stopped.
 
 -   copy the content of `WEB-INF/lib` directory of the WAR package, to
     `myportal/WEB-INF/lib/` directory.
@@ -130,12 +123,12 @@ container has been stopped.
 
 [top](#toc)
 
-## Configuration
+## <a id="config"></a> Configuration
 
 
 This plugin can be easily configured from the administration interface: basically we have to set up the network configuration and create at least one sender profile. Note: by sender profile we do not mean the users profile functionality as offered by the User Profile (entando-plugin-jpuserprofile) plugin: we will discuss later about that in the senders management paragraph.
 
-### Network configuration
+### <a id="netw"></a> Network configuration
 
 
 From the left menu panel of the administration area: *Plugins* → *eMail Configuration* → *Smtp* *Server*
@@ -159,10 +152,9 @@ In the *Connection* section you must specify the SMTP *Host*, *Port*, type of th
 In the Authentication section you specify the *Username* and the *Password* if the smtp server requires it. Note: the password is saved in clear text in the email configuration item *jpmail\_config* in the *sysconfig* table of your Port database.
 
 [[img/plugin-email-sender/Entando_Email_Sender_plugin_html_m59da4886.png]]  
-  
-  
-### Sender management
 
+
+### <a id="smtp"></a> Sender management
 
 From the left panel click on *Plugins* → *eMail Configuration* →
 *Senders* to access the management area. The idea behind is rather
@@ -175,33 +167,29 @@ functionality (e.g. the Newsletter service).
 [[img/plugin-email-sender/Entando_Email_Sender_plugin_html_m29ee92cf.png]]  
 
 
-The insertion, edit and removal operations are carried, respectively,
-clicking on the *New Sender* link, on the *email address*and on the
-*Remove* button.
+The insertion, edit and removal operations are carried, respectively, clicking on the *New Sender* link, on the *email address*and on the
+*Remove* button. 
 
 Insertion of a new email address
 
 
 [[img/plugin-email-sender/Entando_Email_Sender_plugin_html_53204932.png]]  
-  
-  
+
 
 Editing an existing sender
 
 [[img/plugin-email-sender/Entando_Email_Sender_plugin_html_m5fcf3b08.png]]  
   
-  
 
-You are not allowed to change the *Code* to avoid affecting the services
-referencing the address currently on edit.
+You are not allowed to change the *Code* to avoid affecting the services referencing the address currently on edit.
 
 Deletion of a sender
 
 Clicking on the removal icon you will be asked for confirmation:
 
 [[img/plugin-email-sender/Entando_Email_Sender_plugin_html_7349f565.png]]  
-  
-  
-Note: depending on the implementation of the service that relies on the
-email plugin, you *might* be prevented from deleting a sender that is
-currently in use.
+
+
+Note: depending on the implementation of the service that relies on the email plugin, you *might* be prevented from deleting a sender that is currently in use.
+
+[top](#toc)
