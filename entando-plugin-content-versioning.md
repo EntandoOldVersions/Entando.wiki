@@ -56,7 +56,10 @@ jpversioning directories are organized following the [Maven Standard Directory
 Layout](http://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html) as shown in the [[Plugin Pattern]].
 
 
-### <a id="installprod"></a> Installation in a production environment
+### <a id="installprod"></a> Installation
+
+
+#### Production
 
 From now we will use the name *myPortal* when referring to your deployed Entando application or, in other words, to the artifact ID of the deployed portal.
 
@@ -68,8 +71,7 @@ needed:
 
 The WAR package might contain the dependencies of other plugins; when performing copy operations you may accidentally overwrite your previous customizations of the JSP files, so you are warmly recommended to create a backup of your installation.
 
-> that the integration activity must be performed after the servlet
-container has been stopped.
+> the integration activity must be performed after the servlet container has been stopped.
 
 -  copy the content of `WEB-INF/lib` directory of the WAR package, to `myportal/WEB-INF/lib/` directory.
 
@@ -80,8 +82,11 @@ container has been stopped.
 
 -   update the Port database using the `port.sql` script, located in the `sql/[PostgreSQL|MySQL]` directory of the ZIP package. The sript has the *version* parameter set to *production*; change it to your needs in the unlikely case that the portal has a different value.
 
-### <a id="installdev"></a> Installation in a development environment
+#### <a id="installdev"></a> Development
 
+<!--
+Installation in a development environment
+-->
 
 It is worth noticing that the plugin installation is greatly changed from the previous releases (thank you, Maven!).
 
