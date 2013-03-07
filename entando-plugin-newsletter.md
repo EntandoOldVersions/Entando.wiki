@@ -184,7 +184,7 @@ In the Basic section of the page we have the following controls:
 [[img/plugin-newsletter/Entando_Newsletter_plugin_html_cedca4.png]]
   
 
-We toggle the service and we set the scheduler activity; We also choose the contents -and the relative content models - of the newsletter clicking and the *Add* button next the the *Content Type* select.
+We toggle the service and we set the scheduler activity; We also choose the contents -and the relative content models - of the newsletter clicking and the **Add** button next the the *Content Type* select.
 
 
 In the *Categories* section we establish a correspondence between the categories of the contents of the newsletter and the attributes of the user profile
@@ -198,7 +198,7 @@ Please consider that if the “sport” category is a child of the “news” in
 
 You may appreciate that this is the exact situation depicted in the figure above where the *Category* field shows clearly that “Sport” is a child of the “News” category.
 
-You add new category-attribute binding using the *Add* button and remove a single element from the list clicking in the remove icon.
+You add new category-attribute binding using the **Add** button and remove a single element from the list clicking in the remove icon.
 
 Is an administrator responsibility to provide correct user profiles for the newsletter service: at least one boolean attribute must be given to enable users to receive all the newsletter regardless of the category settings (in fact the association between categories and profile attributes is entirely optional). The attribute used to subscribe the newsletter is declared in another section which will be shown later in this chapter.
   
