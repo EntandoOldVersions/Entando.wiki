@@ -35,7 +35,7 @@ Moreover, it's necessary to have read the [[Plugin Pattern]] document for the in
 
 ## <a id="oview"></a> Overview
 
-The jpversioning allows to trace, and restore selectively, the versions of single contents. This plugin adds new administration interfaces related to the content tracking; the resources - here intended as attachments and images – receive a slightly different treatment: the changes across the same element are not traced, instead a backup of all the deleted resources is kept.
+The jpversioning allows to trace, and restore selectively, the versions of single contents. This plugin adds new administration interfaces related to the content tracking; the resources - here intended as attachments and images – receive a slightly different treatment: changes across the same element are not traced, instead a backup of all the deleted resources is kept.
 
 Please also be aware that a resource referenced by older versions of the content cannot be deleted to avoid inconsistency on restore.
 
