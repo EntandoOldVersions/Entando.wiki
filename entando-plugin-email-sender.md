@@ -190,6 +190,6 @@ Clicking on the removal icon you will be asked for confirmation:
 [[img/plugin-email-sender/Entando_Email_Sender_plugin_html_7349f565.png]]  
 
 
-Note: depending on the implementation of the service that relies on the email plugin, you *might* be prevented from deleting a sender that is currently in use.
+> Depending on the implementation of the service that relies on the email plugin, you *might* be prevented from deleting a sender that is currently in use.
 
 [top](#toc)
