@@ -15,6 +15,7 @@ Welcome to the wiki of the [Entando Platform](http://www.entando.com/portal/). B
 * [[Action Logger | Entando plugin: Action Logger]]
 * [[Content Versioning | Entando plugin: Content Versioning]]
 * [[Email Sender | Entando plugin: Email Sender]]
+* [[LDAP | entando plugin ldap connector]]
 
 ## Some quick links and use cases:
 * [[How to start my own portal based on _mavenized_ Entando|How to start my own portal based on mavenized Entando]]
