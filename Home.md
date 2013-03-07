@@ -17,7 +17,7 @@ The [[introduction page | brief introduction]] contains a description of each pl
 * [[Content Versioning | Entando plugin: Content Versioning]]
 * [[Email Sender | Entando plugin: Email Sender]]
 * [[LDAP | Entando plugin: LDAP Connector]]
-* [[Newsletter | entando plugin newsletter]]
+* [[Newsletter | Entando plugin: Newsletter]]
 
 ## Some quick links and use cases:
 
