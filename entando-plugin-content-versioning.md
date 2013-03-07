@@ -1,4 +1,4 @@
-# Entando plugin Content Versioning
+# Entando plugin: Content Versioning
 
 ***Installation and configuration of entando-plugin-jpversioning***
 
