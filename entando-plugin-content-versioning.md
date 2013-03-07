@@ -1,6 +1,6 @@
 # Entando plugin Content Versioning
 
-***Installation and configuration of the Entando jpversioning plugin***
+***Installation and configuration of entando-plugin-jpversioning***
 
 <a id="toc"></a> ***Table of Contents***
 
