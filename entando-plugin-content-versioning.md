@@ -73,8 +73,8 @@ container has been stopped.
 
 -  copy the content of `WEB-INF/lib` directory of the WAR package, to `myportal/WEB-INF/lib/` directory.
 
--  Create the directory `myportal/WEB-INF/plugins/` if it does not
-exist. Copy the content of `WEB-INF/plugins/` directory of the WAR package, to `myportal/**WEB-INF/plugins/`.
+-  Create the directory `myportal/WEB-INF/plugins/` if it does not exist.
+  Copy the content of `WEB-INF/plugins/` directory of the WAR package, to `myportal/**WEB-INF/plugins/`.
 
 -  Create the directory `myportal/resources/plugins/` if it does not exist. Copy the content of the directory `resources/plugins` of the WAR package into `myportal/resources/plugins/` within the servlet container.
 
