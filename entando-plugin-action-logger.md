@@ -69,15 +69,11 @@ The WAR package might contain the dependencies of other plugins; when performing
 
 Note: that the integration activity must be performed after the servlet container has been stopped.
 
--   copy the content of*WEB-INF/lib* directory of the WAR package, to
-    *myportal/WEB-INF/lib/* directory.
+-   copy the content of `WEB-INF/lib` directory of the WAR package, to `myportal/WEB-INF/lib/` directory.
 
--   Create the directory *myportal/WEB-INF/plugins/* if it does not
-    exist. Copy the content of *WEB-INF/plugins/*directory of the WAR
-    package, to *myportal/WEB-INF/plugins/*.
+-   Create the directory `myportal/WEB-INF/plugins/` if it does not exist. Copy the content of `WEB-INF/plugins/` directory of the WAR package, to `myportal/WEB-INF/plugins/`.
 
--   update the Port database using the *serv.sql* script, located in the
-    *sql/[PostgreSQL|MySQL]* directory of the ZIP package.
+-   update the Port database using the `serv.sql` script, located in the `sql/[PostgreSQL|MySQL]` directory of the ZIP package.
 
 ### <a id="installdev"></a>  Installation in a development environment
 
