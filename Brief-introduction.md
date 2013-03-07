@@ -3,7 +3,7 @@
 Please consider all the material of this wiki as a work in progress: we are always tuning the documentation as soon as we receive feedback from users: we consider these pages as a starting point toward a better documentation (which makes Entando a _better_ platform)
 
 >As of Jan 2013, we are in the process of releasing new documents for the community.  
-If you follow us on [Twitter](http://twitter.com/#!/EntandoSrl), [Facebook](http://www.facebook.com/Entando) and [LinkedIn](http://www.linkedin.com/groups?about=&gid=2570784) you'll be kept informed as soon as we upload new material.
+If you follow us on [Twitter](http://twitter.com/#!/EntandoSrl), [Facebook](http://www.facebook.com/Entando) and [linkedIn](http://www.linkedin.com/company/entando?trk=hb_tab_compy_id_2425557) or [our LinkedIn Group](http://www.linkedin.com/groups?about=&gid=2570784) you'll be kept informed as soon as we upload new material.
 
 ## <a id="gen_doc"></a> Documents organization
 
