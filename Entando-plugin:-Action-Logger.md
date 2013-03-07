@@ -11,14 +11,14 @@
 - [Overview](#oview)
     - [Technical specification](#specs)
     - [Packages](#packages)
-    - [Installation in a production environment](#installprod)
     - [Installation in a development environment](#installdev)
+    - [Installation in a production environment](#installprod)
 - [Configuration](#config)
 
 
 ## <a id="intro"></a> Introduction
 
-The purpose of this guide is to provide a complete description of the *Action Logger* Plugin whose code is **entando-plugin-jpactionlogger**  (simply *jpactionlogger* throughout this guide) for the *Entando* platform.
+The purpose of this guide is to provide a complete description of the *Action Logger* Plugin whose code is **entando-plugin-jpactionlogger** (simply *jpactionlogger* throughout this guide) for the *Entando* platform.
 
 ### <a id="target"></a> Target Audience
 
@@ -55,25 +55,6 @@ jpactionlogger is a **pure** plugin, thus it neither affects the core of the sys
 
 jpactionlogger directories are organized following the [Maven Standard Directory Layout](http://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html) as shown in the [[Plugin Pattern]].
 
-### <a id="installprod"></a> Installation in a production environment
-
-
-From now we will use the name *myportal* when referring to your deployed Entando application or, in other words, to the artifact ID of the deployed portal.
-
-All Entando plugins can be downloaded from the Maven Central repository
-([http://search.maven.org/\#search|ga|1|entando-plugin](http://search.maven.org/#search)), just filter by code and by version.
-
-To install jpactionlogger in a production environment two files are needed: [entando-plugin-jpactionlogger-3.0.0.war](http://search.maven.org/remotecontent?filepath=org/entando/entando/plugins/entando-plugin-jpactionlogger/3.0.0/entando-plugin-jpactionlogger-3.0.0.war) and [entando-plugin-jpactionlogger-3.0.0-misc.zip](http://search.maven.org/remotecontent?filepath=org/entando/entando/plugins/entando-plugin-jpactionlogger/3.0.0/entando-plugin-jpactionlogger-3.0.0-misc.zip); we will refer to these file as WAR and ZIP package, respectively.
-
-The WAR package might contain the dependencies of other plugins; when performing copy operations you may accidentally overwrite your previous customizations of the JSP files, so you are warmly recommended to create a backup of your installation.
-
-Note: that the integration activity must be performed after the servlet container has been stopped.
-
--   copy the content of `WEB-INF/lib` directory of the WAR package, to `myportal/WEB-INF/lib/` directory.
-
--   Create the directory `myportal/WEB-INF/plugins/` if it does not exist. Copy the content of `WEB-INF/plugins/` directory of the WAR package, to `myportal/WEB-INF/plugins/`.
-
--   update the Port database using the `serv.sql` script, located in the `sql/[PostgreSQL|MySQL]` directory of the ZIP package.
 
 ### <a id="installdev"></a>  Installation in a development environment
 
@@ -112,6 +93,26 @@ The last step is to update the database tables: if you have previously installed
 To obtain the database scripts just go to Maven Central and locate the **misc** package of your plugin, selecting the correct version e.g. `entando-plugin-jpactionlogger-3.0.0-misc.zip`. This file contains the scripts, namely `port.sql` and `serv.sql` for both MySQL and PostgrSQL DBMS.
 
 You are done! You can verify the correct installation of the plugin going to the administration area and checking for the new item in the *Plugins* menu.
+
+### <a id="installprod"></a> Installation in a production environment
+
+
+From now we will use the name *myportal* when referring to your deployed Entando application or, in other words, to the artifact ID of the deployed portal.
+
+All Entando plugins can be downloaded from the Maven Central repository
+([http://search.maven.org/\#search|ga|1|entando-plugin](http://search.maven.org/#search)), just filter by code and by version.
+
+To install jpactionlogger in a production environment two files are needed: [entando-plugin-jpactionlogger-3.0.0.war](http://search.maven.org/remotecontent?filepath=org/entando/entando/plugins/entando-plugin-jpactionlogger/3.0.0/entando-plugin-jpactionlogger-3.0.0.war) and [entando-plugin-jpactionlogger-3.0.0-misc.zip](http://search.maven.org/remotecontent?filepath=org/entando/entando/plugins/entando-plugin-jpactionlogger/3.0.0/entando-plugin-jpactionlogger-3.0.0-misc.zip); we will refer to these file as WAR and ZIP package, respectively.
+
+The WAR package might contain the dependencies of other plugins; when performing copy operations you may accidentally overwrite your previous customizations of the JSP files, so you are warmly recommended to create a backup of your installation.
+
+Note: that the integration activity must be performed after the servlet container has been stopped.
+
+-   copy the content of `WEB-INF/lib` directory of the WAR package, to `myportal/WEB-INF/lib/` directory.
+
+-   Create the directory `myportal/WEB-INF/plugins/` if it does not exist. Copy the content of `WEB-INF/plugins/` directory of the WAR package, to `myportal/WEB-INF/plugins/`.
+
+-   update the Port database using the `serv.sql` script, located in the `sql/[PostgreSQL|MySQL]` directory of the ZIP package.
 
 [top](#toc)
 
