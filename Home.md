@@ -12,6 +12,7 @@ Welcome to the wiki of the [Entando Platform](http://www.entando.com/portal/). B
 * [[Entando Rest API Engine|Entando REST API Engine]]
 
 ## Community plugins
+The [[brief introduction page]] contains a description of each plugin while the sources are placed [here](https://github.com/entando/entando-plugins-parent)
 * [[Action Logger | Entando plugin: Action Logger]]
 * [[Content Versioning | Entando plugin: Content Versioning]]
 * [[Email Sender | Entando plugin: Email Sender]]
@@ -19,6 +20,7 @@ Welcome to the wiki of the [Entando Platform](http://www.entando.com/portal/). B
 * [[Newsletter | entando plugin newsletter]]
 
 ## Some quick links and use cases:
+
 * [[How to start my own portal based on _mavenized_ Entando|How to start my own portal based on mavenized Entando]]
 * [[How to add some Plugins to my own portal based on _mavenized_ Entando|How to add some Plugins to my own portal based on mavenized Entando]]
 * [[What if I want to write and test a new feature in my own portal?|What if I want to write and test a new feature in my own portal?]]
