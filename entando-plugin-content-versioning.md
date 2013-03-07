@@ -157,7 +157,7 @@ This plugin adds the *History* section to the *Content Editing* page of the cont
 [[/img/plugin-content-versioning/Entando_Content_Versioning_plugin_html_50562f29.png]]
 
 
-The newest version are listed first. You can restore a previous version by clicking the yellow arrow. Please note that the restore action when confirmed, loads only a previous version of the content. You have to save your changes with the Save button to finalize the restore process. 
+Newest versions are listed first. You can restore a previous version by clicking the yellow arrow. Please note that the restore action when confirmed, loads only a previous version of the content. You have to save your changes with the Save button to finalize the restore process. 
 Naturally the version replaced is tracked by the plugin.
 
 
