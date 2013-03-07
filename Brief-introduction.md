@@ -7,7 +7,7 @@ If you follow us on [Twitter](http://twitter.com/#!/EntandoSrl), [Facebook](http
 
 ## <a id="gen_doc"></a> Documents organization
 
-We are uploading and arranging the materials (and the mini-howtos), so to meet the needs of the newcomers:
+We are uploading and arranging the materials so to meet the needs of the newcomers:
 
 > The material in these pages is always relative to the current version of Entando
 
