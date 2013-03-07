@@ -57,7 +57,7 @@ jpmail directories are organized following the [Maven Standard Directory Layout]
 ### <a id="installdev"></a> Installation in a development environment
 
 
-It is worth noticing that the plugin installation is greatly changed from the previous releases (thank you, Maven!).
+It is worth noting that the plugin installation is greatly changed from the previous releases (thank you, Maven!).
 
 > As always when it comes down to install new things, stop your servlet container before moving on.
 
