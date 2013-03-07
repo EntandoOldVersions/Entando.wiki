@@ -122,7 +122,7 @@ The WAR package might contain the dependencies of other plugins; when performing
 ## <a id="tracing"></a> Content tracing
 
 
-As stated before, this plugin does not have an administration interface for itself because its aim is to provide new options in the administration interfaces. However we access to its functionality through the usual left menu *Plugins* → *Versioning*
+As stated before, this plugin does not have an administration interface by itself because its aim is to provide new options in the administration interfaces. However we access to its functionality through the usual left menu *Plugins* → *Versioning*
 
 ### <a id="revisions"></a> Content revisions
 
