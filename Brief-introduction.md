@@ -7,7 +7,9 @@ If you follow us on [Twitter](http://twitter.com/#!/EntandoSrl), [Facebook](http
 
 ## <a id="gen_doc"></a> Documents organization
 
-We are uploading and arranging the materials (and the mini-howtos) *relative to the last version of Entando*, so to meet the needs of the newcomers:
+We are uploading and arranging the materials (and the mini-howtos), so to meet the needs of the newcomers:
+
+> The material in these pages is always relative to the current version of Entando
 
 In the **General Documents** section are listed the following documents, mini-howtos and guides:
   - **[[Setup a Java development environment for the Entando Platform]]**  
