@@ -12,7 +12,7 @@ Welcome to the wiki of the [Entando Platform](http://www.entando.com/portal/). B
 * [[Entando Rest API Engine|Entando REST API Engine]]
 
 ## Community plugins
-* [[Action Logger | Entando plugin Action Logger]]
+* [[Action Logger | Entando plugin: Action Logger]]
 * [[Content Versioning | Entando Plugin Content Versioning]]
 
 ## Some quick links and use cases:
