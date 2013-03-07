@@ -38,7 +38,7 @@ This document is intended for both administrators and developers who wish to exp
 
 In order to take maximum advantage from the present document, it is necessary to have basic knowledge of the Java platform, the servlet engine Apache Tomcat, PostgreSQL (or MySQL) DBMS and the Entando platform.
 
-Moreover, it's necessary to have read the [[Plugins Pattern]] for the installation procedure and an explanation of the standard directory layout.
+Moreover, it's necessary to have read the [[Plugin Pattern]] for the installation procedure and an explanation of the standard directory layout.
 
 [top](#toc)
 
@@ -71,7 +71,7 @@ For the purpose of the current document, a few Maven and Ant commands are shown:
 ### <a id="tech"></a> Technical specification
 
 
-jpnewsletter is a *pure* plugin, thus it neither affects the core of the system nor the existing functionality.
+jpnewsletter is a **pure** plugin, thus it neither affects the core of the system nor the existing functionality.
 
   
 This module installs three new showlets and has four management pages in the backend; note that the showlets have no graphical decoration.
@@ -279,43 +279,34 @@ As a side note, It is always possible to add new contents in the delivery queue 
 ### <a id="queue"></a> Delivery queue
 
 
-The delivery queue page gives a comprehensive view of what will be sent
-in the next newsletter run.
+The delivery queue page gives a comprehensive view of what will be sent in the next newsletter run.
 
 [[img/plugin-newsletter/Entando_Newsletter_plugin_html_73c7adfc.png]]
   
   
 
-The administrator can remove anytime contents from the delivery list
-anytime by clicking on the removal icon.
+The administrator can remove anytime contents from the delivery list anytime by clicking on the removal icon.
 
-The *Send Now* button, present only if the service is active, will start
-immediately the delivery when pressed.
+The **Send Now** button, present only if the service is active, will start immediately the delivery when pressed.
 
 The immediate delivery request does not affect the scheduler in any way.
 
   
 ### <a id="guest"></a> Guest subscribers
 
-Guest Subscribers management page is accessed form the *Plugins* →
-*newsletter* → *Guest* *Subscribers*.
+Guest Subscribers management page is accessed form the *Plugins* → *newsletter* → *Guest* *Subscribers*.
 
-This page gives a list of the visitors who have subscribed the
-newsletter service. The administrator can delete those users anytime
-from the list so removing them from the receivers: the removal, carried
-out by clicking on the remove icon, is permanent and cannot be undone.
+This page gives a list of the visitors who have subscribed the newsletter service. The administrator can delete those users anytime from the list so removing them from the receivers: the removal, carried out by clicking on the remove icon, is permanent and cannot be undone.
 
 [[img/plugin-newsletter/Entando_Newsletter_plugin_html_m73198a68.png]]
   
   
 
-Though by default all the users will be listed, you may refine the
-search by mail address and the status of the user; *Active* are those
-users who confirmed their subscription, *Not Active* haven't confirmed
-yet while *All* applies the filter regardless of the status.
+Though by default all the users will be listed, you may refine the search by mail address and the status of the user; **Active** are those users who confirmed their subscription, **Not Active** haven't confirmed
+yet while **All** applies the filter regardless of the status.
 
 The guest status is also indicated by the sun or the moon icon in the
-column labeled “*A*” in the relative list entry.
+column labeled **A** in the relative list entry.
 
 [top](#toc)
 
