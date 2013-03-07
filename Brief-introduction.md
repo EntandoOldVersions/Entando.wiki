@@ -27,7 +27,7 @@ this guide shows how to implement a REST based service
 In the **Community Plugins** section we are going to list the guides to the community plugins.
 - **[[Action Logger | Entando plugin: Action Logger]]** tracks all the operations performed in the administration area.
 - **[[Content Versioning | Entando plugin: Content Versioning]]**  tracks the different versions of a content, allowing the restoration of a previous state.
-- **[[Email Sender | Entando plugin Email Sender]]** allows system services to send emails
+- **[[Email Sender | Entando plugin: Email Sender]]** allows system services to send notification by email
 
 In the **Some quick links and use cases** we propose several step-by-step guides which address some of the most common beginner questions. These documents assume that the developer already knows how to use Maven and have read the [general documentation](#gen_doc) above. The following documents are relevant to developers:
 
