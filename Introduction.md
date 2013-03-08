@@ -31,7 +31,7 @@ In the **Community Plugins** section we are going to list the guides to the comm
 - **[[Email Sender | Entando plugin: Email Sender]]** allows system services to send notification by email
 - **[[LDAP | Entando plugin: LDAP Connector]]** allows to autenticate users from a LDAP server
 - **[[Newsletter | Entando plugin: Newsletter]]** adds a nice newsletter service to your Entando installation
-- **[[ RSS Aggregator | entando plugin rss aggregator]]** coverts the feeds of a given URL into (CMS) contents
+- **[[ RSS Aggregator | entando plugin rss aggregator]]** coverts the feeds of a given URL into portal contents
 
 In the **Some quick links and use cases** we propose several step-by-step guides which address some of the most common beginner questions. These documents assume that the developer already knows how to use Maven and have read the [general documentation](#gen_doc) above. The following documents are relevant to developers:
 
