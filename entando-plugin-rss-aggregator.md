@@ -15,8 +15,6 @@
 	- [Installation in a production environment](#installprod)
 - [Configuration](#config)
 
- 
-  
 
 ## <a id="intro"></a> Introduction
 
