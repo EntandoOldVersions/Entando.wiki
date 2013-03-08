@@ -135,10 +135,10 @@ These values can be changed to fit the reader's needs.
 
 #### <a id="eclipse_maven"></a> Installing Maven plugins
 
-Developers must install two additional plugins from the Eclipse Market:  
+Developers must install two additional plugins from the Eclipse Marketplace; installed eclipse plugin from the marketplace is the preferred method, however we include also the updates sites _valid at the time of writing_:
 
-* **m2e** version >= 1.2.0 ([update site](http://download.eclipse.org/m2e-wtp/releases/))
-* **m2e-wtp** >= 0.16.0 ([update site](http://download.eclipse.org/m2e-wtp/releases/))
+* **m2e** version >= 1.2.0 ([update site](http://download.eclipse.org/technology/m2e/releases/))
+* **m2e-wtp** >= 0.16.0 ([update site](http://download.eclipse.org/m2e-wtp/releases/juno/))
 
 **Warning**: older versions of these plugins are known to have issues: only the latest versions fixed a severe bug which prevented a Maven project to be deployed correctly on the Tomcat instance.
 
