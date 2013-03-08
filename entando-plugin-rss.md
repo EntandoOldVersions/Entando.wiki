@@ -103,7 +103,7 @@ At this point we update the project references with a simple `mvn clean process-
 
 The last step is to update the database tables: if you have previously installed the `ant-contrib` package this is as easy as typing `ant PG-db-restore-plugins` from the terminal window; otherwise you have to update manually the tables, using your preferred DB management tool (e.g. PgAdmin).
 
-To obtain the database scripts just go to Maven Central and locate the `misc` package of your plugin, selecting the correct version e.g. `entando-plugin-jprss-3.0.0-misc.zip`. This file contains the scripts, namely `port.sql` and `serv.sql` for both MySQL and PostgrSQL DBMS.
+To obtain the database scripts just go to Maven Central and locate the *misc* package of your plugin, selecting the correct version e.g. `entando-plugin-jprss-3.0.0-misc.zip`. This file contains the scripts, namely `port.sql` and `serv.sql` for both MySQL and PostgrSQL DBMS.
 
 You are done! You can verify the correct installation of the plugin going to the administration area and checking for the new item in the Plugins menu.
 
