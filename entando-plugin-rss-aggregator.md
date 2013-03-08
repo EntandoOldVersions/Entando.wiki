@@ -50,8 +50,7 @@ For the purpose of the current document, a few Maven and Ant commands are shown:
 ### <a id="tech"></a> Technical specification
 
 
-The jprssaggregator plugin is classified as a *modification* because its
-installation overwrites the *LinkAttribute* manager bean.
+The jprssaggregator plugin is classified as a **modification** because its installation overwrites the *LinkAttribute* manager bean.
 
 ### <a id="packages"></a> Packages
 
