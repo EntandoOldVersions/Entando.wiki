@@ -137,7 +137,7 @@ These values can be changed to fit the reader's needs.
 
 Developers must install two additional plugins: 
 
-> installing plugins from the marketplace is the preferred method, however we include also the software sites _valid at the time of writing_ and the [related intructions](http://help.eclipse.org/juno/index.jsp?topic=//org.eclipse.platform.doc.user/tasks/tasks-127.htm):
+> installing plugins from the marketplace is the preferred method; an alternative is using software sites _valid at the time of writing_ and  [to follow the intructions](http://help.eclipse.org/juno/index.jsp?topic=//org.eclipse.platform.doc.user/tasks/tasks-127.htm):
 
 * **m2e** version >= 1.2.0 ([software site](http://download.eclipse.org/technology/m2e/releases/))
 * **m2e-wtp** >= 0.16.0 ([software site](http://download.eclipse.org/m2e-wtp/releases/juno/))
