@@ -139,9 +139,7 @@ container has been stopped.
 ## <a id="config"></a> Configuration
 
 
-To import RSS feeds from an external sources you have to configure (or
-use) a suitable content type. This content must have the following
-attributes:
+To import RSS feeds from an external sources you have to configure (or use) a suitable content type. This content must have the following attributes:
 
 -   a *Text* that holds the title of the feed
 
@@ -152,23 +150,18 @@ attributes:
 
 -   a *Monotext* attribute type to contain the ID of the source.
 
-The following images shows a content type suitable for use by the
-plugin:
+The following images shows a content type suitable for use by the plugin:
 
 [[img/plugin-rss-aggregator/Entando_RSS_Aggregator_plugin_html_6ebcc88b.png]]  
   
   
 
-As a side note, the role *jacm:title* attribute assigned to the *Title*
-attribute in the image above is *not* necessary for the plugin to work.
+As a side note, the role **jacm:title** attribute assigned to the *Title* attribute in the image above is *not* necessary for the plugin to work.
 
-Once we have created the new content type or found a suitable one, we
-proceed with creation of the first channel left menu → *Plugins* → *RSS
+Once we have created the new content type or found a suitable one, we proceed with creation of the first channel left menu → *Plugins* → *RSS
 Aggregator*
 
-The welcome interface shown has the administration icons on the top
-right: the first on the left is the add a new channel icon and next to
-it the channel list:
+The welcome interface shown has the administration icons on the top right: the first on the left is the add a new channel icon and next to it the channel list:
 
 [[img/plugin-rss-aggregator/Entando_RSS_Aggregator_plugin_html_m4f76bea4.png]]  
   
@@ -183,15 +176,11 @@ Click on the create new channel icon:
   
   
 
-This interface is pretty straightforward; the only note is for the
-*Content Type* select: it shows only all those content types suitable to
+This interface is pretty straightforward; the only note is for the **Content Type** select: it shows only all those content types suitable to
 be used by the RSS aggregator.
 
-  
-  
 
-In the *Categories Management* section you can optionally add the
-category whose retrieved contents will belong to
+In the **Categories Management** section you can optionally add the category whose retrieved contents will belong to 
 
 [[img/plugin-rss-aggregator/Entando_RSS_Aggregator_plugin_html_m7c287b81.png]]  
   
@@ -202,16 +191,8 @@ channel list interface:
 
 [[img/plugin-rss-aggregator/Entando_RSS_Aggregator_plugin_html_m70d8e231.png]]  
   
-  
 
-  
-  
-
-The list gives the overall status of the channel and offers the
-possibility to manage the channel: to edit the channel properties just
-click on the description or to the *Edit* link; the other immediate
-possibilities includes the synchronization and the removal of the
-channel itself.
+The list gives the overall status of the channel and offers the possibility to manage the channel: to edit the channel properties just click on the description or to the *Edit* link; the other immediate possibilities includes the synchronization and the removal of the channel itself.
 
 
 Upon completion of the channel creation process the aggregator starts
@@ -220,3 +201,4 @@ newly imported contents
 
 [[img/plugin-rss-aggregator/Entando_RSS_Aggregator_plugin_html_m147b86ae.png]]  
   
+[top](#toc)
