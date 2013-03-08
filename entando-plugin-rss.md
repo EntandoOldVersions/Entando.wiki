@@ -22,19 +22,19 @@
 ## <a id="intro"></a> Introduction
 
 
-The purpose of this document is to provide a complete description of the Entando **RSS** plugin whose code is **entando-plugin-jprss** (simply **jprss** throughout this guide) for the Entando platform.
+The purpose of this guide is to provide a complete description of the Entando **RSS** plugin whose code is **entando-plugin-jprss** (simply **jprss** throughout this guide) for the Entando platform.
 
 ### <a id="target"></a> Target Audience
 
 
-This document is intended for both administrators and developers who wish to explore the capabilities of the Entando Plugin RSS and are considering a possible integration into a running production environment or in a Development Environment.
+This guide is intended for both administrators and developers who wish to explore the capabilities of the Entando Plugin RSS and are considering a possible integration into a running production environment or in a Development Environment.
 
 ### <a id="prereq"></a> Prerequisites
 
 
-In order to take maximum advantage from the present document, it is necessary to have basic knowledge of the Java platform, the servlet engine Apache Tomcat, PostgreSQL (or MySQL) DBMS and the Entando platform.
+In order to take maximum advantage from the present guide, it is necessary to have basic knowledge of the Java platform, the servlet engine Apache Tomcat, PostgreSQL (or MySQL) DBMS and the Entando platform.
 
-Moreover, it's necessary to have read the [[Plugin Pattern]] document for the installation procedure and an explanation of the standard directory layout.
+Moreover, it's necessary to have read the [[Plugin Pattern]] for the installation procedure and an explanation of the standard directory layout.
 
 [top](#toc)
 
@@ -57,7 +57,7 @@ channels. This plugin offers:
 
 Though the plugin installation is not difficult at all, we are going to modify the system tables, so a backup of your database is highly recommended. Furthermore, you may be required to customize the scripts to your needs before installation.
 
-For the purpose of the current document, a few Maven and Ant commands are shown: your IDE has probably the ability to execute those command for you in background.
+For the purpose of the current guide, a few Maven and Ant commands are shown: your IDE has probably the ability to execute those command for you in background.
 
 ### <a id="tech"></a> Technical specification
 
@@ -67,9 +67,7 @@ jprss is a **pure** plugin, thus it neither affects the core of the system nor t
 ### <a id="packages"></a> Packages
 
 
-jprss directories are organized following the [Maven Standard Directory
-Layout](http://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html)
-as shown in the *Developers guide – Plugin document*.
+jprss directories are organized following the [Maven Standard Directory Layout](http://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html) as shown in the [[Plugin Pattern]].
 
 ### <a id="installdev"></a> Installation in a development environment
 
