@@ -1,4 +1,4 @@
-# <a id="top"></a> Before starting (a.k.a. Read Me First)
+# <a id="top"></a> Introduction
 
 Please consider all the material of this wiki as a work in progress: we are always tuning the documentation as soon as we receive feedback from users: we consider these pages as a starting point toward a better documentation (which makes Entando a _better_ platform)
 
