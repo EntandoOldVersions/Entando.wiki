@@ -57,7 +57,7 @@ configuration created by the administrator. Is it responsibility of the administ
 Portal visitors (or guests), without an associated Entando user, have the option to provide their email address through a registration form.
 The system sends an email containing a link to confirm the registration. Such users, being unable to select the categories will receive only public contents or, in other words, those contents associated to the free group: categories are not taken into account.
 
-Due to its nature, jpnewsletter requires as a prerequisite two plugins: [[User Profile | Entando plugin: User Profile]] and [[Email Sender | Entando plugin: Email Sender]]. This
+Due to its nature, jpnewsletter requires as a prerequisite two plugins: [[Manage User Profile | Entando plugin: Manage User Profile]] and [[Email Sender | Entando plugin: Email Sender]]. This
 information is relevant only for the installations in production environments: the administrator is required to *manually* provide the prerequisites. 
 For further details on those plugins consult the respective manuals.
 
