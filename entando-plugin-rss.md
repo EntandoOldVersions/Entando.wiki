@@ -41,19 +41,12 @@ Moreover, it's necessary to have read the [[Plugin Pattern]] for the installatio
 ## <a id="oview"></a> Overview
 
 
-The jprss plugin allows to serve the portal contents through RSS
-channels. This plugin offers:
+The jprss plugin allows to serve the portal contents through RSS channels. This plugin offers:
 
--   a backend interface used by the administrator to create and manage
-    the contents served through RSS channel. This interface adheres
-    strictly to the preexisting back-end graphics and settings.
+-   a backend interface used by the administrator to create and manage the contents served through RSS channel. This interface adheres strictly to the preexisting back-end graphics and settings.
 
--   the *RSS Channels* showlet for the front-end designed to serve the
-    list of the links of the active channels. The link to RSS contents
-    served in the Front-end always follows this pattern:
-    **[http://ipaddress:8080/myportal/do/jprss/Rss/Feed/show.action?id](http://ipaddress:8080/myportal/do/jprss/Rss/Feed/show.action?id)**
-    where *ipaddress* is the ip of the *myportal* portal and the *id* is
-    the ID of the served content.
+-   the *RSS Channels* showlet for the front-end designed to serve the list of the links of the active channels. The link to RSS contents served in the portal always follows this pattern:
+    **[http://ipaddress:8080/myportal/do/jprss/Rss/Feed/show.action?id](http://ipaddress:8080/myportal/do/jprss/Rss/Feed/show.action?id)** where *ipaddress* is the ip of the *myportal* portal and the *id* is the ID of the served content.
 
 Though the plugin installation is not difficult at all, we are going to modify the system tables, so a backup of your database is highly recommended. Furthermore, you may be required to customize the scripts to your needs before installation.
 
