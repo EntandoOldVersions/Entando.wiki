@@ -19,7 +19,7 @@ The [[introduction page | Introduction]] contains a description of each plugin w
 * [[LDAP | Entando plugin: LDAP Connector]]
 * [[Newsletter | Entando plugin: Newsletter]]
 * [[ RSS Aggregator | Entando plugin: RSS Aggregator]]
-* [[RSS | entando plugin rss]]
+* [[RSS | Entando plugin: RSS]]
 
 ## Some quick links and use cases:
 
