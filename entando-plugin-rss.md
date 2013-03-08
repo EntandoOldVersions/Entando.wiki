@@ -8,7 +8,7 @@
 - [Introduction](#intro)
 	- [Target Audience](#target)
 	- [Prerequisites](#prereq)
-- [Overview 5](#oview)
+- [Overview](#oview)
 	- [Technical specification](#tech)
 	- [Packages](#packages)
 	- [Installation in a development environment](#installdev)
