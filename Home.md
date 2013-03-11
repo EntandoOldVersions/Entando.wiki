@@ -20,7 +20,7 @@ The [[introduction page | Introduction]] contains a description of each plugin w
 * [[Newsletter | Entando plugin: Newsletter]]
 * [[ RSS Aggregator | Entando plugin: RSS Aggregator]]
 * [[RSS | Entando plugin: RSS]]
-* [[Manage User Profile | entando plugin manage user profile]]
+* [[Manage User Profile | Entando plugin: Manage User Profile]]
 
 ## Some quick links and use cases:
 
