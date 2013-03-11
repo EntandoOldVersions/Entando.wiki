@@ -114,7 +114,7 @@ and
 [entando-plugin-jpuserprofile-3.0.0-misc.zip](http://search.maven.org/remotecontent?filepath=org/entando/entando/plugins/entando-plugin-jpuserprofile/3.0.0/entando-plugin-jpuserprofile-3.0.0-misc.zip);
 we will refer to these files as WAR and ZIP package, respectively.
 
-Note: that the integration activity must be performed after the servlet
+> The integration activity must be performed after the servlet
 container has been stopped.
 
 -   copy the content of the directory `WEB-INF/lib` of the WAR package into `myportal/WEB-INF/lib/` within the server container.

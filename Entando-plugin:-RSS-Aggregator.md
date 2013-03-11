@@ -108,7 +108,7 @@ we will refer to these files as WAR and ZIP package, respectively.
 
 The WAR package might contain the dependencies of other plugins; when performing copy operations you may accidentally overwrite your previous customizations of the JSP files, so you are warmly recommended to create a backup of your installation.
 
-Note: that the integration activity must be performed after the servlet
+> The integration activity must be performed after the servlet
 container has been stopped.
 
 -   copy the content of the directory `WEB-INF/lib` of the WAR package
