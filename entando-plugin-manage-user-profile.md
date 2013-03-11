@@ -55,7 +55,7 @@ For the purpose of the current guide, a few Maven and Ant commands are shown: yo
 ### <a id="tech"></a> Technical specification
 
 
-User Profile plugin is a *Pure Plugin* because its installation neither modifies nor alters any system functionality.
+User Profile plugin is a **pure** plugin because its installation neither modifies nor alters any system functionality.
 
 ### <a id="packages"></a> Packages
 
