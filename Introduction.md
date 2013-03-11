@@ -25,7 +25,7 @@ In the **General Documents** section are listed the following documents, mini-ho
   - **[[Entando Rest API Engine|Entando REST API Engine]]**  
 This guide shows how to implement a REST based service
 
-In the **Community Plugins** section we are going to list the guides to the community plugins.
+In the **Community Plugins** section we are going to list the plugins made available for the community.
 - **[[Action Logger | Entando plugin: Action Logger]]** tracks all the operations performed in the administration area.
 - **[[Content Versioning | Entando plugin: Content Versioning]]** tracks the different versions of a content, allowing the restoration of a previous state.
 - **[[Email Sender | Entando plugin: Email Sender]]** allows system services to send notification by email
