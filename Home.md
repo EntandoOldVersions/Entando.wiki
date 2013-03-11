@@ -21,6 +21,7 @@ The [[introduction page | Introduction]] contains a description of each plugin w
 * [[ RSS Aggregator | Entando plugin: RSS Aggregator]]
 * [[RSS | Entando plugin: RSS]]
 * [[Manage User Profile | Entando plugin: Manage User Profile]]
+* [[User Registration | entando plugin user registration]]
 
 ## Some quick links and use cases:
 
