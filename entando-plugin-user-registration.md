@@ -47,7 +47,7 @@ Moreover, it's necessary to have read the [[Plugin Pattern]] and the documentati
 ## <a id="oview"></a> Overview
 
 
-The User Registration pluginlet users register themselves to the portal and later to sign in. This is accomplished with a number of showlets: **Login Form - With registration management**, **User Activation**, **User Reactivation**, **User Recover**, **User Registration**, **User Registration - With profile choice** and **User Suspension**. As for the administration area, you need to configure mail templates and a few other options that will be shown later.
+The User Registration plugin let users register themselves to the portal and later to sign in. This is accomplished with a number of showlets: **Login Form - With registration management**, **User Activation**, **User Reactivation**, **User Recover**, **User Registration**, **User Registration - With profile choice** and **User Suspension**. As for the administration area, you need to configure mail templates and a few other options that will be shown later.
 
 The registration procedure requires the insertion of fields name, surname, language and email. When user provides required data, he receives an email with a link with a ticket valid for account activation. By ticket we mean a special code -called *token*- provided in form of a HTTP link which lets users interact with the registration system for a fixed amount of time.
 
