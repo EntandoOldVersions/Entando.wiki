@@ -47,9 +47,9 @@ Moreover, it's necessary to have read the [[Plugin Pattern]] and the documentati
 ## <a id="oview"></a> Overview
 
 
-The User Registration plugin provides a set of showlets that allow the users of a portal to register themselves (and later to sign in) to the portal itself. This is accomplished with a number of showlets: **Login Form - With registration management**, **User Activation**, **User Reactivation**, **User Recover**, **User Registration**, *User Registration - With profile choice**, **User Suspension**. As for the administration area, you need to configure mail templates and a few other options that will be shown later.
+The User Registration plugin provides a set of showlets that allow the users of a portal to register themselves (and later to sign in) to the portal itself. This is accomplished with a number of showlets: **Login Form - With registration management**, **User Activation**, **User Reactivation**, **User Recover**, **User Registration**, **User Registration - With profile choice** and **User Suspension**. As for the administration area, you need to configure mail templates and a few other options that will be shown later.
 
-The registration procedure requires the insertion of fields name, surname, language and email. When user provides required data, he receives an email with a link with a ticket valid for account activation. By ticket we mean a special code -called *token*- provided in form of a HTTP link that lets the users to interact with the registration system for a fixed amount of time.
+The registration procedure requires the insertion of fields name, surname, language and email. When user provides required data, he receives an email with a link with a ticket valid for account activation. By ticket we mean a special code -called *token*- provided in form of a HTTP link which lets users interact with the registration system for a fixed amount of time.
 
 Clicking on the link provided the user accesses to a page to finalize the registration procedure. During this procedure the user have to set the password. Upon completion the user has an account to access reserved area on portal.
 
@@ -225,7 +225,7 @@ To conclude the configuration process you have to place the showlets, shown in t
 
 **User Activation**: this is where the user lands after having clicked on the verification token received in the mail.
 
-**User Registration**: let the user to start the registration process.
+**User Registration**: let the user start the registration process.
 
 **User Registration - with profile choice**: like the showlet above, with the difference that the user can choose his / her profile type among those made available.
 
