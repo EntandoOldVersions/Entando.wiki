@@ -3,7 +3,7 @@
 Welcome to the wiki of the [Entando Platform](http://www.entando.com/portal/). Newcomers might want to read a detailed [[introduction]] to the material here contained, in a more verbose fashion.
 
 
-## General Documentation
+## General documentation
 * [[Setup a Java development environment for the Entando Platform]]
 * [[The Entando Model]]
 * [[Build an Entando portal]]
