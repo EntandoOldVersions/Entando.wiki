@@ -1,4 +1,4 @@
-# <a id="top"></a> Introduction
+# <a id="intro"></a> Introduction
 
 Please consider all the material of this wiki as a work in progress: we are always tuning the documentation as soon as we receive feedback from users: we consider these pages as a starting point toward a better documentation (which makes Entando a _better_ platform)
 
@@ -36,6 +36,8 @@ In the **Community Plugins** section we are going to list the plugins made avail
 - **[[Manage User Profile | Entando plugin: Manage User Profile]]**  associates a customized profile to a standard Entando user
 - **[[User Registration | Entando plugin: User Registration]]** let users register themselves to the portal and later to sign in
 
+[top](#intro)
+
 In the **Some quick links and use cases** we propose several step-by-step guides which address some of the most common beginner questions. These documents assume that the developer already knows how to use Maven and have read the [general documentation](#gen_doc) above. The following documents are relevant to developers:
 
 - **[[How to start my own portal based on mavenized Entando]]**  
@@ -51,7 +53,7 @@ The title pretty says it all!
 - **[[Entando in production: how to prepare a server, how to deploy your Entando based application]]**  
 This step-by-step guide shows to system or network administrators how to setup a _basic_ server where to deploy your project.
 
-[top](#top)
+[top](#intro)
 
 ## I need help!
 
@@ -60,4 +62,4 @@ All our effort is aimed at building a community so we always try our hardest to 
 
 All the relevant questions in the Google Groups will be included in the FAQ section
 
-[Top](#top)
+[top](#intro)
