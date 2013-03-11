@@ -231,6 +231,8 @@ that can be used as filter:
 
 You may appreciate the fact that despite being not mandatory (have a look at the entity creation interface screenshot) both boolean1 and boolean2 are still used as filter.
 
+[top](#toc)
+
 ## <a id="show"></a> Showlets
 
 
