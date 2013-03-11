@@ -243,3 +243,4 @@ In the following picture we find the the showlets **Edit Current User Password**
   
 
 Note: you can achieve the same result publishing only the showlet **Edit current user**, if you don't need to separate the two showlets.
+[top](#toc)
