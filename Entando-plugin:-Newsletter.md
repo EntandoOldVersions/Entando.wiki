@@ -14,7 +14,7 @@
 	- [Packages](#packages)
 	- [Installation in a development environment](#installdev)
 	- [Installation in a production environment](#installprod)
-[Configuration](#config)
+- [Configuration](#config)
 	- [General configuratin page](#cfgpage)
 	- [Contents](#contents)
 	- [Delivery queue](#queue)
