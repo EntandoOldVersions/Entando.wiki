@@ -31,7 +31,7 @@ The purpose of this guide is to provide a complete description of the Entando **
 
 This guide is intended for both administrators and developers who wish to explore the capabilities of the Entando Plugin Manage User Profile and are considering a possible integration into a running production environment or in a Development Environment.
 
-### Prerequisites
+### <a id="prereq"></a> Prerequisites
 
 
 In order to take maximum advantage from the present guide, it is necessary to have basic knowledge of the Java platform, Java Servlet containers, PostgreSQL (or MySQL) DBMS and the Entando platform.
@@ -40,7 +40,7 @@ Moreover, it's necessary to have read the [[Plugin Pattern]] guide for the insta
 
 [top](#top)
 
-## <a id="prereq"></a> Overview
+## <a id="oview"></a> Overview
 
 
 The Manage User Profile plugin let you associate a profile to the Entando users. Such profiles are composed by a variety of attributes, that can be freely mixed to let a user to carry additional information.
@@ -52,7 +52,7 @@ Though the plugin installation is not difficult at all, we are going to modify t
 
 For the purpose of the current guide, a few Maven and Ant commands are shown: your IDE has probably the ability to execute those command for you in background.
 
-### <a id="oview"></a> Technical specification
+### <a id="tech"></a> Technical specification
 
 
 User Profile plugin is a *Pure Plugin* because its installation neither modifies nor alters any system functionality.
