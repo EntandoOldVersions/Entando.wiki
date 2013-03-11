@@ -214,7 +214,7 @@ Finally, from the administration area you are offered the possibility to search 
   
   
 
-As administrator you may edit all the profile listed in the result, clicking on the notepad icon; the magnifier icon is used to view (read only) the profile of the current user, in the column labeled **A**. Finally the sun in the column labeled *S* indicates whether the user is active or not.
+As administrator you may edit all the profile listed in the result, clicking on the notepad icon; the magnifier icon is used to view (read only) the profile of the current user, in the column labeled **A**. Finally the presence of a shining sun in the column labeled **S** indicates whether the user is active or not.
 
 To refine the search you might want to set a filter for a specific profile: this is done by choosing a *Profile* *Type* from the select and confirming with the **Set** button.
 
