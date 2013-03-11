@@ -233,7 +233,7 @@ To conclude the configuration process you have to place the showlets, shown in t
 
 **User Recover**: let the user retrieve access credentials by providing the correct username or email address.
 
-**User reactivation*: this is where the user lands after having clicked on the verification token received by mail.
+**User reactivation**: this is where the user lands after having clicked on the verification token received by mail.
 
   
 
