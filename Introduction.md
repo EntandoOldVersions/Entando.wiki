@@ -34,6 +34,7 @@ In the **Community Plugins** section we are going to list the plugins made avail
 - **[[ RSS Aggregator | Entando plugin: RSS Aggregator]]** converts the feeds of a given URL into portal contents
 - **[[RSS | Entando plugin: RSS]]** allows to serve the portal contents through RSS channels
 - **[[Manage User Profile | Entando plugin: Manage User Profile]]**  associates a customized profile to a standard Entando user
+- **[[User Registration | entando plugin user registration]]** let users register themselves to the portal and later to sign in.
 
 In the **Some quick links and use cases** we propose several step-by-step guides which address some of the most common beginner questions. These documents assume that the developer already knows how to use Maven and have read the [general documentation](#gen_doc) above. The following documents are relevant to developers:
 
