@@ -15,7 +15,7 @@
 	- [Installation in a development environment](#installdev)
 	- [Installation in a production environment](#installprod)
 - [Configuration](#config)
-	- [General configuratin page](#cfgpage)
+	- [General configuration page](#cfgpage)
 	- [Contents](#contents)
 	- [Delivery queue](#queue)
 	- [Guest subscribers](#guest)
