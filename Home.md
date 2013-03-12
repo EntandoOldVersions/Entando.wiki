@@ -22,6 +22,7 @@ The [[introduction page | Introduction]] contains a description of each plugin w
 * [[RSS | Entando plugin: RSS]]
 * [[Manage User Profile | Entando plugin: Manage User Profile]]
 * [[User Registration | Entando plugin: User Registration]]
+* [[Web Dynamic Forms | Entando plugin Web Dynamic Forms]]
 
 ## Some quick links and use cases:
 
