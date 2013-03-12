@@ -290,7 +290,7 @@ As you can see from the image above you may define three kind of recipient: only
 ### <a id="messlist"></a> Messages List
 
 
-In this management interface we have the list of the forms/messages submitted by the visitors of the portal; you may **Search by Type** and, in the **Base Search** section, a submission period (**From**, **To**) and the **Status** ( **Answered** / **Not Answered** or both) can be imposed as well.
+In this management interface we have the list of the forms/messages submitted by the visitors of the portal; you may **Search by Type** and, in the **Base Search** section, a submission period ( **From**, **To**) and the **Status** ( **Answered** / **Not Answered** or both) can be imposed as well.
 
 [[img/plugin-web-dynamic-forms/Entando_Web_Dynamic_Form_plugin_html_m7a3fca0.png]]  
   
