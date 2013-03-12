@@ -1,6 +1,3 @@
-[[img/plugin-web-dynamic-forms/Entando_Web_Dynamic_Form_plugin_html_4ff9d7b2.png]]  
-  
-
 # Entando plugin Web Dynamic Forms
 
 ***Installation and configuration of entando-plugin-jpwebdynamicform***
@@ -404,4 +401,4 @@ new form.
   
 
   
-[top]
+[top](#toc)
