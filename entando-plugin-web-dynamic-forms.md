@@ -53,8 +53,7 @@ The administrator might choose to write back to the user by email or to use the 
 
 The plugin provides a interface in the portal through which the visitors submit a form to the administrator: this interface is capable of delivering dynamic forms, customizable at will thanks to the Entando entity engine.
 
-Administrators have a number of configuration decisions to take through
-the management interface in the backend:
+Administrators have a number of configuration decisions to take through the management interface in the backend:
 
 - create the proper entity types for the forms
 
@@ -207,7 +206,7 @@ Consistently with the others entity engines of the system, the administrator can
 
 The column labeled with an asterisk shows whether the attribute is mandatory; the next column, labeled **F** indicates if the corresponding attribute can be used as filter in list. The sun and the moon icon shows whether the option is enabled or not, respectively.
 
-### <a id="config"></a> Configuration
+### <a id="config2"></a> Configuration
 
 
 Accessed through the Configuration menu, this management page enables the administrator to configure the different Dynamic Forms; entering the configuration page you are first asked to select the entity to be modified
