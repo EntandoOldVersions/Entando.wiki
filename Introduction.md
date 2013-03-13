@@ -38,6 +38,34 @@ In the **Community Plugins** section we are going to list the plugins made avail
 - **[[User Registration | Entando plugin: User Registration]]** let users register themselves to the portal and later to sign in
 - **[[Web Dynamic Forms | Entando plugin: Web Dynamic Forms]]** allows administrators create dynamic forms in the portal
 
+>The following community plugin haven't been translated yet
+
+- jpcalendar
+- jpcontentfeedback
+- jpcontentworkflow
+- jpfastcontentedit
+- jpmyportal
+- jpmyportalplus
+- jpsharewith
+- jpshowletreplicator
+- jpsurvey
+- jpcontentnotifier
+- jpaddressbook
+- jpavatar
+- jpcasclient
+- jpcmstagcloud
+- jpcontentrefs
+- jpfacetnav
+- jpgeoref
+- jpimagemap
+- jpmassiveresourceloader
+- jpphotogallery
+- jpremoteresourceloader
+- jpstats
+- jptokenapi
+- jpwebmail
+- jpwtt
+
 [top](#intro)
 
 In the **Some quick links and use cases** we propose several step-by-step guides which address some of the most common beginner questions. These documents assume that the developer already knows how to use Maven and have read the [general documentation](#gen_doc) above. The following documents are relevant to developers:
