@@ -40,31 +40,31 @@ In the **Community Plugins** section we are going to list the plugins made avail
 
 >The guides of the following plugins have not been yet translated.
 
-- jpcalendar
-- jpcontentfeedback
-- jpcontentworkflow
-- jpfastcontentedit
-- jpmyportal
-- jpmyportalplus
-- jpsharewith
-- jpshowletreplicator
-- jpsurvey
-- jpcontentnotifier
-- jpaddressbook
-- jpavatar
-- jpcasclient
-- jpcmstagcloud
-- jpcontentrefs
-- jpfacetnav
-- jpgeoref
-- jpimagemap
-- jpmassiveresourceloader
-- jpphotogallery
-- jpremoteresourceloader
-- jpstats
-- jptokenapi
-- jpwebmail
-- jpwtt
+- **jpcalendar adds** a calendar with the events of the day
+- **jpcontentfeedback** let users rate and comment portal contents
+- **jpcontentworkflow** let administrators to create a  precise process to follow in order to write and approve a new content
+- **jpfastcontentedit** allows administrator to edit contents directly from the portal pages
+- **jpmyportal** makes the showlets swappable in the portal pages
+- **jpmyportalplus** let users arrange the widgets in a page with the drag and drop
+- **jpsharewith** let visitors to share prtal contents
+- **jpshowletreplicator** echoes the showlet contained in a given frame of a page in another page of the portal
+- **jpsurvey** lets administrator create polls for the portal visitors
+- **jpcontentnotifier** warns by mail whenever a content is published, unpublished or changed during the publication in the portal
+- **jpaddressbook** let users organize their own addressbook or administrators to add a
+- **jpavatar** let users associate an avatar taken from [Gravatar](https://en.gravatar.com/) to their portal account
+- **jpcasclient** enables the Entando installation to connect to foreign server which support CAS single sign on
+- **jpcmstagcloud** adds a tag-cloud in the portal containing the categories of the most-viewed contents
+- **jpcontentrefs**
+- **jpfacetnav** enables users to surf portal contents by categories
+- **jpgeoref** adds geographic reference to portal contents
+- **jpimagemap** 
+- **jpmassiveresourceloader**
+- **jpphotogallery** adds a photogallery to your portal
+- **jpremoteresourceloader**
+- **jpstats** elaborates the figures relative to portal pages and published contents
+- **jptokenapi**
+- **jpwebmail** adds webmail functionality to the portal
+- **jpwtt** adds a support service functionality, based on tickets opened by portal visitors.
 
 [top](#intro)
 
