@@ -24,6 +24,10 @@ The [[introduction page | Introduction]] contains a description of each plugin w
 * [[User Registration | Entando plugin: User Registration]]
 * [[Web Dynamic Forms | Entando plugin: Web Dynamic Forms]]
 
+>The guides of the following plugins have not been yet translated.
+
+
+
 ## Some quick links and use cases:
 
 * [[How to start my own portal based on _mavenized_ Entando | How to start my own portal based on mavenized Entando]]
