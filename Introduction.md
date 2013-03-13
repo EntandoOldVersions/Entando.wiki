@@ -46,7 +46,7 @@ In the **Community Plugins** section we are going to list the plugins made avail
 - **jpfastcontentedit** allows administrator to edit contents directly from the portal pages
 - **jpmyportal** makes the showlets swappable in the portal pages
 - **jpmyportalplus** let users arrange the widgets in a page with the drag and drop
-- **jpsharewith** let visitors to share prtal contents
+- **jpsharewith** let visitors to share portal contents
 - **jpshowletreplicator** echoes the showlet contained in a given frame of a page in another page of the portal
 - **jpsurvey** lets administrator create polls for the portal visitors
 - **jpcontentnotifier** warns by mail whenever a content is published, unpublished or changed during the publication in the portal
@@ -59,7 +59,7 @@ In the **Community Plugins** section we are going to list the plugins made avail
 - **jpgeoref** adds geographic reference to portal contents
 - **jpimagemap** 
 - **jpmassiveresourceloader**
-- **jpphotogallery** adds a photogallery to your portal
+- **jpphotogallery** adds a photogallery to the portal
 - **jpremoteresourceloader**
 - **jpstats** elaborates the figures relative to portal pages and published contents
 - **jptokenapi**
