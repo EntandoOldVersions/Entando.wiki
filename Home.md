@@ -26,6 +26,31 @@ The [[introduction page | Introduction]] contains a description of each plugin w
 
 >The guides of the following plugins have not been yet translated.
 
+- jpcalendar
+- jpcontentfeedback
+- jpcontentworkflow
+- jpfastcontentedit
+- jpmyportal
+- jpmyportalplus
+- jpsharewith
+- jpshowletreplicator
+- jpsurvey
+- jpcontentnotifier
+- jpaddressbook
+- jpavatar
+- jpcasclient
+- jpcmstagcloud
+- jpcontentrefs
+- jpfacetnav
+- jpgeoref
+- jpimagemap
+- jpmassiveresourceloader
+- jpphotogallery
+- jpremoteresourceloader
+- jpstats
+- jptokenapi
+- jpwebmail
+- jpwtt
 
 
 ## Some quick links and use cases:
