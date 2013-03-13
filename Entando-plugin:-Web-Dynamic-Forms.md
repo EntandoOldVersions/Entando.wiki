@@ -140,7 +140,7 @@ The WAR package might contain the dependencies of other plugins; when performing
 > The integration activity must be performed after the servlet
 container has been stopped.
 
--   Install the *jpmail* plugin in the production environment (consult the relative documentation for the correct procedure to follow), if it is not already present
+-   Install the entando-plugin-jpmail plugin in the production environment (consult the [[relative documentation |  Entando plugin: Email Sender]] for the correct procedure to follow), if it is not already present
 
 -   copy the content of `WEB-INF/lib` directory of the WAR package, to 
     `myportal/WEB-INF/lib/` directory
