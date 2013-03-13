@@ -295,7 +295,7 @@ Please note how:
 
 -   the three columns, defined by \<div\> tags, have 4, 5 and 3 boxes each, respectively.
 
--   Finally, a \<div\> tag is used for the Footer , which contains the last Frame (number 14.)
+-   finally, a \<div\> tag is used for the Footer , which contains the last Frame (number 14.)
 
 
 ### <a id="inter"></a> Internal page
