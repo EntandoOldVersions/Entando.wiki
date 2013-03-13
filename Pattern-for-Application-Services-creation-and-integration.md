@@ -1,7 +1,7 @@
 # Pattern for application services creation and integration
 
 
-***Provide Entando with new application services***
+***How to add application services to the Entando platform***
 
 
 <a id="top"></a> **Table of Contents**
