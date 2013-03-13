@@ -46,7 +46,7 @@ Moreover, it's necessary to have read the [[Plugin Pattern]] guide for the insta
 The Manage User Profile plugin let you associate a profile to the Entando users. Such profiles are composed by a variety of attributes, that can be freely mixed to let a user to carry additional information.
 This plugin was designed with the goal of the simplicity and flexibility in mind: profile can be associated to *any* Entando user, whatever its source is (local DB, LDAP directory etc ).
 
-This plugin adds three showlets in the system: *Edit Current user*, *Edit Current User Password*, *Edit Current User Profile*. Through these a visiting user of the portal can manage his/her profile as well as changing the password.
+This plugin adds three showlets in the system: **Edit Current user**, **Edit Current User Password**, *Edit Current User Profile**. Through these a visiting user of the portal can manage his/her profile as well as changing the password.
 
 Though the plugin installation is not difficult at all, we are going to modify the system tables, so a backup of your database is highly recommended. Furthermore, you may be required to customize the scripts to your needs before installation.
 
