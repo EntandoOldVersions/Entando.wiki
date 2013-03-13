@@ -36,7 +36,7 @@ In the **Community Plugins** section we are going to list the plugins made avail
 - **[[RSS | Entando plugin: RSS]]** allows to serve the portal contents through RSS channels
 - **[[Manage User Profile | Entando plugin: Manage User Profile]]**  associates a customized profile to a standard Entando user
 - **[[User Registration | Entando plugin: User Registration]]** let users register themselves to the portal and later to sign in
-- **[[Web Dynamic Forms | Entando plugin Web Dynamic Forms]]** allows administrators to create dynamic formin the portal
+- **[[Web Dynamic Forms | Entando plugin Web Dynamic Forms]]** allows administrators to create dynamic forms in the portal
 
 [top](#intro)
 
