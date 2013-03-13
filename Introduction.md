@@ -38,7 +38,7 @@ In the **Community Plugins** section we are going to list the plugins made avail
 - **[[User Registration | Entando plugin: User Registration]]** let users register themselves to the portal and later to sign in
 - **[[Web Dynamic Forms | Entando plugin: Web Dynamic Forms]]** allows administrators create dynamic forms in the portal
 
->The following community plugin haven't been translated yet
+>The guides of the following plugins have not been yet translated.
 
 - jpcalendar
 - jpcontentfeedback
