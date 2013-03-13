@@ -140,7 +140,7 @@ The WAR package might contain the dependencies of other plugins; when performing
 
 > The integration activity must be performed after the servlet container has been stopped.
 
--   install the plugins *jpmail* and *jpuserprofile* in the production environment (consult the relative documentation for the correct procedure to follow), if they are not already present.
+-   install the plugins [[Email Sender | Entando plugin: Email Sender]] and [[Manage User Profile | Entando plugin: Manage User Profile]] in the production environment (consult the relative documentation for the correct procedure to follow), if they are not already present.
 
 -   copy the content of `WEB-INF/lib` directory of the WAR package, to
     `myportal/WEB-INF/lib/` directory.
