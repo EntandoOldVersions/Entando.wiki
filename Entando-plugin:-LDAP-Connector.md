@@ -36,7 +36,7 @@ Moreover, it's necessary to have read the [[Plugin Pattern]] for the installatio
 
 ## <a id="oview"></a> Overview
 
-The plugin lets the the user manager to authenticate users from LDAP server and increase the base of system users. These remote users are handled in the same way local users are; moreover, the plugin may leave the authentication process to the LDAP server without altering the way authorizations are handled: both local and remote users are managed through the standard users management interface.
+The plugin lets Entando to authenticate users from LDAP server and increase the base of system users. These remote users are handled in the same way local users are; moreover, the plugin may leave the authentication process to the LDAP server without altering the way authorizations are handled: both local and remote users are managed through the standard users management interface.
 
 For the purpose of the current guide, a few Maven commands are shown: your IDE has probably the ability to execute those command for you in background.
 
