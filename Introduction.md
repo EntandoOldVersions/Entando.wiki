@@ -44,12 +44,10 @@ In the **Community Plugins** section we are going to list the plugins made avail
 - **Content Feedback** let users rate and comment portal contents
 - **Content Workflow** let administrators create a  precise process to follow in order to write and approve a new content
 - **Fast Content Edit** allows administrator edit contents directly from the portal pages
-- **My Portal** makes the showlets swappable in the portal pages
 - **My Portal Plus** let users arrange the widgets in a page with the drag and drop
 - **Share With** let visitors share portal contents in their preferred social network
 - **Showlet Replicator** echoes the showlet contained in a given frame of a page in another page of the portal
 - **Survey - Questionnaire** lets administrator create polls for the portal visitors
-- **Content Notifier** warns by mail the designated users whenever a content is published, unpublished or changed during the publication in the portal
 - **Address Book** creates an address book using [[user profiles | Entando plugin: Manage User Profile]] (or let users manage their own private address book)
 - **Avatar** let users associate an avatar taken from [Gravatar](https://en.gravatar.com/) to their portal account
 - **Cas Client** enables the Entando platform services to connect to external servers which require CAS single sign on
@@ -58,13 +56,11 @@ In the **Community Plugins** section we are going to list the plugins made avail
 - **Faceted Navigation** enables faceted navigation of the portal contents organized by categories
 - **GeoReferenced contents** adds geographic reference to portal contents
 - **Image Map** adds a new attribute to the CMS which allows editors add images with clickable regions in contents
-- **Massive Resource Loader** allows administrators to load a huge amount of resources into Entando from the filesystem
 - **Photo gallery** adds a photogallery to the portal
-- **Remote Resource Loader** allows administrators to load resources in Entando directly from an URL address
 - **Statistics** elaborates the statistical figures relative to portal pages and published contents
 - **Token API** let users access Entando platform REST APIs through a security token
 - **Web Mail** adds webmail functionality to the portal
-- **Web Mail** adds  support service functionality to the portal, based on tickets opened by users
+
 
 [top](#intro)
 
