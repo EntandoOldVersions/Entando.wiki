@@ -42,10 +42,10 @@ In the **Community Plugins** section we are going to list the plugins made avail
 
 - **jpcalendar adds** a calendar with the events of the day
 - **jpcontentfeedback** let users rate and comment portal contents
-- **jpcontentworkflow** let administrators to create a  precise process to follow in order to write and approve a new content
+- **jpcontentworkflow** let administrators create a  precise process to follow in order to write and approve a new content
 - **jpfastcontentedit** allows administrator to edit contents directly from the portal pages
 - **jpmyportal** makes the showlets swappable in the portal pages
-- **jpmyportalplus** let users arrange the widgets in a page using drag and drop
+- **jpmyportalplus** let users arrange the widgets in a page with the drag and drop
 - **jpsharewith** let visitors to share portal contents
 - **jpshowletreplicator** echoes the showlet contained in a given frame of a page in another page of the portal
 - **jpsurvey** lets administrator create polls for the portal visitors
