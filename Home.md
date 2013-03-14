@@ -26,14 +26,14 @@ The [[introduction page | Introduction]] contains a description of each plugin w
 
 >The guides of the following plugins have not been yet translated.
 
-- jpcalendar
-- jpcontentfeedback
-- jpcontentworkflow
-- jpfastcontentedit
-- jpmyportal
-- jpmyportalplus
-- jpsharewith
-- jpshowletreplicator
+- **Calendar**
+- **Content Feedback**
+- **Content Workflow**
+- **Fast Content Edit**
+- **My Portal**
+- **My Portal Plus**
+- **Share With**
+- **Showlet Replicator**
 - jpsurvey
 - jpcontentnotifier
 - jpaddressbook
