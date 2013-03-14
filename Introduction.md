@@ -50,21 +50,21 @@ In the **Community Plugins** section we are going to list the plugins made avail
 - **jpshowletreplicator** echoes the showlet contained in a given frame of a page in another page of the portal
 - **jpsurvey** lets administrator create polls for the portal visitors
 - **jpcontentnotifier** warns by mail whenever a content is published, unpublished or changed during the publication in the portal
-- **jpaddressbook** creates an address book using user profiles (or let users manage their own private address book)
+- **jpaddressbook** creates an address book using [[user profiles | Entando plugin: Manage User Profile]] (or let users manage their own private address book)
 - **jpavatar** let users associate an avatar taken from [Gravatar](https://en.gravatar.com/) to their portal account
 - **jpcasclient** enables the Entando platform services to connect to external servers which require CAS single sign on
 - **jpcmstagcloud** adds a tag-cloud in the portal which contains the categories of the most-viewed contents
-- **jpcontentrefs** establishes a relation between categories of contents and their content types
-- **jpfacetnav** enables faceted navigation of contents organized by categories
+- **jpcontentrefs** establishes a relation between categories of a content and its content types
+- **jpfacetnav** enables faceted navigation of the portal contents organized by categories
 - **jpgeoref** adds geographic reference to portal contents
-- **jpimagemap** adds a new attribute to the CMS which allows images with cllickable regions in contents
+- **jpimagemap** adds a new attribute to the CMS which allows editors add images with clickable regions in contents
 - **jpmassiveresourceloader** allows administrators to load a huge amount of resources into Entando from the filesystem
 - **jpphotogallery** adds a photogallery to the portal
-- **jpremoteresourceloader** allows administrator to load resources in Entando directly given an URL address
-- **jpstats** elaborates the figures relative to portal pages and published contents
+- **jpremoteresourceloader** allows administrators to load resources in Entando directly from an URL address
+- **jpstats** elaborates the statistical figures relative to portal pages and published contents
 - **jptokenapi** let users access Entando platform REST APIs through a security token
 - **jpwebmail** adds webmail functionality to the portal
-- **jpwtt** adds a support service functionality, based on tickets opened by portal visitors.
+- **jpwtt** adds  support service functionality to the portal, based on tickets opened by users
 
 [top](#intro)
 
