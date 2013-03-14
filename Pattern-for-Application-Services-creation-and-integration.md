@@ -1,7 +1,7 @@
 # Pattern for application services creation and integration
 
 
-***Provide Entando with new application services***
+***How to add application services to the Entando platform***
 
 
 <a id="top"></a> **Table of Contents**
@@ -128,11 +128,11 @@ removal, displaying and so on is handled by the PageManager.
 Before moving on is important to describe the tree layers that compose
 architectural model of Entando:
 
--   **Data Access Layer**: It is composed by all the elements which superintend the Persistence Layer. The main component are the DAO classes (Data Access Object) which are the only linking element between the framework and the data sources (Database, Filesystem, LDAP service directory etc.)
+-   **Data Access Layer**: It is composed by all the elements which superintend the Persistence Layer. The main component are the DAO classes (Data Access Object) which are the only linking element between the platform and the data sources (Database, Filesystem, LDAP service directory etc.)
 
 -   **Business Layer**: This is the core of the system. Here the concept of Entando service as manager of every macro functionality, takes place. This layer is built upon the Spring Framework, whose listener, during the system start-up, initializes all the services and injects them in the web application context as beans. The Business Layer utilizes the Data Access layer to get the data needed, gives to the higher layer (the Presentation layer) the elements to display and supports it in the execution of actions.
 
--   **Presentation Layer**: the aim of this layer is to build the graphic interfaces which represent the mean through which the users interact with the system. This layer gives a pure View layer (that is, a JSP without any business logic) and a "slim" controller (which checks the consistency of the data submitted and serves the data produced); both of them provide support to the layer below, the Business Layer. In the Entando framework this layer is divided in two parts:
+-   **Presentation Layer**: the aim of this layer is to build the graphic interfaces which represent the mean through which the users interact with the system. This layer gives a pure View layer (that is, a JSP without any business logic) and a "slim" controller (which checks the consistency of the data submitted and serves the data produced); both of them provide support to the layer below, the Business Layer. In the Entando platform this layer is divided in two parts:
   1.  the Portal View, referred to as Front-end
   2.  the Administration View referred to as Back-end  
   _These views, which differs by functionality and architecture, are
@@ -198,7 +198,7 @@ the Administration Area).
 ## <a id="create"></a> How to create an Entando service
 
 The following paragraphs explains in detail how to create a new service
-in the Entando 3.0 framework.
+in the Entando 3.0 platform.
 
 The main objective of the present document is to allow the
 Entando-Developers a fast development of new services to *integrate*
@@ -591,31 +591,19 @@ the following example:
 ```
 
 
-The xml file containing the definitions of the various actions of the
-project must be declared in the parameter `Struts2Config` within the
-`main/webapp/WEB-INF/web.xml` file.  
+The xml file containing the definitions of the various actions of the project must be declared in the parameter `Struts2Config` within the `main/webapp/WEB-INF/web.xml` file.  
 As always the definition must be inserted in the last position.
 
 ### <a id="local"></a>  Internationalization and localization
 
-The property files reside in the same directory of the newly created
-Action classes and provide support for the Internationalization
-(i18n).  
-The Properties file must follow strictly the rules as specified in
-documentation released in the Struts2 framework website.
+The property files reside in the same directory of the newly created Action classes and provide support for the Internationalization (i18n).  
+The Properties file must follow strictly the rules as specified in documentation released in the Struts2 framework website.
 
-In the properties files must be inserted not only the static labels of
-the JSP files of the user interfaces, but all the labels correlated to
-the validation support. These labels must be provided for all the
-languages supported: e.g. for English and Italian languages you must
-provide the files `package_it.properties` and `package_en.properties`.
+In the properties files must be inserted not only the static labels of the JSP files of the user interfaces, but all the labels correlated to the validation support. These labels must be provided for all the languages supported: e.g. for English and Italian languages you must provide the files `package_it.properties` and `package_en.properties`.
 
-As for the ID of the service beans, the keys of the labels must not
-match any of the common resources keys contained in the files
-`global-messages_en.properties` and `global-messages_it.properties`.
+As for the ID of the service beans, the keys of the labels must not match any of the common resources keys contained in the files `global-messages_en.properties` and `global-messages_it.properties`.
 
-To avoid problems, you are encouraged to subdivide the labels in the
-following groups:
+To avoid problems, you are encouraged to subdivide the labels in the following groups:
 
 -   on menu basis
 
@@ -636,9 +624,9 @@ created actions you have to:
 The methods `getSpringConfigFilePaths` and, optionally, `closeDataSources` must be extended as well.  
 The former provide the path for the configuration files of the new service needed by Spring, the latter handles the database connection closure of the new datasources.
 
--   Create a java class `<PROJECT_NAME>ApsAdminTestCase` in `.../src/test/java/org/entando/entando/<PROJECT_NAME>/apsadmin` which extends the class `com.agiletec.apsadmin.ApsAdminBaseTestCase`, then override the method `getConfigUtils` (so that it returns an instance of the class previously created) and the `setInitParameters` (so to load the definitions stored in the various Struts XML files needed to test your actions.)
+-   create a java class `<PROJECT_NAME>ApsAdminTestCase` in `.../src/test/java/org/entando/entando/<PROJECT_NAME>/apsadmin` which extends the class `com.agiletec.apsadmin.ApsAdminBaseTestCase`, then override the method `getConfigUtils` (so that it returns an instance of the class previously created) and the `setInitParameters` (so to load the definitions stored in the various Struts XML files needed to test your actions.)
 
--   Create the Action classes named `Test<NAME_OF_THE_HANDLED_OBJECT>Action` which extends the class of the previous step.  
+-   create the Action classes named `Test<NAME_OF_THE_HANDLED_OBJECT>Action` which extends the class of the previous step.  
 Here you will place and organize your unit test having care to always restore the database(if any) at the end of each test.
 
 ### <a id="jsp"></a> Creation of the JSP for the Administration area

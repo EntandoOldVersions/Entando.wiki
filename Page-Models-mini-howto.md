@@ -41,7 +41,7 @@ In order to take the maximum advantage of the present document, it is necessary 
 ## <a id="page_model"></a> What is a Page Model?
 
 
-A Page Model is a summary of the characteristics of a Page: every page in the Entando framework has a model associated with it which lets administrators to configure the properties of the page and to deploy
+A Page Model is a summary of the characteristics of a Page: every page in the Entando platform has a model associated with it which lets administrators to configure the properties of the page and to deploy
 Showlets into it.
 
 Pages have two souls: the **XML** and the **Markup**. The XML configuration specifies the positions – or **frames** – where Showlets can be placed, while the Markup defines the graphical aspect.
@@ -295,7 +295,7 @@ Please note how:
 
 -   the three columns, defined by \<div\> tags, have 4, 5 and 3 boxes each, respectively.
 
--   Finally, a \<div\> tag is used for the Footer , which contains the last Frame (number 14.)
+-   finally, a \<div\> tag is used for the Footer , which contains the last Frame (number 14.)
 
 
 ### <a id="inter"></a> Internal page

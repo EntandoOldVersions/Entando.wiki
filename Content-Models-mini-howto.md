@@ -26,7 +26,7 @@
 ## <a id="target"></a> Target Audience
 
 
-This document is for designers who are preparing to develop a new portal using the Entando framework. So the recipients are experts in graphical interfaces for Web and Java developers.
+This document is for designers who are preparing to develop a new portal using the Entando platform. So the recipients are experts in graphical interfaces for Web and Java developers.
 
 ### <a id="prereq"></a> Prerequisites
 

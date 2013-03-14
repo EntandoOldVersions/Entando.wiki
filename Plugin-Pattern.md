@@ -54,7 +54,7 @@ This document assumes that reader has a a grasp on the document [[Pattern for ap
 
 ## <a id="intro"></a> Introduction
 
-A plugin is a *module* which can add new features to the Entando framework or modify existing ones; they are best viewed as service, thus the principles guiding the process of writing a plugin are basically the same guiding the development of a new service, but with precise naming and path constraints.
+A plugin is a *module* which can add new features to the Entando platform or modify existing ones; they are best viewed as service, thus the principles guiding the process of writing a plugin are basically the same guiding the development of a new service, but with precise naming and path constraints.
 
 Plugins come in two flavors:
 
@@ -378,7 +378,7 @@ For example **jpmyspecialthingy** is the code (or ID), “**My special
 thingy**” is the name.
 
 The Java classes of the Plugin must be written following the coding
-standard of Entando 3.0 framework. They must be gathered under the
+standard of Entando 3.0 platform. They must be gathered under the
 package **\<R\_DOMAIN\>.plugins.\<PLUGIN\_ID\>** where \<R\_DOMAIN\> is
 the reversal of the domain name of the developer (company, association,
 web site, person...) of the Plugin.

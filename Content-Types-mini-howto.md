@@ -25,7 +25,7 @@ The purpose of this howto is to provide a description of Content Types, how they
 
 ### <a id="target"></a> Target Audience
 
-This document is for those who are preparing to develop a new portal using the Entando framework. So the recipients are experts in graphical interfaces for Web and Java developers.
+This document is for those who are preparing to develop a new portal using the Entando platform. So the recipients are experts in graphical interfaces for Web and Java developers.
 
 ### <a id="prereq"></a> Prerequisites
 
