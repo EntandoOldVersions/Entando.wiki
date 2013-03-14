@@ -18,7 +18,7 @@ In the **General documentation** section are listed the following guides:
   - **[[The Entando model]]**  
     This is an overall view of the model of the platform. Users, Groups, Contents etc. are introduced from an high level perspective, without going too deep in the subject.
   - [[Build an Entando portal]]  
-  The material contained in this page resume some of the concepts already seen in the Entando Model, to deepen subjects such as Pages, Contents and Showlets; the aim is to provide quick information to build a portal.
+  The material contained in this page resumes some of the concepts already seen in the Entando Model, to deepen subjects such as Pages, Contents and Showlets; the aim is to provide quick information to build a portal.
   - **[[Pattern for application services creation and integration]]**  
   This developers-oriented document shows the way and the conventions adopted to create Application Services in the Entando core.
   - **[[Plugin Pattern]]**  
