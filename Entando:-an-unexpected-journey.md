@@ -454,7 +454,7 @@ I release thee, go!
 
 And boast a little.
 
-![Bart like a boss](bart.gif)
+![Bart like a boss](img/entando-an-unexpected-journey/bart.gif)
 
 You deserve it.
 
