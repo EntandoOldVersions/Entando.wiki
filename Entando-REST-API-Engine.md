@@ -77,7 +77,7 @@ PortalExample.
 
 ## <a id="definition"></a> Resource definition
 
-The file *apiMethids.xml* must obey the schema defined in the file
+The file *apiMethods.xml* must respect the schema defined in the file
 - [apiMethodsDef-3.0.xsd](https://github.com/entando/entando-core-engine/blob/master/src/main/java/org/entando/entando/aps/system/services/api/apiMethodsDef-3.0.xsd)
 
 Each definition of a REST resource may present the following elements:
