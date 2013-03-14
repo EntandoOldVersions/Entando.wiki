@@ -40,14 +40,14 @@ In the **Community Plugins** section we are going to list the plugins made avail
 
 >The guides of the following plugins have not been yet translated.
 
-- **jpcalendar adds** a calendar with the events of the day
-- **jpcontentfeedback** let users rate and comment portal contents
-- **jpcontentworkflow** let administrators create a  precise process to follow in order to write and approve a new content
-- **jpfastcontentedit** allows administrator edit contents directly from the portal pages
-- **jpmyportal** makes the showlets swappable in the portal pages
-- **jpmyportalplus** let users arrange the widgets in a page with the drag and drop
-- **jpsharewith** let visitors share portal contents in their preferred social network
-- **jpshowletreplicator** echoes the showlet contained in a given frame of a page in another page of the portal
+- **Calendar** adds a calendar with the events of the day
+- **Content Feedback** let users rate and comment portal contents
+- **Content Workflow** let administrators create a  precise process to follow in order to write and approve a new content
+- **Fast Content Edit** allows administrator edit contents directly from the portal pages
+- **My Portal** makes the showlets swappable in the portal pages
+- **My Portal Plus** let users arrange the widgets in a page with the drag and drop
+- **Share With** let visitors share portal contents in their preferred social network
+- **Showlet Replicator** echoes the showlet contained in a given frame of a page in another page of the portal
 - **jpsurvey** lets administrator create polls for the portal visitors
 - **jpcontentnotifier** warns by mail the designated users whenever a content is published, unpublished or changed during the publication in the portal
 - **jpaddressbook** creates an address book using [[user profiles | Entando plugin: Manage User Profile]] (or let users manage their own private address book)
