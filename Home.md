@@ -34,23 +34,23 @@ The [[introduction page | Introduction]] contains a description of each plugin w
 - **My Portal Plus**
 - **Share With**
 - **Showlet Replicator**
-- jpsurvey
-- jpcontentnotifier
-- jpaddressbook
-- jpavatar
-- jpcasclient
-- jpcmstagcloud
-- jpcontentrefs
-- jpfacetnav
-- jpgeoref
-- jpimagemap
-- jpmassiveresourceloader
-- jpphotogallery
-- jpremoteresourceloader
-- jpstats
-- jptokenapi
-- jpwebmail
-- jpwtt
+- **Survey - Questionnaire**
+- **Content Notifier**
+- **Address Book**
+- **Avatar**
+- **Cas Client**
+- **Tag Cloud**
+- **Content Types - Categories relations**
+- **Faceted Navigation**
+- **GeoReferenced contents**
+- **Image Map**
+- **Massive Resource Loader**
+- **Photo gallery**
+- **Remote Resource Loader**
+- **Statistics**
+- **Token API**
+- **Web Mail**
+- **Web Trouble Ticketing**
 
 
 ## Some quick links and use cases:
