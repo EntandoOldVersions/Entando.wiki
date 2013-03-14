@@ -30,12 +30,10 @@ The [[introduction page | Introduction]] contains a description of each plugin w
 - **Content Feedback**
 - **Content Workflow**
 - **Fast Content Edit**
-- **My Portal**
 - **My Portal Plus**
 - **Share With**
 - **Showlet Replicator**
 - **Survey - Questionnaire**
-- **Content Notifier**
 - **Address Book**
 - **Avatar**
 - **Cas Client**
@@ -44,13 +42,9 @@ The [[introduction page | Introduction]] contains a description of each plugin w
 - **Faceted Navigation**
 - **GeoReferenced contents**
 - **Image Map**
-- **Massive Resource Loader**
 - **Photo gallery**
-- **Remote Resource Loader**
 - **Statistics**
 - **Token API**
-- **Web Mail**
-- **Web Trouble Ticketing**
 
 
 ## Some quick links and use cases:
