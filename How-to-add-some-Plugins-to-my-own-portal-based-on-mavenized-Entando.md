@@ -29,16 +29,6 @@ Adding `entando-plugin-jpsurvey`, previously known as `jpsurvey`
 	<type>war</type>
 </dependency>
 
-<!--
-     SQL files, needed to complete the installation.
--->
-<dependency>
-	<groupId>org.entando.entando.plugins</groupId>
-	<artifactId>entando-plugin-jpsurvey</artifactId>
-	<version>${entando.version}</version>
-	<type>zip</type>
-	<classifier>misc</classifier>
-</dependency>
 ```
 
 4. Almost done: you have to execute the queries for the database
