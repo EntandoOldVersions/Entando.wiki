@@ -431,7 +431,7 @@ following:
 
 The Tiles definition file, placed in *src/main/webapp/WEB-INF/plugins/\<PLUGIN\_ID\>/apsadmin*,
 
-must have a name that ends with the postfix “*-tiles*'; e.g. valid file
+must have a name that ends with the postfix **\*-tiles.\***'; e.g. valid file
 names would be `jpmyspecialthingy1-tiles.xml`, `jpmyspecialthingy2-tiles.xml` end so on.
 
 The definition itself must follow this pattern:
@@ -442,29 +442,26 @@ The definition itself must follow this pattern:
 ### <a id="i18"></a> I18n
 
 
-If the Plugin has its own GUI for the public frontend, you must provide
-the proper labels (which are stored in the database table *localstrings*
-and are outputted through the `wp:i18n` custom tag). I.e. labels for
+If the Plugin has its own GUI for the public frontend, you must provide the proper labels (which are stored in the database table **localstrings** and are outputted through the `wp:i18n` custom tag). I.e. labels for
 forms, subtitles, notes, and so on.
 
 Example of some valid labels for the frontend
 
--   `jpmyspecialthingy_SEARCH_FORM`= Search
--   `jpmyspecialthingy_ADDRESS_COUNTRY` = Country
+-   `jpmyspecialthingy_SEARCH_FORM=Search`
+-   `jpmyspecialthingy_ADDRESS_COUNTRY=Country`
 
 
 The same is for any GUI in the administration area. In this case you must provide the files *package\_\<LANG\_CODE\>*.properties as described in the document *Pattern for application services creation and integration*. As always, both frontend and backend keys must avoid any overlapping of the ones in the main core or other Plugins. This can be achieved properly using the id of the Plugin as a prefix.
 
 Example of valid labels for the administration area
 
--   `jpmyspecialthingy.mylabel` = My really simple lable
--   `jpmyspecialthingy.myarea.myotherlabel` = This is a note, just like the one up there
+-   `jpmyspecialthingy.mylabel=My really simple label`
+-   `jpmyspecialthingy.myarea.myotherlabel=This is a note, just like the one up there`
 
 
 Furthermore, in `src/main/java/com/agiletec/plugins/jpsurvey/apsadmin/`
 there at least always one property file for the default language, namely
- *global\_messages\_\<LANG\_CODE\>.properties,* e.g.
-`global_messages_en.properties`.
+ *global\_messages\_\<LANG\_CODE\>.properties,* e.g. `global_messages_en.properties`.
 
 
 ### <a id="permissions"></a> Permissions
