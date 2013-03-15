@@ -65,7 +65,7 @@ Showlets in reality are nothing but JSP fragments placed automatically by the sy
 
 For what concerns the HTML code, Showlets are best viewed as part of a complete HTML page: being said that, it is important to understand that the output of a showlet must be in harmony with the [[Page Models | Page Models mini-howto]].
 
-__Note:__ It's a mistake to include an entire HTML page in a showlet JSP: this would result, for example, in the tag \<head\> or \<body\> being opened within the body of the page (that of the Model)!
+> IMPORTANT: It's a mistake to include an entire HTML page in a showlet JSP: this would result, for example, in the tag \<head\> or \<body\> being opened within the body of the page (that of the Model)!
 
 From a technical point of view a Showlet is composed by:
 
@@ -167,7 +167,7 @@ The most noticeable example is the _jacms_ plugin, bundled with Entando, which p
 
 This chapter briefly shows some custom tags available for use in the showlets.
 
-_Note: this chapter does not apply to **Internal Servlet** showlets whose functionality is provided by another servlet and might use different tags_
+>Important: this chapter does not apply to **Internal Servlet** showlets whose functionality is provided by another servlet and might use different tags_
 
 ### <a id="wp_url"></a> URL
 
