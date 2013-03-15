@@ -16,7 +16,10 @@ Now I want to do it with _mavenized_ Entando.
     * `package` : `com.mycompany.projects.myNewPortal`
 2. Check and edit `src/main/filters/filter-development.properties`
 3. Check and edit `buildProperties.xml`
-4. As always, restore / create your databases with `ant PG-db-full-update`
+ 
+At this point, _if and only if you have modified the filters to use a database different from the default one_ you have to:  
+
+    4 . create the database tables running the proper ant task eg, `ant MySQL-db-create`
 
 Done. You can:
 
