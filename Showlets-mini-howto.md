@@ -57,7 +57,7 @@ In order to effectively utilize the information in this document is necessary to
 
 Showlets are a key element in the creation of portals in Entando: in a nutshell, Showlets are dynamic 'blocks' of the portal that are expected to be moved, to be modified or to be adapted during the page management.
 
-In the Entando framework all the information contained in portal pages are served through Showlets. Whatever the information is – contents, Content lists or menus – it is always served through Showlets.
+In the Entando platform all the information contained in portal pages are served through Showlets. Whatever the information is – contents, Content lists or menus – it is always served through Showlets.
 
 You can create Showlets depending on the information to be provided; there is no limit to the number of Showlets that can be added to the portal.
 
@@ -148,7 +148,7 @@ The same concepts described for the CSS inclusion is perfectly valid for the Jav
 
 But this time we agreed to used to the type=”JS” to accomplish this task.
 
-_Note: with the same technique seen for CSS and JS files, web designers can include CSS for Internet Explorer simply using an appropriate type (e.g. CSS_IE7), provided that the developer has placed the tag within a conditional comment_
+>With the same technique seen for CSS and JS files, web designers can include CSS for Internet Explorer simply using an appropriate type (e.g. CSS_IE7), provided that the developer has placed the tag within a conditional comment
 
 [top](#top)
 
@@ -387,7 +387,7 @@ The following code is used to list the last five Content Type of type NEW which 
 <jacms:contentList listName="listNewsVar" contentType="NEW"
   category="sport">
   <jacms:contentListFilter key="Data"
-		attributeFilter="true" order="DESC" />
+  	attributeFilter="true" order="DESC" />
 	<jacms:contentListFilter key="Title"
 		attributeFilter="true" order="ASC" />
 </jacms:contentList>
