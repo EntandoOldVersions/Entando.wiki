@@ -120,7 +120,7 @@ You will find the plugin there.
 ### <a id="plug_dep"></a> Plugin with dependencies
 
 
-The installation process is the same for those plugins which require other plugins as prerequisite! Please be aware that, if you don't have **ant-contrib** installed, you will have to manually update the system tables, restoring the tables of the requested plugins first.
+The installation process is the same for those plugins which require other plugins as prerequisite!
 
 [top](#top)
 
