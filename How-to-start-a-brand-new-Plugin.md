@@ -1,4 +1,7 @@
 # How to start a brand new Plugin
+
+>WARNING: this guide is currently under revision for the release of Entando 3.2
+
 ## Use case
 I want to start a brand new Plugin: `entando-plugin-jpmyspecialthingy`
 
