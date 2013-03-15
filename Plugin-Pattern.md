@@ -431,7 +431,7 @@ following:
 
 The Tiles definition file, placed in *src/main/webapp/WEB-INF/plugins/\<PLUGIN\_ID\>/apsadmin*,
 
-must have a name that ends with the postfix **\*-tiles.\***'; e.g. valid file
+must have a name that ends with the postfix **-tiles**; e.g. valid file
 names would be `jpmyspecialthingy1-tiles.xml`, `jpmyspecialthingy2-tiles.xml` end so on.
 
 The definition itself must follow this pattern:
