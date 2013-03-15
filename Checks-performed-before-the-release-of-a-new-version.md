@@ -85,7 +85,7 @@ Done.
 Now your maven will use the staged artifacts.
 
 Also, in order to use the staged archetypes, the usual command is modified as follows:
-
+mvn archetype:generate -DarchetypeCatalog=https://oss.sonatype.org/content/repositories/orgentando-546/archetype-catalog.xml
 -->
 
 <profiles>
