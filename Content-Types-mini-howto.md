@@ -1,7 +1,8 @@
 # Content Types in Entando mini-howto
 
-***Definition and real world examples***
+>WARNING: this guide is currently under revision for the release of Entando 3.2
 
+***Definition and real world examples***
 
 <a id="top"></a> **Table of Contents** 
 
@@ -25,7 +26,7 @@ The purpose of this howto is to provide a description of Content Types, how they
 
 ### <a id="target"></a> Target Audience
 
-This document is for those who are preparing to develop a new portal using the Entando framework. So the recipients are experts in graphical interfaces for Web and Java developers.
+This document is for those who are preparing to develop a new portal using the Entando platform. So the recipients are experts in graphical interfaces for Web and Java developers.
 
 ### <a id="prereq"></a> Prerequisites
 
@@ -159,7 +160,7 @@ representation similar to the following:
 
 <contenttype typecode="CNG" typedescr="Generic Content"
   viewpage="contentview" listmodel="11" defaultmodel="1">
-	<attributes>
+  <attributes>
 		<attribute name="Title" attributetype="Text" indexingtype="text"
 			searcheable="true" required="true" />
 		<attribute name="Abstract" attributetype="Longtext"
