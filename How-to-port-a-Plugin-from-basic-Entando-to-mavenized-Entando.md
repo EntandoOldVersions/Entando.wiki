@@ -47,11 +47,11 @@ Plus, if there are any old paths buried somewhere in the sources, change them ac
    <tr><td><code>src/test/sql/postgresql/port.sql</code></td><td>the contents of <code>docs/jpuserreg/sql/postgresql/portTestScript.sql</code></td></tr>
    <tr><td><code>src/test/sql/postgresql/serv.sql</code></td><td>the contents of <code>docs/jpuserreg/sql/postgresql/servTestScript.sql</code></td></tr>
 </table>
-5. Update all the jsps, changing the references to taglibs like: `[...omitted..]taglib prefix="jacmswpsa" uri="/WEB-INF/plugins/jacms/apsadmin/tld/jacms-apsadmin-core.tld"[...omitted..]`
+5. Update all the JSPs, changing the references to taglibs like: `[...omitted..]taglib prefix="jacmswpsa" uri="/WEB-INF/plugins/jacms/apsadmin/tld/jacms-apsadmin-core.tld"[...omitted..]`
   into references to taglibs like: `[...omitted..]taglib prefix="jacmswpsa" uri="/jacms-apsadmin-core"[...omitted..]`.     
-   Make sure to repeat for every taglib used in the jsps.     
+   Make sure to repeat for every taglib used in the JSPs.     
    I myself did this well with Eclipse built-in search and replace tool.
-6. Nice. Now update again all the jsps.     
+6. Nice. Now update again all the JSPs.     
    No, seriously.     
    Your goal is to change all the occurences of `wpsf:<sometag>` to `wpsf:<sometag> useTabindexAutoIncrement="true"` **EXCEPT FOR** `wpsf:hidden`
 7. Open the `pom.xml` of `entando-plugin-jpuserreg` and edit:
@@ -103,3 +103,6 @@ Plus, if there are any old paths buried somewhere in the sources, change them ac
 8. Done!     
    Go try some mvn commands :)
   
+  
+> RIMOSSO: riferimenti agli artifact zip
+> AGGIUNTO: giusto path di destinazione e giusto nome degli script sql
