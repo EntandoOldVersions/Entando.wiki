@@ -2,6 +2,8 @@
 
 Welcome to the wiki of the [Entando Platform](http://www.entando.com/portal/). Before starting you might want to read a [[brief introduction]] to the documents here contained.
 
+[[This is the starting point | entando:-an-unexpected-journey]] for the impatient
+
 
 ## General Documentation
 * [[Setup a Java development environment for the Entando Platform]]
