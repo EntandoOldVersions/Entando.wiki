@@ -1,5 +1,7 @@
 # Developer's Guide - The Web API system
 
+>WARNING: this guide is currently under revision for the release of Entando 3.2
+
 ***REST API in Entando***
   
 
@@ -24,8 +26,7 @@
 
 ## <a id="scope"></a> Scope of the document
 
-This documents explains how to create a REST resource on the Entando 3.0
-platform.
+This documents explains how to create a REST resource on the Entando platform.
 
 Please note that this guide is for both Linux and Windows platforms; the
 same concepts apply to both the environments.
