@@ -361,14 +361,7 @@ methods**.
 ### <a id="naming"></a> Naming conventions
 
 
-The naming conventions shows how to properly name plugin components to
-avoid unintentional name collisions leading to the unwanted overwriting
-of core elements and thus to serious system problems. Once again Maven
-helps us a lot by generating the proper directory layout so that,
-following its standard directory layout, is quite natural for developers
-to place the various elements in their standardized positions; as
-result, many of the path constraints are not needed anymore in Entando
-3.0.
+The naming conventions shows how to properly name plugin components to avoid unintentional name collisions leading to the unwanted overwriting of core elements and thus to serious system problems. Once again Maven helps us a lot by generating the proper directory layout so that, following its standard directory layout, is quite natural for developers to place the various elements in their standardized positions; as result, many of the path constraints are not needed anymore starting from Entando 3.0.
 
 A plugin is identified by a **plugin** **code** (or **ID**) and a **plugin**
 **name**: the former is the unique name used within the code and in
@@ -379,7 +372,7 @@ For example **jpmyspecialthingy** is the code (or ID), “**My special
 thingy**” is the name.
 
 The Java classes of the Plugin must be written following the coding
-standard of Entando 3.0 platform. They must be gathered under the
+standard of the Entando platform. They must be gathered under the
 package **\<R\_DOMAIN\>.plugins.\<PLUGIN\_ID\>** where \<R\_DOMAIN\> is
 the reversal of the domain name of the developer (company, association,
 web site, person...) of the Plugin.
@@ -470,7 +463,7 @@ there at least always one property file for the default language, namely
 
 If a plugin must add  one or  several permissions in the system, their ID must always be preceded by the plugin id and by an underscore e.g.
 *jpmyspecialthingy\_edit*. Please take care of the length of the
-permission name that, as of Entando 3.0, is 30 characters long.
+permission name that, as of Entando 3.2, is 30 characters long.
 
 ### <a id="admin"></a> Bean for a sub-menu in the administration area
 
