@@ -1,5 +1,7 @@
 # Entando in production: how to prepare a server, how to deploy your Entando based application
 
+>WARNING: this guide is currently under revision for the release of Entando 3.2
+
 ## Intro
 This guide is aimed at a well defined environment:
 
