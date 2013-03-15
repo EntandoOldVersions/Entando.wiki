@@ -463,3 +463,6 @@ Optional static resources must be placed in
 usual subdirectories in `css`, `img`, `js`.
 
 [top](#top)
+
+
+> RIMOSSO: riferimento al pacchetto zip con gli script del db, riferimenti ad ant-contrib per l'installazione del plugin
