@@ -1,5 +1,7 @@
 # Content Models mini-howto
 
+>WARNING: this guide is currently under revision for the release of Entando 3.2
+
 ***What Content Models are and how to configure them***
 
 <a id="top"></a> **Table of Contents**
@@ -26,7 +28,7 @@
 ## <a id="target"></a> Target Audience
 
 
-This document is for designers who are preparing to develop a new portal using the Entando framework. So the recipients are experts in graphical interfaces for Web and Java developers.
+This document is for designers who are preparing to develop a new portal using the Entando platform. So the recipients are experts in graphical interfaces for Web and Java developers.
 
 ### <a id="prereq"></a> Prerequisites
 
@@ -253,7 +255,7 @@ simply **CNG** -
 ```xml
 <contenttype typecode="CNG" typedescr="Contenuto generico"
   viewpage="contentview" listmodel="11" defaultmodel="1">
-	<attributes>
+  <attributes>
 		<attribute name="Title" attributetype="Text" required="true" />
 		<attribute name="Abstract" attributetype="Longtext" />
 		<attribute name="Body" attributetype="Hypertext" />
