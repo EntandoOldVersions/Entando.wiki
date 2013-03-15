@@ -62,4 +62,50 @@ Thus, the main concern regards the inclusion in a real portal. And this takes us
  * ```java -jar <standalone-jar-name> -httpPort=8080 -resetExtract```
  * check if it works
 
-## More to come....
+## How to test a staged release
+
+```xml
+<settings xmlns="http://maven.apache.org/SETTINGS/1.0.0"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://maven.apache.org/SETTINGS/1.0.0
+                      http://maven.apache.org/xsd/settings-1.0.0.xsd">
+
+<!--
+
+1. backup your ~/.m2/settings.xml
+   cp ~/.m2/settings.xml ~/.m2/settings.xml.orig.restore.me.after.qa
+
+2. replace it with this file
+   cp THIS_FILE ~/.m2/settings.xml
+
+3. remove ALL the contents of ~/.m2/repository/
+   rm -rf ~/.m2/repository/*
+
+Done.
+Now your maven will use the staged artifacts.
+
+Also, in order to use the staged archetypes, the usual command is modified as follows:
+
+-->
+
+<profiles>
+  <profile>
+    <id>release-qa</id>
+    <!-- this section must be customized with new proper data for every new release -->
+    <repositories>
+      <repository>
+        <id>release-3.2.0</id>
+        <name>release-3.2.0</name>
+        <!-- this url comes from the staging process to oss.sonatype.org -->
+        <url>https://oss.sonatype.org/content/repositories/orgentando-546/</url>
+     </repository>
+    </repositories>
+  </profile>
+</profiles>
+
+ <activeProfiles>
+   <activeProfile>release-qa</activeProfile>
+ </activeProfiles>
+
+</settings>
+```
