@@ -48,7 +48,7 @@ The examples and concepts in this manual will be useful to developers as a refer
 
 ### <a id="prereq"></a> Prerequisites
 
-In order to effectively utilize the information in this document is necessary to have knowledge of Entando and the relative, the Page Models, HTML and CSS, JSP
+In order to effectively utilize the information in this document is necessary to have knowledge of the [[Entando platform | The Entando Model]] and its [[Page Models | Page Models mini-howto]], then HTML, CSS and JSP.
 
 [top](#top)
 
@@ -65,11 +65,9 @@ You can create Showlets depending on the information to be provided; there is no
 
 Showlets in reality are nothing but JSP fragments placed automatically by the system in the spaces of the portal pages, called Frames, available for that purpose. This process is handled by the system automatically.
 
-For what concerns the HTML code, Showlets are best viewed as part of a complete HTML page: being said that, it is important to understand that the output of a showlet must be in harmony with the Page Models. For
-further information regarding Page Models please consult the document
-**Page Models in Entando**.
+For what concerns the HTML code, Showlets are best viewed as part of a complete HTML page: being said that, it is important to understand that the output of a showlet must be in harmony with the [[Page Models | Page Models mini-howto]].
 
-__Note:__ It's a mistake to include an entire HTML page in a showlet JSP: this would result, for example, in the tag \<head\> or \<body\> being opened within the body of the page (that of the Model)!
+>It's a mistake to include an entire HTML page in a showlet JSP: this would result, for example, in the tag \<head\> or \<body\> being opened within the body of the page (that of the Model)!
 
 From a technical point of view a Showlet is composed by:
 
@@ -171,7 +169,7 @@ The most noticeable example is the _jacms_ plugin, bundled with Entando, which p
 
 This chapter briefly shows some custom tags available for use in the showlets.
 
-_Note: this chapter does not apply to **Internal Servlet** showlets whose functionality is provided by another servlet and might use different tags_
+>This chapter does not apply to **Internal Servlet** showlets whose functionality is provided by another servlet and might use different tags_
 
 ### <a id="wp_url"></a> URL
 
