@@ -1,7 +1,7 @@
 # Welcome to the Entando wiki on GitHub!
 
 Welcome to the wiki of the [Entando Platform](http://www.entando.com/portal/). Before starting you might want to read a [[brief introduction]] to the documents here contained.  
-The impatient (a.k.a those who heard that is tremendously easy to setup a portal with few commands) might want to start [[from here! | entando:-an-unexpected-journey]]
+The impatient (that is, those who knows that is tremendously easy to setup a portal with few commands) might want to start [[from here! | entando:-an-unexpected-journey]]
 
 
 ## General Documentation
