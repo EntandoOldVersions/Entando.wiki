@@ -1,5 +1,7 @@
 ***Showlet creation and basic information***
 
+>WARNING: this guide is currently under revision for the release of Entando 3.2
+
 <a id="top"></a> **Table of Contents** 
 
 - [About this howto](#about)
