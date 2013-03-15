@@ -46,7 +46,7 @@ The examples and concepts in this manual will be useful to developers as a refer
 
 ### <a id="prereq"></a> Prerequisites
 
-In order to effectively utilize the information in this document is necessary to have knowledge of Entando and the relative, the Page Models, HTML and CSS, JSP
+In order to effectively utilize the information in this document is necessary to have knowledge of the [[Entando platform | The Entando Model]] and its [[Page Models | Page Models mini-howto]], then HTML, CSS and JSP.
 
 [top](#top)
 
