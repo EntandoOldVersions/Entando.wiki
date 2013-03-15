@@ -30,8 +30,7 @@
 
 ## <a id="scope"></a> Scope of the document
 
-The present documents introduces the Entando plugins. Now that the Entando 3.0 project is organized under Maven things are changed from the previous versions, meaning that Maven itself will make the installations
-much easier. You will also be shown how to start a new plugin from scratch and the best practices to adopt.
+The present documents introduces the Entando plugins. Now that the Entando 3.0 project is organized under Maven things are changed from the previous versions, meaning that Maven itself will make the installations easier. You will also be shown how to start a new plugin from scratch and the best practices to adopt.
 
 ### <a id="not"></a> What this document is not
 
