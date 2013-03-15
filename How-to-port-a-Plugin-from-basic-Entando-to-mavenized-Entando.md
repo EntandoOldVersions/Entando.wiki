@@ -104,5 +104,4 @@ Plus, if there are any old paths buried somewhere in the sources, change them ac
    Go try some mvn commands :)
   
   
-> RIMOSSO: riferimenti agli artifact zip
-> AGGIUNTO: giusto path di destinazione e giusto nome degli script sql
+> RIMOSSO: riferimenti agli artifact zip AGGIUNTO: giusto path di destinazione e giusto nome degli script sql
