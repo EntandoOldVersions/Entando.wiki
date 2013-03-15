@@ -62,19 +62,6 @@ Say you want to use entando-plugin-jpmail as a dependency.
 </dependency>
 
 <!-- 
-     This is for having the sql scripts for production use, to a project based on Entando. 
-     The Plugin itself won't use it, but will bring along the dependency when it's itself 
-     added as a dependency to a project based on Entando. 
--->
-<dependency>
-	<groupId>org.entando.entando.plugins</groupId>
-	<artifactId>entando-plugin-jpmail</artifactId>
-	<version>1.5.0</version><!-- version. Don't remove this comment. -->
-	<type>zip</type>
-	<classifier>misc</classifier>
-</dependency>		
-
-<!-- 
      This is used at compile time for the tests.
 -->
 <dependency>
@@ -86,18 +73,6 @@ Say you want to use entando-plugin-jpmail as a dependency.
 	<scope>test</scope>
 </dependency>
 
-<!-- 
-     The same as above ("<classifier>misc</classifier>"), but the sql is for testing where 
-     above is for production use.
--->
-<dependency>
-	<groupId>org.entando.entando.plugins</groupId>
-	<artifactId>entando-plugin-jpmail</artifactId>
-	<version>1.5.0</version><!-- version. Don't remove this comment. -->
-	<type>zip</type>
-	<classifier>misc-test</classifier>
-	<scope>test</scope>
-</dependency>
 ```
 2. Done!     
    Go try some mvn commands :)
