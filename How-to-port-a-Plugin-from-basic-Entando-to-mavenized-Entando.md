@@ -1,4 +1,7 @@
 # How to port a Plugin from _basic_ Entando to _mavenized_ Entando
+
+>WARNING: this guide is currently under revision for the release of Entando 3.2
+
 ## Use case
 Port `jpuserreg` to _mavenized_ `jpuserreg` 
 
