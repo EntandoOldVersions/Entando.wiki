@@ -17,9 +17,7 @@ Now I want to do it with _mavenized_ Entando.
 2. Check and edit `src/main/filters/filter-development.properties`
 3. Check and edit `buildProperties.xml`
  
-At this point, _if and only if you have modified the filters to use a database different from the default one_ you have to:  
-
-    4 . create the database tables running the proper ant task eg, `ant MySQL-db-create`
+At this point, _if and only if you have modified the filters to use a database different from the default one_ you have to create the database tables running the proper ant task e.g. `ant MySQL-db-create`
 
 Done. You can:
 
@@ -28,3 +26,5 @@ Done. You can:
 * or `mvn clean jetty:run` if you prefer Jetty
 
 When you are ready to deploy, check and edit `src/main/filters/filter-production.properties` and launch `ant WAR-build`.
+
+>MODIFICATO: aggiunto procedura per il creare le tabelle in caso di modifica del filtro
