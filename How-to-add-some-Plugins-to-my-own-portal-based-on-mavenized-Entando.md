@@ -1,4 +1,7 @@
 # How to add some Plugins to my own portal based on _mavenized_ Entando
+
+>WARNING: this guide is currently under revision for the release of Entando 3.2
+
 ## Adding a Plugin which doesn't depend on other Plugins
 
 ### Use case
