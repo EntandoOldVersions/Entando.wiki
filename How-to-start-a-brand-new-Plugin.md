@@ -44,7 +44,7 @@ Say you want to use entando-plugin-jpmail as a dependency.
 <dependency>
 	<groupId>org.entando.entando.plugins</groupId>
 	<artifactId>entando-plugin-jpmail</artifactId>
-	<version>1.5.0</version><!-- version. Don't remove this comment. -->
+	<version>3.0.0</version><!-- version. Don't remove this comment. -->
 	<type>war</type>
 </dependency>
 
@@ -55,7 +55,7 @@ Say you want to use entando-plugin-jpmail as a dependency.
 <dependency>
 	<groupId>org.entando.entando.plugins</groupId>
 	<artifactId>entando-plugin-jpmail</artifactId>
-	<version>1.5.0</version><!-- version. Don't remove this comment. -->
+	<version>3.0.0</version><!-- version. Don't remove this comment. -->
 	<type>jar</type>
 	<classifier>classes</classifier>
 	<scope>provided</scope>
@@ -67,12 +67,14 @@ Say you want to use entando-plugin-jpmail as a dependency.
 <dependency>
 	<groupId>org.entando.entando.plugins</groupId>
 	<artifactId>entando-plugin-jpmail</artifactId>
-	<version>1.5.0</version><!-- version. Don't remove this comment. -->
+	<version>3.0.0</version><!-- version. Don't remove this comment. -->
 	<type>jar</type>
 	<classifier>tests</classifier>
 	<scope>test</scope>
 </dependency>
 
 ```
-2. Done!     
+2. Done!
    Go try some mvn commands :)
+
+> RIMOSSO: riferimento agli artifact zip MODIFICATO: versione del plugin mettere ${entando.version} o suggerire che si può fare?
