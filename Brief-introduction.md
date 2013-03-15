@@ -1,5 +1,7 @@
 # <a id="top"></a> Before starting (a.k.a. Read Me First)
 
+>WARNING: this page is currently under revision for the release of Entando 3.2
+
 Please consider all the material of this wiki as a work in progress: we are always tuning the documentation as soon as we receive feedback from users: we consider these pages as a starting point toward a better documentation (which makes Entando a _better_ platform)
 
 __Note__: as of Jan 2013, we are in the process of releasing new documents for the community.  
@@ -25,9 +27,9 @@ In the *General Documents* section are listed the following documents, mini-howt
 In the **Some quick links and use cases** we propose several step-by-step guides which address some of the most common beginner questions. These documents assume that the developer already knows how to use Maven and have read the [general documentation](#gen_doc) above. The following documents are relevant to developers:
 
 - **[[Entando: unexpected journey | entando:-an-unexpected-journey]]**  
- this step by step guides shows hot to create a portal from scratch
+ This step by step guide shows how to create a portal from scratch
 - **[[How to start my own portal based on mavenized Entando]]**  
-  This short guide explains how to deploy a new Entando portal project *in minutes*.
+  This brief guide explains how to deploy a new Entando portal project *in minutes*.
 - **[[How to add some Plugins to my own portal based on mavenized Entando]]**  
 This guide explains how to add a plugin to the Entando portal created in the previous guide
 - **[[What if I want to write and test a new feature in my own portal?]]**  
@@ -49,3 +51,6 @@ All our effort is aimed at building a community so we always try our hardest to 
 All the relevant questions in the forum will be included in the FAQ section
 
 [Top](#top)
+
+
+>TODO: capire come si relazionano **Entando: unexpected journey** con __How to start my own portal based on mavenized Entando__
