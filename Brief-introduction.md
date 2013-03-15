@@ -1,17 +1,18 @@
-# <a id="top"></a> Before starting (a.k.a. Read Me First)
+# Introduction
 
->WARNING: this page is currently under revision for the release of Entando 3.2
-
+<a id="intro"></a> 
 Please consider all the material of this wiki as a work in progress: we are always tuning the documentation as soon as we receive feedback from users: we consider these pages as a starting point toward a better documentation (which makes Entando a _better_ platform)
 
-__Note__: as of Jan 2013, we are in the process of releasing new documents for the community.  
-If you follow us on [Twitter](http://twitter.com/#!/EntandoSrl), [Facebook](http://www.facebook.com/Entando) and [LinkedIn](http://www.linkedin.com/groups?about=&gid=2570784) you'll be kept informed as soon as we upload new material.
+>As of Jan 2013, we are in the process of releasing new documents for the community.  
+If you follow us on [Twitter](http://twitter.com/#!/EntandoSrl), [Facebook](http://www.facebook.com/Entando) and [linkedIn](http://www.linkedin.com/company/entando?trk=hb_tab_compy_id_2425557) or [our LinkedIn Group](http://www.linkedin.com/groups?about=&gid=2570784) you'll be kept informed as soon as we upload new material.
 
 ## <a id="gen_doc"></a> Documents organization
 
-We are uploading and arranging the documents (and the mini-howtos) so to meet the needs of the newcomers:
+> The material in these pages is always relative to the current version of Entando
 
-In the *General Documents* section are listed the following documents, mini-howtos and guides:
+We are uploading and arranging the materials so to meet the needs of the newcomers:
+
+In the **General documentation** section are listed the following guides:
   - **[[Setup a Java development environment for the Entando Platform]]**  
     This document explains how to setup a development environment for Java developers. Those who are approaching "Entando" for the first time will find all the software needed in the first place to _run_, and then a few configuration hints to develop _on_ the Entando platform.
   - **[[The Entando model]]**  
