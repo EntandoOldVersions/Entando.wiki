@@ -1,4 +1,7 @@
 # How to start my own portal based on _mavenized_ Entando
+
+>WARNING: this guide is currently under revision for the release of Entando 3.2
+
 ## Use case
 I work at _My Company_, whose website is <http://www.mycompany.com/>
 
