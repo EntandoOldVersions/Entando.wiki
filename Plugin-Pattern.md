@@ -106,39 +106,6 @@ Once that you have stopped the servlet container edit the POM of the project to 
     </dependency>
 ```
 
-
-and, if the plugin has database scripts,
-
-```xml
-    <!--
-      SQL files, needed to complete the installation.
-    -->
-    <dependency>
-        <groupId>org.entando.entando.plugins</groupId>
-        <artifactId>entando-plugin-jpsurvey</artifactId>
-        <version>0.0.1-SNAPSHOT</version>
-        <type>zip</type>
-        <classifier>misc</classifier>
-    </dependency>
-```
-  
-  
-
-Now we have to make Maven update the dependencies; if you IDE of choice doesn't do it automatically you can type the command `mvn clean process-resources` in the terminal (or the command prompt) from your project root folder.
-
-We are almost done: the only thing left, before restarting the server, is to update the system database. There are two options:
-
--   Take them from `src/main/sql/postgresql/*.sql` and execute them with pgAdmin3, psql etc.
-
--   You can use the brand new ant target `PG-db-restore-plugins`.
-
-1.  Install `ant-contrib` in your system, following [these instructions](http://ant-contrib.sourceforge.net/).  
-Linux users might want to check whether their distribution provides the package for an immediate installation: e.g. in Ubuntu just type `sudo apt-get install ant-contrib` from the shell terminal.
-
-2.  Check where you put the jar, and edit in `buildProperties.xml`, the property  `ant-contrib.jar.path` accordingly (Ubuntu users don't need to configure anything).
-
-3.  Launch `PG-db-restore-plugins`
-
 You are now done!
 
 You can:
