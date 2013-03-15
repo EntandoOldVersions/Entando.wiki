@@ -63,8 +63,7 @@ You can create Showlets depending on the information to be provided; there is no
 
 Showlets in reality are nothing but JSP fragments placed automatically by the system in the spaces of the portal pages, called Frames, available for that purpose. This process is handled by the system automatically.
 
-For what concerns the HTML code, Showlets are best viewed as part of a complete HTML page: being said that, it is important to understand that the output of a showlet must be in harmony with the Page Models. For
-further information regarding Page Models please consult the [[Page Models mini-howto]].
+For what concerns the HTML code, Showlets are best viewed as part of a complete HTML page: being said that, it is important to understand that the output of a showlet must be in harmony with the [[Page Models | Page Models mini-howto]].
 
 __Note:__ It's a mistake to include an entire HTML page in a showlet JSP: this would result, for example, in the tag \<head\> or \<body\> being opened within the body of the page (that of the Model)!
 
