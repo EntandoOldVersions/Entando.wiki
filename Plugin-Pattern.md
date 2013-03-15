@@ -1,5 +1,7 @@
 # Developer's Guide - Plugins
 
+>WARNING: this guide is currently under revision for the release of Entando 3.2
+
 ***The Entando path to plugins***  
 
 <a id="top"></a> **Table of Contents**
@@ -30,8 +32,7 @@
 
 ## <a id="scope"></a> Scope of the document
 
-The present documents introduces the Entando plugins. Now that the Entando 3.0 project is organized under Maven things are changed from the previous versions, meaning that Maven itself will make the installations
-much easier. You will also be shown how to start a new plugin from scratch and the best practices to adopt.
+The present guide introduces the Entando plugins. Starting from the 3.0 relase, Entando is a Maven project so plugin management and creation is easier than in previous versions. This guide covers the basics about plugin creation and the conventions to adopt during the creation process.
 
 ### <a id="not"></a> What this document is not
 
@@ -54,7 +55,7 @@ This document assumes that reader has a a grasp on the document [[Pattern for ap
 
 ## <a id="intro"></a> Introduction
 
-A plugin is a *module* which can add new features to the Entando framework or modify existing ones; they are best viewed as service, thus the principles guiding the process of writing a plugin are basically the same guiding the development of a new service, but with precise naming and path constraints.
+A plugin is a *module* which can add new features to the Entando platform or modify existing ones; they are best viewed as service, thus the principles guiding the process of writing a plugin are basically the same guiding the development of a new service, but with precise naming and path constraints.
 
 Plugins come in two flavors:
 
@@ -378,7 +379,7 @@ For example **jpmyspecialthingy** is the code (or ID), “**My special
 thingy**” is the name.
 
 The Java classes of the Plugin must be written following the coding
-standard of Entando 3.0 framework. They must be gathered under the
+standard of Entando 3.0 platform. They must be gathered under the
 package **\<R\_DOMAIN\>.plugins.\<PLUGIN\_ID\>** where \<R\_DOMAIN\> is
 the reversal of the domain name of the developer (company, association,
 web site, person...) of the Plugin.
@@ -412,7 +413,7 @@ In addition to what was said in the previous paragraph, when Struts²
 comes into play, the action, the namespace and the package ID must be
 coded as well.
 
-The paths in the namespaces must have the ID of the plugin following the
+The paths in the namespaces must have the ID of the plugin following the
 string used for the mapping of the Struts2 filter or, in other words,
 this pattern: */do/\<PLUGIN\_ID\>/\<SUB\_PATH\>*.
 
@@ -431,7 +432,7 @@ following:
 
 The Tiles definition file, placed in *src/main/webapp/WEB-INF/plugins/\<PLUGIN\_ID\>/apsadmin*,
 
-must have a name that ends with the postfix “*-tiles*'; e.g. valid file
+must have a name that ends with the postfix **-tiles**; e.g. valid file
 names would be `jpmyspecialthingy1-tiles.xml`, `jpmyspecialthingy2-tiles.xml` end so on.
 
 The definition itself must follow this pattern:
@@ -442,29 +443,26 @@ The definition itself must follow this pattern:
 ### <a id="i18"></a> I18n
 
 
-If the Plugin has its own GUI for the public frontend, you must provide
-the proper labels (which are stored in the database table *localstrings*
-and are outputted through the `wp:i18n` custom tag). I.e. labels for
+If the Plugin has its own GUI for the public frontend, you must provide the proper labels (which are stored in the database table **localstrings** and are outputted through the `wp:i18n` custom tag). I.e. labels for
 forms, subtitles, notes, and so on.
 
 Example of some valid labels for the frontend
 
--   `jpmyspecialthingy_SEARCH_FORM`= Search
--   `jpmyspecialthingy_ADDRESS_COUNTRY` = Country
+-   `jpmyspecialthingy_SEARCH_FORM=Search`
+-   `jpmyspecialthingy_ADDRESS_COUNTRY=Country`
 
 
 The same is for any GUI in the administration area. In this case you must provide the files *package\_\<LANG\_CODE\>*.properties as described in the document *Pattern for application services creation and integration*. As always, both frontend and backend keys must avoid any overlapping of the ones in the main core or other Plugins. This can be achieved properly using the id of the Plugin as a prefix.
 
-Example of valid labels for the administration area
+Example of valid labels for the administration area
 
--   `jpmyspecialthingy.mylabel` = My really simple lable
--   `jpmyspecialthingy.myarea.myotherlabel` = This is a note, just like the one up there
+-   `jpmyspecialthingy.mylabel=My really simple label`
+-   `jpmyspecialthingy.myarea.myotherlabel=This is a note, just like the one up there`
 
 
 Furthermore, in `src/main/java/com/agiletec/plugins/jpsurvey/apsadmin/`
 there at least always one property file for the default language, namely
- *global\_messages\_\<LANG\_CODE\>.properties,* e.g.
-`global_messages_en.properties`.
+ *global\_messages\_\<LANG\_CODE\>.properties,* e.g. `global_messages_en.properties`.
 
 
 ### <a id="permissions"></a> Permissions
