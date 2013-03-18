@@ -11,7 +11,7 @@ The impatient (that is, those who know that it is tremendously easy to setup a p
 * [[Build an Entando portal]]
 * [[Pattern for application services creation and integration]]
 * [[Plugin Pattern]]
-* [[Entando REST API]]
+* [[Entando REST API engine]]
 
 ## Community plugins
 The [[introduction page | Introduction]] contains a description of each plugin while the sources are placed [here](https://github.com/entando/entando-plugins-parent)
