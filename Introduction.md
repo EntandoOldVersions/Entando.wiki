@@ -1,6 +1,6 @@
 # Introduction
 
-> The material in these pages is always relative to the current version of Entando
+>WARNING: this guide is currently under revision for the release of Entando 3.2
 
 <a id="intro"></a> 
 Please consider all the material of this wiki as a work in progress: we are always tuning the documentation as soon as we receive feedback from users: we consider these pages as a starting point toward a better documentation (which makes Entando a _better_ platform)
