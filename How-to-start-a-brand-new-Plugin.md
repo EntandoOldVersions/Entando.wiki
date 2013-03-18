@@ -44,7 +44,7 @@ Say you want to use entando-plugin-jpmail as a dependency.
 <dependency>
   <groupId>org.entando.entando.plugins</groupId>
 	<artifactId>entando-plugin-jpmail</artifactId>
-	<version>3.0.0</version><!-- version. Don't remove this comment. -->
+	<version>3.2.0</version><!-- version. Don't remove this comment. -->
 	<type>war</type>
 </dependency>
 
@@ -55,7 +55,7 @@ Say you want to use entando-plugin-jpmail as a dependency.
 <dependency>
 	<groupId>org.entando.entando.plugins</groupId>
 	<artifactId>entando-plugin-jpmail</artifactId>
-	<version>3.0.0</version><!-- version. Don't remove this comment. -->
+	<version>3.2.0</version><!-- version. Don't remove this comment. -->
 	<type>jar</type>
 	<classifier>classes</classifier>
 	<scope>provided</scope>
