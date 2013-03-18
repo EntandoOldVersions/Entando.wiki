@@ -1,7 +1,5 @@
 # Developer's Guide - Plugins
 
->WARNING: this guide is currently under revision for the release of Entando 3.2
-
 ***The Entando path to plugins***  
 
 <a id="top"></a> **Table of Contents**
@@ -32,7 +30,7 @@
 
 ## <a id="scope"></a> Scope of the document
 
-The present guide introduces the Entando plugins. Starting from the 3.0 relase, Entando is a Maven project so plugin management and creation is easier than in previous versions. This guide covers the basics about plugin creation and the conventions to adopt during the creation process.
+The present documents introduces the Entando plugins. Now that the Entando 3.0 project is organized under Maven things are changed from the previous versions, meaning that Maven itself will make the installations easier. You will also be shown how to start a new plugin from scratch and the best practices to adopt.
 
 ### <a id="not"></a> What this document is not
 
@@ -55,7 +53,7 @@ This document assumes that reader has a a grasp on the document [[Pattern for ap
 
 ## <a id="intro"></a> Introduction
 
-A plugin is a *module* which can add new features to the Entando platform or modify existing ones; they are best viewed as service, thus the principles guiding the process of writing a plugin are basically the same guiding the development of a new service, but with precise naming and path constraints.
+A plugin is a *module* which can add new features to the Entando platform or modify existing ones; they are best viewed as service, thus the principles guiding the process of writing a plugin are basically the same guiding the development of a new service, but with precise naming and path constraints.
 
 Plugins come in two flavors:
 
@@ -106,6 +104,39 @@ Once that you have stopped the servlet container edit the POM of the project to 
     </dependency>
 ```
 
+
+and, if the plugin has database scripts,
+
+```xml
+    <!--
+      SQL files, needed to complete the installation.
+    -->
+    <dependency>
+        <groupId>org.entando.entando.plugins</groupId>
+        <artifactId>entando-plugin-jpsurvey</artifactId>
+        <version>0.0.1-SNAPSHOT</version>
+        <type>zip</type>
+        <classifier>misc</classifier>
+    </dependency>
+```
+  
+  
+
+Now we have to make Maven update the dependencies; if you IDE of choice doesn't do it automatically you can type the command `mvn clean process-resources` in the terminal (or the command prompt) from your project root folder.
+
+We are almost done: the only thing left, before restarting the server, is to update the system database. There are two options:
+
+-   Take them from `src/main/sql/postgresql/*.sql` and execute them with pgAdmin3, psql etc.
+
+-   You can use the brand new ant target `PG-db-restore-plugins`.
+
+1.  Install `ant-contrib` in your system, following [these instructions](http://ant-contrib.sourceforge.net/).  
+Linux users might want to check whether their distribution provides the package for an immediate installation: e.g. in Ubuntu just type `sudo apt-get install ant-contrib` from the shell terminal.
+
+2.  Check where you put the jar, and edit in `buildProperties.xml`, the property  `ant-contrib.jar.path` accordingly (Ubuntu users don't need to configure anything).
+
+3.  Launch `PG-db-restore-plugins`
+
 You are now done!
 
 You can:
@@ -120,7 +151,7 @@ You will find the plugin there.
 ### <a id="plug_dep"></a> Plugin with dependencies
 
 
-The installation process is the same for those plugins which require other plugins as prerequisite!
+The installation process is the same for those plugins which require other plugins as prerequisite! Please be aware that, if you don't have **ant-contrib** installed, you will have to manually update the system tables, restoring the tables of the requested plugins first.
 
 [top](#top)
 
@@ -328,7 +359,14 @@ methods**.
 ### <a id="naming"></a> Naming conventions
 
 
-The naming conventions shows how to properly name plugin components to avoid unintentional name collisions leading to the unwanted overwriting of core elements and thus to serious system problems. Once again Maven helps us a lot by generating the proper directory layout so that, following its standard directory layout, is quite natural for developers to place the various elements in their standardized positions; as result, many of the path constraints are not needed anymore starting from Entando 3.0.
+The naming conventions shows how to properly name plugin components to
+avoid unintentional name collisions leading to the unwanted overwriting
+of core elements and thus to serious system problems. Once again Maven
+helps us a lot by generating the proper directory layout so that,
+following its standard directory layout, is quite natural for developers
+to place the various elements in their standardized positions; as
+result, many of the path constraints are not needed anymore in Entando
+3.0.
 
 A plugin is identified by a **plugin** **code** (or **ID**) and a **plugin**
 **name**: the former is the unique name used within the code and in
@@ -339,7 +377,7 @@ For example **jpmyspecialthingy** is the code (or ID), “**My special
 thingy**” is the name.
 
 The Java classes of the Plugin must be written following the coding
-standard of the Entando platform. They must be gathered under the
+standard of Entando 3.0 platform. They must be gathered under the
 package **\<R\_DOMAIN\>.plugins.\<PLUGIN\_ID\>** where \<R\_DOMAIN\> is
 the reversal of the domain name of the developer (company, association,
 web site, person...) of the Plugin.
@@ -373,7 +411,7 @@ In addition to what was said in the previous paragraph, when Struts²
 comes into play, the action, the namespace and the package ID must be
 coded as well.
 
-The paths in the namespaces must have the ID of the plugin following the
+The paths in the namespaces must have the ID of the plugin following the
 string used for the mapping of the Struts2 filter or, in other words,
 this pattern: */do/\<PLUGIN\_ID\>/\<SUB\_PATH\>*.
 
@@ -414,7 +452,7 @@ Example of some valid labels for the frontend
 
 The same is for any GUI in the administration area. In this case you must provide the files *package\_\<LANG\_CODE\>*.properties as described in the document *Pattern for application services creation and integration*. As always, both frontend and backend keys must avoid any overlapping of the ones in the main core or other Plugins. This can be achieved properly using the id of the Plugin as a prefix.
 
-Example of valid labels for the administration area
+Example of valid labels for the administration area
 
 -   `jpmyspecialthingy.mylabel=My really simple label`
 -   `jpmyspecialthingy.myarea.myotherlabel=This is a note, just like the one up there`
@@ -430,7 +468,7 @@ there at least always one property file for the default language, namely
 
 If a plugin must add  one or  several permissions in the system, their ID must always be preceded by the plugin id and by an underscore e.g.
 *jpmyspecialthingy\_edit*. Please take care of the length of the
-permission name that, as of Entando 3.2, is 30 characters long.
+permission name that, as of Entando 3.0, is 30 characters long.
 
 ### <a id="admin"></a> Bean for a sub-menu in the administration area
 
@@ -463,6 +501,3 @@ Optional static resources must be placed in
 usual subdirectories in `css`, `img`, `js`.
 
 [top](#top)
-
-
-> RIMOSSO: riferimento al pacchetto zip con gli script del db, riferimenti ad ant-contrib per l'installazione del plugin
