@@ -1,7 +1,4 @@
 # How to start a brand new Plugin
-
->WARNING: this guide is currently under revision for the release of Entando 3.2
-
 ## Use case
 I want to start a brand new Plugin: `entando-plugin-jpmyspecialthingy`
 
@@ -44,7 +41,7 @@ Say you want to use entando-plugin-jpmail as a dependency.
 <dependency>
 	<groupId>org.entando.entando.plugins</groupId>
 	<artifactId>entando-plugin-jpmail</artifactId>
-	<version>3.0.0</version><!-- version. Don't remove this comment. -->
+	<version>1.5.0</version><!-- version. Don't remove this comment. -->
 	<type>war</type>
 </dependency>
 
@@ -55,11 +52,24 @@ Say you want to use entando-plugin-jpmail as a dependency.
 <dependency>
 	<groupId>org.entando.entando.plugins</groupId>
 	<artifactId>entando-plugin-jpmail</artifactId>
-	<version>3.0.0</version><!-- version. Don't remove this comment. -->
+	<version>1.5.0</version><!-- version. Don't remove this comment. -->
 	<type>jar</type>
 	<classifier>classes</classifier>
 	<scope>provided</scope>
 </dependency>
+
+<!-- 
+     This is for having the sql scripts for production use, to a project based on Entando. 
+     The Plugin itself won't use it, but will bring along the dependency when it's itself 
+     added as a dependency to a project based on Entando. 
+-->
+<dependency>
+	<groupId>org.entando.entando.plugins</groupId>
+	<artifactId>entando-plugin-jpmail</artifactId>
+	<version>1.5.0</version><!-- version. Don't remove this comment. -->
+	<type>zip</type>
+	<classifier>misc</classifier>
+</dependency>		
 
 <!-- 
      This is used at compile time for the tests.
@@ -67,14 +77,24 @@ Say you want to use entando-plugin-jpmail as a dependency.
 <dependency>
 	<groupId>org.entando.entando.plugins</groupId>
 	<artifactId>entando-plugin-jpmail</artifactId>
-	<version>3.0.0</version><!-- version. Don't remove this comment. -->
+	<version>1.5.0</version><!-- version. Don't remove this comment. -->
 	<type>jar</type>
 	<classifier>tests</classifier>
 	<scope>test</scope>
 </dependency>
 
+<!-- 
+     The same as above ("<classifier>misc</classifier>"), but the sql is for testing where 
+     above is for production use.
+-->
+<dependency>
+	<groupId>org.entando.entando.plugins</groupId>
+	<artifactId>entando-plugin-jpmail</artifactId>
+	<version>1.5.0</version><!-- version. Don't remove this comment. -->
+	<type>zip</type>
+	<classifier>misc-test</classifier>
+	<scope>test</scope>
+</dependency>
 ```
-2. Done!
+2. Done!     
    Go try some mvn commands :)
-
-> RIMOSSO: riferimento agli artifact zip MODIFICATO: versione del plugin mettere ${entando.version} o suggerire che si può fare?
