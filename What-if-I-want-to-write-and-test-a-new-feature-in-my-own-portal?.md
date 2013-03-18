@@ -1,7 +1,4 @@
 # What if I want to write and test a new feature in my own portal?
-
->WARNING: this guide is currently under revision for the release of Entando 3.2
-
 ## Writing and testing a feature which isn't using any Plugin
 No panic.
 
@@ -28,7 +25,7 @@ Say your are writing a feature that uses `entando-plugin-jpaddressbook`, here is
      dependency of type = war)  
 -->
 <dependency>
-  <groupId>org.entando.entando.plugins</groupId>
+	<groupId>org.entando.entando.plugins</groupId>
 	<artifactId>entando-plugin-jpaddressbook</artifactId>
 	<version>0.0.3-SNAPSHOT</version>
 	<type>jar</type>
