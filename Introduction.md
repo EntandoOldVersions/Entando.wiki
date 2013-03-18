@@ -14,20 +14,20 @@ If you follow us on [Twitter](http://twitter.com/#!/EntandoSrl), [Facebook](http
 
 We are uploading and arranging the materials so to meet the needs of the newcomers:
 
-In the **General documentation** section are listed the following guides:
- - **[[Migration from Entando 3.0 to 3.2 | migration from entando 3 dot 0 0 to 3 dot 2 0]]**  
+In the **General documentation** section are listed the following guides:  
+- **[[Migration from Entando 3.0 to 3.2 | migration from entando 3 dot 0 0 to 3 dot 2 0]]**  
   This step by step guide shows the procedure to port the core of your Entando 3.0 installation to version 3.2
-  - **[[Setup a Java development environment for the Entando Platform]]**  
+- **[[Setup a Java development environment for the Entando Platform]]**  
     This document explains how to setup a development environment for Java developers. Those who are approaching "Entando" for the first time will find all the software needed in the first place to _run_, and then a few configuration hints to develop _on_ the Entando platform.
-  - **[[The Entando model]]**  
+- **[[The Entando model]]**  
     This is an overall view of the model of the platform. Users, Groups, Contents etc. are introduced from an high level perspective, without going too deep in the subject.
-  - [[Build an Entando portal]]  
+- [[Build an Entando portal]]  
   The material contained in this page resumes some of the concepts already seen in the Entando Model, to deepen subjects such as Pages, Contents and Showlets; the aim is to provide quick information to build a portal.
-  - **[[Pattern for application services creation and integration]]**  
+- **[[Pattern for application services creation and integration]]**  
   This developers-oriented document shows the way and the conventions adopted to create Application Services in the Entando core.
-  - **[[Plugin Pattern]]**  
+- **[[Plugin Pattern]]**  
   This guide explains how to create applications services in form of Entando plugins.
-  - **[[Entando Rest API Engine|Entando REST API Engine]]**  
+- **[[Entando Rest API Engine|Entando REST API Engine]]**  
 This guide shows how to implement a REST based service
 
 In the **Community Plugins** section we are going to list the plugins made available for the community.
@@ -92,3 +92,6 @@ All our effort is aimed at building a community so we always try our hardest to 
 All the relevant questions in the Google Groups will be included in the FAQ section
 
 [top](#intro)
+
+
+>TODO: capire come si relazionano **Entando: unexpected journey** con __How to start my own portal based on mavenized Entando__
