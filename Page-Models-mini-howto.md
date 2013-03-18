@@ -1,5 +1,7 @@
 # Page Models in Entando mini-howto
 
+>WARNING: this guide is currently under revision for the release of Entando 3.2
+
 ***How to configure Page Models with some real-life examples***
 
 
@@ -72,7 +74,7 @@ _home_,  *internal_2columns*
 ```xml
 <frames>
   <frame pos="0">
-		<descr>Language</descr>
+    <descr>Language</descr>
 		<defaultShowlet code="lang" />
 	</frame>
 	<frame pos="1">
