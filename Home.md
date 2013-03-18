@@ -13,7 +13,7 @@ The impatient (that is, those who knows that is tremendously easy to setup a por
 * [[Entando REST API]]
 
 ## Some quick links and use cases:
-* [[Entando: an unexpected journey | entando:-an-unexpected-journey]]
+* [[Entando: an unexpected journey | entando:-an-unexpected-journey]] (build a portal from scratch)
 * [[How to start my own portal based on _mavenized_ Entando|How to start my own portal based on mavenized Entando]]
 * [[How to add some Plugins to my own portal based on _mavenized_ Entando|How to add some Plugins to my own portal based on mavenized Entando]]
 * [[What if I want to write and test a new feature in my own portal?|What if I want to write and test a new feature in my own portal?]]
