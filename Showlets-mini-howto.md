@@ -1,5 +1,7 @@
 ***Showlet creation and basic information***
 
+>WARNING: this guide is currently under revision for the release of Entando 3.2
+
 <a id="top"></a> **Table of Contents** 
 
 - [About this howto](#about)
@@ -65,7 +67,7 @@ Showlets in reality are nothing but JSP fragments placed automatically by the sy
 
 For what concerns the HTML code, Showlets are best viewed as part of a complete HTML page: being said that, it is important to understand that the output of a showlet must be in harmony with the [[Page Models | Page Models mini-howto]].
 
-> IMPORTANT: It's a mistake to include an entire HTML page in a showlet JSP: this would result, for example, in the tag \<head\> or \<body\> being opened within the body of the page (that of the Model)!
+>It's a mistake to include an entire HTML page in a showlet JSP: this would result, for example, in the tag \<head\> or \<body\> being opened within the body of the page (that of the Model)!
 
 From a technical point of view a Showlet is composed by:
 
@@ -167,7 +169,7 @@ The most noticeable example is the _jacms_ plugin, bundled with Entando, which p
 
 This chapter briefly shows some custom tags available for use in the showlets.
 
->Important: this chapter does not apply to **Internal Servlet** showlets whose functionality is provided by another servlet and might use different tags_
+>This chapter does not apply to **Internal Servlet** showlets whose functionality is provided by another servlet and might use different tags_
 
 ### <a id="wp_url"></a> URL
 
@@ -383,7 +385,7 @@ The following code is used to list the last five Content Type of type NEW which 
 <jacms:contentList listName="listNewsVar" contentType="NEW"
   category="sport">
   <jacms:contentListFilter key="Data"
-		attributeFilter="true" order="DESC" />
+    attributeFilter="true" order="DESC" />
 	<jacms:contentListFilter key="Title"
 		attributeFilter="true" order="ASC" />
 </jacms:contentList>
