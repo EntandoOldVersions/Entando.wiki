@@ -99,8 +99,7 @@ You are done! You can verify the correct installation of the plugin going to the
 
 From now we will use the name *myportal* when referring to your deployed Entando application or, in other words, to the artifact ID of the deployed portal.
 
-All Entando plugins can be downloaded from the Maven Central repository
-([http://search.maven.org/\#search|ga|1|entando-plugin](http://search.maven.org/#search)), just filter by code and by version.
+All Entando plugins can be downloaded from the [Maven Central repository](http://search.maven.org/#search|ga|1|entando-plugin), just filter by code and by version.
 
 To install jpactionlogger in a production environment two files are needed: [entando-plugin-jpactionlogger-3.0.0.war](http://search.maven.org/remotecontent?filepath=org/entando/entando/plugins/entando-plugin-jpactionlogger/3.0.0/entando-plugin-jpactionlogger-3.0.0.war) and [entando-plugin-jpactionlogger-3.0.0-misc.zip](http://search.maven.org/remotecontent?filepath=org/entando/entando/plugins/entando-plugin-jpactionlogger/3.0.0/entando-plugin-jpactionlogger-3.0.0-misc.zip); we will refer to these file as WAR and ZIP package, respectively.
 
