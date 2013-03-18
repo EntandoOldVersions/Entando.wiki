@@ -24,6 +24,9 @@ This journey through Entando is exspecially tailored for a Linux development env
 
 We will be using Entando 3.2, which comes with an awesome lot of improvements we'll take advantage of.
 
+Also, let me suggest you not to skim through this guide like a Squirrel looking for acorns. Take your time, read carefully, relax, and enjoy the ride.  
+There's nothing really difficult on the road ahead.
+
 In your backpack, you will need:
 
 * [Maven 2.2.1](http://maven.apache.org/) 
@@ -133,12 +136,21 @@ Sure enough, you could argue that adding a slightly different Page Model with it
 So add the proper XML snippet to the `pom.xml`, maybe just near `entando-page-bootstrap-hero` for increased order, like this:
 
 ```xml
+    <!-- 
+        This one is already in the pom.xml and it's here in this XML snippet
+        just to show you a good place where to put the next one
+    -->
     <dependency>
       <groupId>org.entando.entando.bundles.pages</groupId>
       <artifactId>entando-page-bootstrap-hero</artifactId>
       <version>${entando.version}</version>
       <type>war</type>
     </dependency>
+    
+    <!--
+        This is the NEW Page Bundle, and the ONLY one you actually are
+        supposed to add to myportal right now
+    -->
     <dependency>
       <groupId>org.entando.entando.bundles.pages</groupId>
       <artifactId>entando-page-2columns-left</artifactId>
