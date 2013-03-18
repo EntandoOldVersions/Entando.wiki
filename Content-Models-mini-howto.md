@@ -1,7 +1,5 @@
 # Content Models mini-howto
 
->WARNING: this guide is currently under revision for the release of Entando 3.2
-
 ***What Content Models are and how to configure them***
 
 <a id="top"></a> **Table of Contents**
@@ -255,7 +253,7 @@ simply **CNG** -
 ```xml
 <contenttype typecode="CNG" typedescr="Contenuto generico"
   viewpage="contentview" listmodel="11" defaultmodel="1">
-  <attributes>
+	<attributes>
 		<attribute name="Title" attributetype="Text" required="true" />
 		<attribute name="Abstract" attributetype="Longtext" />
 		<attribute name="Body" attributetype="Hypertext" />
