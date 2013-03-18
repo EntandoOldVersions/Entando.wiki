@@ -15,6 +15,8 @@ If you follow us on [Twitter](http://twitter.com/#!/EntandoSrl), [Facebook](http
 We are uploading and arranging the materials so to meet the needs of the newcomers:
 
 In the **General documentation** section are listed the following guides:
+ - **[[Migration from Entando 3.0 to 3.2 | migration from entando 3 dot 0 0 to 3 dot 2 0]]**  
+  This step by step guide shows the procedure to port the core of your Entando 3.0 installation to version 3.2
   - **[[Setup a Java development environment for the Entando Platform]]**  
     This document explains how to setup a development environment for Java developers. Those who are approaching "Entando" for the first time will find all the software needed in the first place to _run_, and then a few configuration hints to develop _on_ the Entando platform.
   - **[[The Entando model]]**  
