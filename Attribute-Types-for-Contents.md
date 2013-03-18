@@ -1,7 +1,5 @@
 # Attribute types for Content Models
 
->WARNING: this guide is currently under revision for the release of Entando 3.2
-
 ***Attributes available to create Content Types in the Entando platform***
 
 
