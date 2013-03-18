@@ -24,7 +24,7 @@ This journey through Entando is exspecially tailored for a Linux development env
 
 We will be using Entando 3.2, which comes with an awesome lot of improvements we'll take advantage of.
 
-Also, let me suggest you not to skim through this guide like a Squirrel looking for acorns. Take your time, read carefully, relax, and enjoy the ride.  
+Also, let me suggest you not to skim through this guide like a squirrel looking for acorns. Take your time, read carefully, relax, and enjoy the ride.  
 There's nothing really difficult on the road ahead.
 
 In your backpack, you will need:
@@ -176,26 +176,33 @@ Ok, actually it will be exactly as **I** want it. But if everything goes as expe
 > **Pro Tip**
 >
 > I wrote a bunch of useful Bash aliases, which you can find here:
-> https://gist.github.com/trumbitta/2312873
+> [https://gist.github.com/trumbitta/2312873](https://gist.github.com/trumbitta/2312873)
 >
 > I, for one, use `entando-start` every time, and with tab-completion it feels like heaven.
 
 ## Structure
 ### Home sweet home (Alabama)
-First of all, sign in to enter the Administration Area.  
-There's a link in the placeholder page your browser is currently showing.
+First of all, sign in to enter the Administration Area.
 
+There's a fairly big green button just front and center in the placeholder page your browser is currently showing.  
+It's there to ease the very first access to the Administration Area, and soon it will be gone, so use it while there is time!
+
+> **Pro Tip**
+>
+> The Administration Area can always be reached from  
+> [http://localhost:8080/myportal/do/login](http://localhost:8080/myportal/do/login)  
+> and it comes in two flavors:
+>
+> - Choose `Normal` for a strictly accessible interface
+> - Choose `Advanced` for a more powerful and modern experience
+>
+> The following are the default credentials of the hard-coded admin user:
 ```
     username: admin
     password: adminadmin
 ```
-
-> **Pro Tip**
->
-> The Administration Area comes in two flavors:
->
-> - Choose `Normal` for a strictly accessible interface
-> - Choose `Advanced` for a more powerful and modern experience
+> **PLEASE PLEASE PLEASE change the password before going out in the big scary wild web**!  
+> At any time, you can change the password going in the Administration Area as `admin`, opening the top right dropdown menu, and choosing `My Profile`.
 
 Proceed to the `Pages` section, select `Home` from the Page Tree and then `Edit`.  
 Change the Page Model to one of the two coming from the installed Bundles: `Bootstrap - Hero Unit`, check `Apply default Widgets`, then `Save`.
@@ -249,7 +256,8 @@ I'll keep it straight and short this time, to help you feel like you really just
 3. Put the Widget `News - Latest News` in `Side 1`
 4. Beer
 
-Back to the public side of `myportal` you'll find a list of News ordered by descending Date, each with its own `View Details` button, the whole thing ending with an `Archive` button.
+Back to the public side of `myportal` you'll find a list of News ordered by descending Date, each with its own `View Details` button, the whole thing ending with an `Archive` button.  
+Take mental note of the actual presence of the two buttons, because you are going to use them pretty soon.
 
 Supplying proper target Pages for those buttons, it's the goal of the next section.
 
@@ -352,6 +360,18 @@ Cool. Now go and do it all also for the Generic Content.
 No need to hurry, take your time.  
 I'll still be here when you come back.
 
+Seriously :) this is not optional.
+
+#### WYSIWYG,IYAI (What You See Is What You Get, If You Activate It)
+Entando has always cared about Web Accessibility, and that is expecially true when you take a good look at its Administration Area, *Normal* flavor.
+
+This is way we chose not to activate the great [CKEditor](http://ckeditor.com/) by default.
+
+But it is just a few clicks away. Go ahead and activated it now:  
+* `Administration Area` → `Settings` 
+* `Miscellaneous` → `Choose the Hypertext Editor:` → `CKEditor`
+* `Save`
+
 #### Strippers gonna strip
 As you may have noticed wandering through the public side of `myportal`, when you are logged in and a Content is directly or on-the-fly published via `Contents - Publish a Content`, a nice purple `Edit` button appears on the top left of the Content.  
 Using it, will gracefully land you in `Administration Area` → `Contents` → `Edit Content`, where you can - wait for it - edit that Content.
@@ -402,7 +422,7 @@ There are a bunch of ways to accomplish this. Here's the easiest one:
 
 1. Launch `myportal` with Jetty
 2. Copy  
-`/target/tmp/entando-page-bootstrap-hero-3_2_0-SNAPSHOT_war/WEB-INF/aps/jsp/models/entando-page-bootstrap-hero.jsp`  
+`/target/tmp/entando-page-bootstrap-hero-3_2_0_war/WEB-INF/aps/jsp/models/entando-page-bootstrap-hero.jsp`  
 into  
 `/src/main/webapp/WEB-INF/aps/jsp/models/entando-page-bootstrap-hero.jsp`
 3. Stop and relaunch Jetty to make it aware of the new file
@@ -442,7 +462,8 @@ That's because the best place where to put the new stylesheet is not the file we
 Try this instead:
 >
 > 1. Delete the new `<link>` element from `entando-page-bootstrap-hero.jsp`
-> 2. Open all the `lesscss.jsp` files you find in `/src/main/webapp/WEB-INF/aps/jsp/models/inc/lesscss-active` and `/src/main/webapp/WEB-INF/aps/jsp/models/inc/lesscss-available` and subdirectories. There must be a total of 4 files to edit.
+> 2. Open all the `lesscss.jsp` files you find in `/src/main/webapp/WEB-INF/aps/jsp/models/inc/lesscss-active` and `/src/main/webapp/WEB-INF/aps/jsp/models/inc/lesscss-available` and subdirectories.  
+There must be a total of 5 files to edit.
 > 3. Put the new `<link>` element inside each of those files, just between the `<link>` for `bootstrap` and the one for `bootstrap-responsive` (or just `responsive`).  
 That will override the look and feel of Bootstrap, while preserving the responsive part.
 
