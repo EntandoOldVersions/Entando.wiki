@@ -72,13 +72,13 @@ Add the following snippet inside the dependencies, having care to modify the ver
     <dependency>
         <groupId>org.entando.entando.plugins</groupId>
         <artifactId>entando-plugin-jpactionlogger</artifactId>
-        <version>3.0.0</version><!-- version. Don't remove this comment. -->
+        <version>${entando.version}</version><!-- version. Don't remove this comment. -->
         <type>war</type>
     </dependency>
     <dependency>
         <groupId>org.entando.entando.plugins</groupId>
         <artifactId>entando-plugin-jpactionlogger</artifactId>
-        <version>3.0.0</version><!-- version. Don't remove this comment. -->
+        <version>${entando.version}</version><!-- version. Don't remove this comment. -->
         <type>zip</type>
         <classifier>misc</classifier>
     </dependency>
