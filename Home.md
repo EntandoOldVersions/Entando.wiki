@@ -5,6 +5,7 @@ The impatient (that is, those who know that it is tremendously easy to setup a p
 
 
 ## General documentation
+* [[Migration from Entando 3.0 to 3.2 | migration from entando 3 dot 0 0 to 3 dot 2 0]]
 * [[Setup a Java development environment for the Entando Platform]]
 * [[The Entando Model]]
 * [[Build an Entando portal]]
