@@ -1,454 +1,724 @@
-# The Entando Model
+# Pattern for application services creation and integration
 
-***Conceptual model of the Entando Platform***
+>WARNING: this guide is currently under revision for the release of Entando 3.2
+
+***How to add application services to the Entando platform***
 
 
 <a id="top"></a> **Table of Contents**
 
+- [Scope of the document](#scope)
+  - [Intended audience](#audience)
+  - [Prerequisites](#prereq)
 - [Introduction](#introduction)
-- [Contents](#contents)
-  - [Content Type](#content_type)
-  - [Content Attributes](#content_attributes)
-  - [Content Models](#content_models)
-- [Pages](#pages)
-  - [Page models](#page_models)
-  - [Showlets](#showlets)
-- [Resources](#resources)
-  - [Resource types](#res_types)
-- [Categories](#categories)
-  - [Categorized contents](#categ_contents)
-  - [Categorized resources](#categ_resources)
-- [User management](#user_manag)
-  - [Users](#users)
-  - [Permissions](#permissions)
-  - [Roles](#roles)
-  - [Groups](#groups)
-- [Plugin](#plugin)
-  - [PurePlugin](#plugin_pur)
-  - [Modifications](#plugin_mod)
+  - [Architectural model](#arc_model)
+  - [Portal View](#port_view)
+  - [Administration View](#admin_view)
+  - [Distribution of the components of the system layers](#layers)
+- [How to create an Entando service](#create)
+  - [Business Layer and Data Layer](#data_layer)
+  - [Implementation](#implementation)
+      - [Example of a possible init method](#ex_init)
+      - [Example of the name definition of the manager through a constant](#ex_man)
+      - [Example of a possible DAO Class](#ex_dao)
+      - [Example of a complete bean declaration](#ex_bean)
+  - [jUnit tests for the Data Layer and Business Layer](#junit)
+  - [How to extend existing Entando Managers](#extend)
+      - [Example of a possible extension of the core UserManager](#ex_ext)
+  - [Presentation Layer - Administration Area](#admin_area)
+  - [Implementation](#implement)
+  - [Internationalization and localization](#local)
+  - [Testing Actions with jUnit](#test)
+  - [Creation of the JSP for the Administration area](#jsp)
+      - [Example of the Card service JSP](#ex_card)
+  - [Creation of a new voice in the Administration Area](#new)
+  - [Modifying the existing administration area interfaces](#modify)
+
+## <a id="scope"></a> Scope of the document
 
 
-## <a id="introduction"></a> Introduction to Entando
+The aim of this document is to give a detailed description of the
+architectural model of Entando 3.2 and the steps to follow to create a
+new application service.
+
+### <a id="audience"></a> Intended audience
 
 
-Entando is an integrated open source enterprise portal platform and content management system. It has been successfully adopted in many demanding public and private sector projects, which have high functional and legal requirements for accessibility, ease of use and mobility. Its agile, modern and user-centric platform is designed for building custom web portals quickly, which can be easily integrated with other systems and changed in line with end-user demands. It’s open source technology means that modules or entire portals can be shared and reused throughout organizations.
+This document is for developers aiming to build a new *application
+Service* for Entando 3.2.
 
-This document briefly describes the elements that are the foundations of
-Entando platform:
+### <a id="prereq"></a> Prerequisites
 
--   Content, Content Models and Categories
 
--   Pages, Pages Tree and Page Models
+In order to take the maximum advantage of the present document, it is
+necessary to have a basic knowledge about: the Java platform, the Apache
+Tomcat servlet container.
 
--   Resources
-
--   Showlets
-
--   Links
-
-  
-  
-
-Please note that some of the elements above belongs to the *core* of the platform – e.g. The Pages Tree – others are specific to the Content Management System which is a *plugin* (whose code is **jacms**) bundled with the platform. For the purpose of this document we will treat them organically without making distinctions between core and plugin elements.
-
-Another important aspect to consider is that Entando makes an extensive use of XML to represent the vast majority of the elements of the list above: some of them need to be inserted manually in the database (for example the definition of Showlets and Page Models) other are created transparently from the administration interface (e.g. Contents and Content Types). In this document we give a definition of each of these elements and when possible their XML structure as found in the database.
+You are also required to fully understand what Struts² and Tiles
+framework are because they are extensively used within the system: in
+this respect we won't analyze the code in detail; this makes the present
+document more of a step-by-step recipe to cook new services.
 
 [top](#top)
 
-## <a id="contents"></a> Contents 
+## <a id="introduction"></a> Introduction
 
 
-In Entando a **Content** is a set of information built using the so-called **Content** **Attributes**: a Content Attribute carries a primitive information of a given type. The organization of Content Attributes results in a structure called **Content** **Type**.
+We define the Entando Manager as a part of the Entando Core which
+implements a basic system funtionality. A Manger is also the main
+handler of that particular functionality.
 
-The “atomic” information carried by a Content Attribute might support multiple language or not, depending on the nature of the data itself; in the first case we have a *multilanguage* attribute, *monolanguage* otherwise.
-
-It is important to note that a Content is a pure information: a content never carries information on how it is rendered to the external world: this is a task of **Content Models**.
-
-In other words, a Content Type describes the pure information carried by a content, the Content Model describes how it is rendered: as a consequence every Content has only one Content Type, but it might have
-several Content models.
-
-  
+Services are divided in two groups, basic services and CMS services;
+please note that CMS services are served by the jACMS plugin which is
+provided in bundle with Entando itself.  
   
 
-### <a id="content_type"></a> Content type
+The basic services comprehend:  
+  
+
+-   **AuthenticationProviderManager**: authenticator service..
+-   **BaseConfigManager**: configuration service. Load the configuration parameters from system database, making it available to the invoker.
+-   **CacheManager**: cache handler service.
+-   **CategoryManager**: category handler service.
+-   **ControllerManager**: this service supervises the execution of a request coming from the client.
+-   **GroupManager**: group handler.
+-   **I18nManager**: this service returns the localized strings upon request
+-   **KeyGeneratorManager**: this service superintends the generation of primary keys
+-   **LangManager**: this service handles the various languages of the system
+-   **NotifyManager**: event notification dispatcher service
+-   **PageManager**: page handler
+-   **PageModelManager**: this service handles the various page models
+-   **RoleManager**: role manager
+-   **ShowletTypeManager**: this service manages the showlets (ShowletTypes) types defined in the system
+-   **UrlManager**: this manager creates a URL to page of the Portal from essential information
+-   **UserManager**: account manager
+-   **ShortcutManager**: this manager handles the shortcuts of the main page of the administration view
+-   **APICatalogManager**: Catalogue of the resources that can be served through REST API.
+-   **OAuthConsumerManager**: handles system API consumers  
+-   **ContentManager**: contents manager
+-   **ContentPageMapperManager**: this service manages the map of the contents published in the pages of the portal
+-   **LinkResolverManager**: this manager resolves the symbolic links
+-   **ResourceManager**: resources (audio, video, images etc.) handler
+-   **SearcheEngineManager**: this service creates the indexes of all the objects which will be later parsed by the search engine.    
+
+The services defined in the system are initialized during system
+start-up through the Factory provided by the Spring Framework.
+
+  
+
+It's worth noting that each service has one and only one instance. The
+invocation of a service can be obtained in either two ways: through the
+"Dependency Injection" technique favored by Spring or using the
+appropriate elements of the system like `ApsWebApplicationUtils`.
+
+  
+Every Entando manager is described through a specific interface and
+every object class accesses a service *always* using the appropriate
+interface and *never* invoking the class directly.
+
+The manager is the only linking point between the system data -whatever
+their origin is- and the functionality which uses them.  
+An example of service is the `PageManager` which manages the tree of the
+portal pages. Every operation involving the pages, such as addition,
+removal, displaying and so on is handled by the PageManager.
+
+  
+
+### <a id="arc_model"></a> Architectural model
+
+Before moving on is important to describe the tree layers that compose
+architectural model of Entando:
+
+-   **Data Access Layer**: It is composed by all the elements which superintend the Persistence Layer. The main component are the DAO classes (Data Access Object) which are the only linking element between the platform and the data sources (Database, Filesystem, LDAP service directory etc.)
+
+-   **Business Layer**: This is the core of the system. Here the concept of Entando service as manager of every macro functionality, takes place. This layer is built upon the Spring Framework, whose listener, during the system start-up, initializes all the services and injects them in the web application context as beans. The Business Layer utilizes the Data Access layer to get the data needed, gives to the higher layer (the Presentation layer) the elements to display and supports it in the execution of actions.
+
+-   **Presentation Layer**: the aim of this layer is to build the graphic interfaces which represent the mean through which the users interact with the system. This layer gives a pure View layer (that is, a JSP without any business logic) and a "slim" controller (which checks the consistency of the data submitted and serves the data produced); both of them provide support to the layer below, the Business Layer. In the Entando platform this layer is divided in two parts:
+  1.  the Portal View, referred to as Front-end
+  2.  the Administration View referred to as Back-end  
+  _These views, which differs by functionality and architecture, are
+completely independent from each other_.
+
+Every application service must be developed in the total respect of the
+architectural schema above, placing every part in the right layer. The
+presence of the elements of the new service in all of the three layers
+depends on characteristics of the service itself. The typical service
+which needs the usual addition, removal, editing and searching
+operations will have elements in each layer - take as reference the
+"Personal Card" management service explained further in this document
+and found implemented in the "Portal Example" demo.   
+Moreover the "Personal Card" service has customized elements in the
+"View" layer, both in the Portal and the Administration area. The LDAP
+plugin, on the contrary, has elements in the Business layer only.
+
+### <a id="port_view"></a> Portal View
+
+This is the part of the presentation layer where the results of the
+queries to system services are displayed mainly through the Showlets.
+Showlets are the preferred method to use to make the system services
+interact with users. The tasks of the Portal View are to provide
+services based on the current user permissions (every element of the
+Portal Layer incorporates the rules which govern the access to services)
+and to serve content as fast as possible (using content caching
+mechanism).  
+The portal view is handled by a specialized servlet (ControllerServlet)
+whose primary target is to invoke a precise succession of services
+(coherency of the URL, user privilege checks etc) which will finally
+result in the rendering of the requested page.
+
+### <a id="admin_view"></a> Administration View
 
 
-The **Content Type** groups together all contents with a similar structure that use the same set of editing operations in the administration area and the same Content Model in the portal (or front-end).
+This is the area reserved for administration of the various elements of
+the Portal (Pages, Contents, Resources etc.) whose access is reserved to
+a restricted pool of users.  
+The view of the Adminstration Area (comprehensive of the controller
+logic) has been completely redesigned: the reference framework, firmly
+tied to the Spring framework, is now Struts².  
+The View has been modified to met the (Italian) Public Administration
+requisites of accessibility - taking as a firm point the respect of
+*all* the W3C standards.
 
-An example of content type can be a News, an Article, etc. Each content type is defined, in the system configuration, by set of attributes (id, description, etc.) and by the list of content attributes.
+### <a id="layers"></a> Distribution of the components of the system layers
 
-The content types available in the system must be declared and defined using XML in the table *sysconfig*, item *contentTypes*. The structure of the content type is the following:
+The source files and certain supporting elements (eg. the static
+resources and the templates directories etc.), are enclosed in two
+packages:
+
+-   **com.agiletec.aps** : here can be found all the elements of the Data Access Layer, Business and presentation Layer (the last *limited* to the Portal View only)
+-   **com.agiletec.apsadmin** : this package contains all the elements need to manage the presentation layer of the Administration View
+
+A similar division exists in the directory `WEB-INF` of the web
+application: here are contained, including the supporting folders, the
+usual `aps` (which contains all the JSP and the TLD files of the Portal
+View layer) and `apsadmin` (containing all the JSP files belonging to
+the Administration Area).
+
+[top](#top)
+
+## <a id="create"></a> How to create an Entando service
+
+The following paragraphs explains in detail how to create a new service
+in the Entando 3.2 platform.
+
+The main objective of the present document is to allow the
+Entando-Developers a fast development of new services to *integrate*
+with existing ones, without modifying the Base Core sources (java
+classes, JSP files, configurations, etc).
+
+For the purpose of this document we use the Personal Card Service (or
+simply `Card`) as example: you can find the actual code in the project
+**portalExample** in our [Github page](https://github.com/entando/portalexample).  
+You are strongly advised to consult the implemented code as you proceed
+reading on, to have a look to the code in its entirety.
+
+### <a id="data_layer"></a> Business Layer and Data Layer
+
+
+During the process of the creation of a new service, the following
+procedure starts from the implementation of the Business and Data Layer
+of the new functionality.
+
+Active elements: the classes involved are
+*\<NAME\_OF\_THE\_HANDLED\_OBJECT\>Manager* (the name of the service)
+which must extend the AbstractService class. In a similar manner, if the
+DAO classes are needed, the *\<NAME\_OF\_THE\_HANDLED\_OBJECT\>DAO* must
+extend the `AbstractDao` class.
+
+### <a id="implementation"></a> Implementation
+
+Create the package, external to the core classes, respecting the same
+schema used by the core.
+
+For instance, if the new service is called *Card*, the resulting name
+will be  `org.entando.entando.<PROJECT_NAME>.aps.system.services.card.CardManager`.
+
+Create an interface, namely known as *service signature*, which respects
+the following syntax `I<NAME_OF_THE_HANDLED_OBJECT>Manager`.
+
+A proper name for the manager interface name is `ICardManager`
+
+This interface includes all the public methods (and the constants, if
+present) of the service which will be accessible from the outside.
+*Every use of the implemented methods must happen through the invocation
+of this interface.*
+
+Create the class of the service
+`<NAME_OF_THE_HANDLED_OBJECT>Manager `which extends in turn the
+`AbstractService` and implements the methods declared in the interface
+declared above.
+
+An example of Card's manager class is the following:
+
+```
+   public class CardManager extends AbstractService implements ICardManager {
+      ....
+   }
+```
+
+
+Take care to implement the `init` method of the abstract service (which
+allows the correct initialization of the service), and the methods
+declared in the interface properly.
+
+#### <a id="ex_init"></a> Example of a possible init method
+
+```
+  /**
+   * Service initialization
+   */
+   public void init() throws Exception {
+        .....
+   }
+```
+
+Add, in the class (or interface) `<PROJECT_NAME>SystemConstants`
+contained in a sub-package `aps.system` of the project, the constant
+`<NAME_OF_THE_HANDLED_OBJECT>_MANAGER` which uniquely identifies the
+name of the service within the project
+
+#### <a id="ex_man"></a> Example of the name definition of the manager through a constant
+
+```
+  public interface MyProjectSystemConstants {
+  
+      public static final String CARD_MANAGER = "CardManager";
+      .......
+  }
+```
+
+
+Now we have to add the service in a new configuration file, which will
+be later parsed by Spring.  
+The configuration files must be inserted in a directory under
+`/main/resources/spring/<PROJECT_NAME>/aps/managers/` following the same
+pattern used for the configuration files of the core.
+
+The new manager must be inserted in the Spring context using a syntax
+similar to the one shown below:
 
 ```xml
-<contenttypes> 
-   <contenttype typecode="____" typedescr="____" viewpage="____" listmodel="___" 
-     <attributes> 
-      <attribute name="____" attributetype="____" /> 
-      .............. 
-     <list name="_____" attributetype="____" nestedtype="___" /> 
-     .............. 
-     </attributes> 
-    </contenttype> 
-    <contenttype .......... > 
-    ......... 
-    </contenttype> 
-    ........ 
-    </contenttypes> 
+  <bean id="CardManager"
+    class="org.entando.entando.<PROJECT_NAME>.aps.system.services.card.CardManager"
+    parent="abstractService" >
+  </bean>
+```
+
+Please note the bean id “CardManager”: this is the constant value
+defined previously.
+
+*Important!* Care must be taken in the definition of the bean since it
+must *not*match any other existing ID in the system, unless we intend to
+extend an existing service on purpose.
+
+At this point we have to make the system aware of the new service by
+instructing Spring to load every XML file in the configuration
+directories of your service.  
+This is typically done editing the file `/main/webapp/WEB-INF/web.xml`
+and adding to the attribute `param-value` of the parameter
+`contextConfigLocation` the following file pattern string  
+`classpath*:spring/<PROJECT_NAME>/aps/**/**.xml`   
+This definition must be added in the last position.
+
+The same pattern must be inserted in method `getSpringConfigFilePaths`
+of the class in
+`/test/java/org/entando/entando/<PROJECT_NAME>/<PROJECT_NAME>ConfigUtils`.  
+This class is used to setup the proper environment for the test suites;
+again, the definition must be placed in the last position.
+
+If the new service uses a DAO (Data Access Object) so that it adds new
+elements in the Data Layer, the first thing to do is to crate an
+interface, called *DAO Signature*, using this pattern
+`I<NAME_OF_THE_HANDLED_OBJECT>DAO`.
+
+Add, in the class which implements that interface, an instance variable
+of the same type of the newly created one. This variable must have both
+getter and setter, both rigorously public like the following example
+
+```
+  public void setCardDao(ICardDAO cardDao);
+  protected ICardDAO getCardDao();
+```
+
+Create the DAO class `<NAME_OF_THE_HANDLED_OBJECT>DAO` which implements
+the interface just created. If we are willing to use a database, the DAO
+just created must extend the *AbstractDAO* class.
+
+#### <a id="ex_dao"></a>  Example of a possible DAO Class
+
+```
+  public class CardDAO extends AbstractDAO implements ICardDAO {
+    ....
+  }
 ```
   
+Inject the new DAO in the bean of the service previously described.
 
-For each Content Type are defined:
-
--   *typecode*: a unique code that distinguishes the Content Type; it must be composed by 3 alphanumeric characters
-
--   typedescr: a brief description that will appear during the creation of the Content in the Administration area
-
--   viewpage: the code of the page prepared to display the complete content. This is also the default page for the so called on-the-fly publication.
-
--   listmodel: code of the Content Model used to display the content as an item in a list
-
--   defaultmodel: code of the default Content Model
-
-
-*listmodel* and *default* model deserve an explanation: both are the codes (or id) of the Content Models used to render the *same* content in two different occasions: when the content appears in a list and when the
-content is fully detailed, respectively.
-
-
-An example of the definition of a generic Content Type would be the
-following:
-
-  
-```xml
-    <contenttypes> 
-      <contenttype typecode="CNG" typedescr="Generic Content" viewpage="contentview" 
-        <attributes> 
-          <attribute name="Title" attributetype="Text" indexingtype="text"/> 
-          <attribute name="Abstract" attributetype="Longtext" indexingtype="text"/> 
-          <attribute name="TextBody" attributetype="Hypertext" indexingtype="text"/> 
-          <attribute name="Image_1" attributetype="Image" /> 
-          <attribute name="Image_2" attributetype="Image" /> 
-          <list name="RelatedLinks" attributetype="Monolist" nestedtype="Link"/> 
-          <list name="Attachments" attributetype="Monolist" nestedtype="Attach"/> 
-        </attributes> 
-      </contenttype> 
-    . . .
-    </contenttypes> 
-```
-  
-
-All the Content Types generated in the administration interface result
-in the creation of a XML structure similar to the example above:
-contents differ only by the attributes defined in their types.
-
-  
-
-### <a id="content_attributes"></a> Content Attributes
-
-
-A Content Attribute (from now on: attribute) is the basic information which form a content. Each attribute is identified, within the Content Type, by a unique name defined during configuration .
-
-For example, the content type Generic content of the [Portal Example project](https://github.com/entando/portalexample) project has the following attributes:
-
-• *Title*: multilanguage text type
-
-• *Abstract*: multilanguage textarea type
-
-• *TextBody*: hypertext type
-
-• *Image\_1*: image type
-
-• *Image\_1*: image type
-
-• *RelatedLinks*: monolist link type
-
-• *Attachments*: monolist document/attach type
-
-
-In addition, there are other content attributes (for example, attributes
-of type *Date*, *Number* etc.) useful to define custom content types.
-
-The attributes available in the system to create Content Types are
-defined in specific system configuration files.
-
-The XML declaration of an attribute has always this form:
+#### <a id="ex_bean"></a>  Example of a complete bean declaration
 
 ```xml
-<attribute|list|table name="ATTRIBUTECODE" attributetype="ATTRIBUTECODETYPE" /> 
+  <bean id="CardManager" class="org.entando.entando.projectname.aps.system.services.card.CardManager"  parent="abstractService" >
+    <property name="cardDAO" >
+      <bean  class="org.entando.entando.projectname.aps.system.services.card.cardDAO">
+        <property name="dataSource" ref="servDataSource" />
+      </bean>
+    </property>
+  </bean>
 ```
 
-please note that attributes *name* and *attributeType* are mandatory; there are other XML attributes available in addition to those above, which depend on the characteristic of the attribute itself (for example
-the attribute *Monolist*) and others which can be applied to every attribute.
+  
+ NOTE: inject the datasource having care to choose the proper reference
+between the default **portDataSource** or **servDataSource** (which always
+exist in a Entando installation) and the new data sources eventually
+created for the new service.
 
-For example the attribute *required =*[ true | false ] makes the attribute mandatory so that users are forced to specify the related value during content creation or edit; the default value is false.
+### <a id="junit"></a> jUnit tests for the Data Layer and Business Layer
 
-The *searchable =* [ true | false ] attribute will result in the value of the attribute being replicated in a table used by the internal search engine for search operations.
+Every service in the DAO must be tested in its public methods. In other
+words it's necessary to:
 
-Attributes can be subdivided in several ways depending on the characteristic of interest: they can be **simple** and **composite** or **basic** and **complex**: their description in detail is beyond the scope of the present document; for more information please consult the document **Attributes Types for Contents**.
+-   create a java class named `<PROJECT_NAME>ConfigUtils` (in the package `org.entando.entando.<PROJECT_NAME>`) which extends the class `ConfigUtils`.  
+The methods `getSpringConfigFilePaths` must be  overridden as well; you might also want to override the method `closeDataSources` too.  
+The former provides the path for the configuration files of the new service needed by Spring, the latter handles the database connection closure of the new datasources.
 
+-   create a java class `<PROJECT_NAME>BaseTestCase` (in the package `org.entando.entando.<PROJECT_NAME>.aps`) which extends the class `com.agiletec.aps.BaseTestCase`.  
+Override the method `getConfigUtils` so that it returns an instance of `<PROJECT_NAME>ConfigUtils` (that is, the class previously created).
 
-### <a id="content_models"></a> Content Models
+-   Create the test classes `Test<NAME_OF_THE_HANDLED_OBJECT>Manager` and, if needed, the `Test<NAME_OF_THE_HANDLED_OBJECT>DAO` in the package `org.entando.entando.<PROJECT_NAME>.aps.system.services.<NAME_OF_THE_HANDLED_OBJECT>`.  
+Such classes must extend the classes previously created; remember to test all the public methods of the new service. Under normal circumstances you don't have to make specific tests for the DAO methods: DAO problems will eventually emerge testing against the manager itself.
 
+To check a service we have to invoke it in every test class; this is
+done with a code similar to the following:
 
-Entando has a formatting engine based on models used to present the content (or part of it) to users: in other words, given a Content (Type!) there is a Content Model for each way it can be presented to the web.
+```
+    ImyServiceManager myServiceManager =  (ImyServiceManager)  this.getService(MyProjectSystemConstants.MY_SERVICE_MANAGER);
+```
+  
+In order to test a DAO you have to explicitly create it in the same way
+Spring does, declaring the datasource as well as the beans required as
+dependencies.  
+That is, you have to code something similar to the following code in
+your test class:
 
-Contents Models are Velocity templates and, as for contents, they are easily managed in the administration Interface.
+```
+    DataSource dataSource = (DataSource)  this.getApplicationContext().getBean("dataSourceName");
+    ...
+    MyServiceDAO myServiceDao = new MyServiceDAO();
+    myServiceDao.setDataSource(dataSource);
+```
+  
+Two databases, namely `<PROJECT_NAME>testPort` and
+`<PROJECT_NAME>testServ`, are provided for testing purposes. They
+reflect their "production" counterparts, the `<PROJECT_NAME>Port` and
+`<PROJECT_NAME>Serv`.  
+If the new service requires additional databases they all must have a
+test and a production version as well.
 
-A possible example of a Content Model *for lists* follows:
-
-```html
-<a href="$content.getContentLink()">$content.Title.text</a>
+```
+    public void testNameOfMethodToTest() {
+      ........
+    }
 ```
 
-This Content Mode is used to represent the content in a list, for example as result of a search operation: this simple but powerful configuration creates a link; the link text is taken from the *Text* attribute used as the title, whose name assigned by the administrator is
-Title.
+When creating test methods it's important to plan the restore of the
+data in the state they were prior the execution of the tests, whatever
+the result is.  
+This assures the coherence and the correctness of the following tests:
+you don't want a failed test to cause a succession of failures in
+different classes whose tests previously where successful!
+
+### <a id="extend"></a> How to extend existing Entando Managers
+
+If the newly born service alters existing managers (by either
+integrating or modifying functionalities) you are strongly advised *to
+avoid modifying the core*!  
+Create inside the package `it.<PROJECT_NAME>.aps.system.services` of
+your project, a new manager which extends the existing one. In the
+Spring configuration file of your service the ID of the service must
+perfectly match the name of the core service that we are going to
+extend.
+
+#### <a id="ex_ext"></a> Example of a possible extension of the core UserManager
+
+```xml
+  <bean id="UserManager" class="it.projectname.aps.system.services.user.UserManager" 
+      parent="abstractService" >
+    <property name="userDAO" >
+  		<bean class="it.projectname.aps.system.services.user.UserDAO">
+  			<property name="dataSource" ref="servDataSource" />
+  			<property name="encrypter">
+  				<bean class="com.agiletec.aps.util.DefaultApsEncrypter"></bean>
+  			</property>
+  		</bean>
+  	</property>
+  	<property name="configManager" ref="BaseConfigManager"/>
+  </bean>
+```
+  
+In example above, the new `UserManager` bean substitutes, having the
+same name, the one of the Entando core. Remember to insert all the
+properties found in the declaration of the core bean in the new one.
+
+### <a id="admin_area"></a> Presentation Layer - Administration Area
+
+The most of the Application services will need an administration
+interface.  
+Within the Entando core, the class which superintends the interface
+mechanism are all grouped inside the package `com.agiletec.aspadmin`.  
+This package in turn contains other sub packages organized (and
+separated) by functionality; each serves a well determined function
+whose controls are displayed in the Administration Area.  
+The new service must present the sources to manage the back-end
+interfaces developed following the same structure used in the core.
+
+### <a id="implement"></a> Implementation
+
+Create the package -outside the Core path!- respecting the schema used in Entando 3.2, as stated earlier.
+
+Suppose to have the need to create Actions to handle the Cards (defined
+in the homonym class): the resulting name of the package will be:
+`it.<PROJECT_NAME>.apsadmin.card`.
+
+Crate the java interface, also called *Action Signature*, which respects
+this pattern:
+
+`I<NAME_OF_THE_HANDLED_OBJECT>Action`.
+
+An example of possible name for the Action class would be `IcardAction`.
 
   
 
-The link will redirect the user from a list to a page where the content
-will be fully displayed: in this case a possible Content Model would be
-the following:
+This interface presents all the public methods and eventually the
+constants, which will be implemented in the service class. Every method
+presented in the interface is an action which can be executed.  
+If our service provides some search function of the object handled by
+the service we have to create an additional java interface, namely
+`I<NAME_OF_THE_HANDLED_OBJECT>FinderAction`.  
+This is the gate to the finder action class.
+
+Create the action class named `<NAME_OF_THE_HANDLED_OBJECT>Action` which
+extends the `BaseAction` and implements the interface above. If needed,
+create the finder action class which manages the search operations.
+
+Any action class must have a corresponding Spring configuration file;
+the syntax to use is close to the one shown in the example below:
+
+```xml
+  <bean id="cardAction" scope=”prototype”  
+    class="org.entando.entando.projectname.apsadmin.card.CardAction"  parent="abstractBaseAction" >
+  </bean>
+```
+
+**Important**: the scope of the bean of the action classes must be
+"*prototype*" and care must be taken when defining the bean: it must not
+match any other bean id of the core, unless we are extending an existing
+service, as we have already seen.
+
+Insert the configuration in a XML file located in
+`main/resources/spring/<PROJECT_NAME>`  
+The standard name for this file is usually `apsadmin.conf`.
+
+Once again, make Spring aware of the new action by adding the following
+string `classpath*:spring/<PROJECT_NAME>/apsadmin/**/**.xml` in the
+attribute `param-value` of the parameter `contextConfigLocation` located
+in the file /`WEB-INF/web.xml`.   
+This definition must be placed in the last position.
+
+Create, at the same level of the interfaces and classes, another XML
+file which contains the definitions of the actions previously
+implemented. These definitions follow the Struts² rules: there is one
+definition for every action which can be triggered by users from the
+user interface.
+
+````xml
+<struts>
+  <package name="projectname_do/Card" namespace="/do/Card"
+		extends="entando-default">
+    ....
+  	<action name="list" class="cardFinderAction">
+			<result type="tiles">admin.Card.list</result>
+			<interceptor-ref name="entandoDefaultStack">
+				<param name="requestAuth.requiredPermission">superuser</param>
+			</interceptor-ref>
+		</action>
+
+		<action name="search" class="cardFinderAction">
+			<result type="tiles">admin.Card.list</result>
+			<interceptor-ref name="entandoDefaultStack">
+				<param name="requestAuth.requiredPermission">superuser</param>
+			</interceptor-ref>
+		</action>
+
+		<action name="new" class="cardAction" method="newCard">
+			<result type="tiles">admin.Card.entry</result>
+			<interceptor-ref name="entandoDefaultStack">
+				<param name="requestAuth.requiredPermission">superuser</param>
+			</interceptor-ref>
+		</action>
+		....
+	</package>
+</struts>
+```
+  
+Note: the name of the Struts² package must present as prefix the name of
+the project.  
+Furthermore, we can see how Entando enforces privilege checks on backend
+interface using the various stacks:
 
   
-```
-<div class="news-2">
-  <h2>$content.Title.text</h2>
+-   `entandoDefaultStack`: this is the default for the actions of the Administration view which need specific permissions to be executed (eg. check for the user permission when accessing the Administration area). This stack does not enforce validation or range check of the submitted parameters. This stack requires the explicit declaration of the permission needed to execute the action in the requiredPermission tag.
 
-	#if ( $content.Image1.getImagePath("3")!="" )
-	<img src="$content.Image1.getImagePath("3")" alt="$content.Image1.text" />
-	#end
+-   `entandoValidationStack`: extension of the entandoDefaultStack with the addition of validation checks.
 
-	$content.Body.text
+-   `entandoFreeStack`: this stack is to be used for actions both internal and external to the Administration area, which require neither permission nor validation checks.
 
-	#if ( $content.Image2.getImagePath("2")!="" )
-	<img src="$content.Image2.getImagePath("2")" alt="$content.Image2.text" />
-	#end
+-   `entandoFreeValidationStack`: extension of the entandoFreeValidationStack stack with validation check enabled.
 
-	#if ($content.Attach.size()>0)
-	<h3>$i18n.getLabel("ATTACHMENTS")</h3>
-	<ul>
-		#foreach ($item in $content.Attach )
-		<li>
-			<a href="$item.attachPath">$item.text</a>
-		</li>
-		#end
-	</ul>
-	#end
-	#if ($content.Links.size()>0)
-	<h3>$i18n.getLabel("LINKS")</h3>
-	<ul>
-		#foreach ($item in $content.Links)
-		<li>
-			<a href="$item.destination">$item.text</a>
-		</li>
-		#end
-	</ul>
-	#end
-</div>
-```
+  
 
-[top](#top)
+Create, at the same level of the java interface and action classes, the
+appropriate XML files to define the kind and the number of validation
+checks to perform. These validation files follow the Struts2 syntax for
+the validation.
 
-## <a id="pages"></a> Pages
-
-The page in Entando is like a blank sheet, uniquely defined by its code and title. Pages are arranged hierarchically in a tree, with no exceptions.
-
-Pages in Entando consist of three main elements:
-
-• **Model**
-
-• **Property**
-
-• **Showlet configuration**
-
-In other words a *Page = Model + Property + Showlet Configuration*
-
-### <a id="page_models"></a> Page models
-
-
-The Page Model defines a characterization for the pages. Within an Entando Portal you can configure multiple page models.
-
-Each page has a single model associated; the Model is characterized by two elements:
-
-• **Scheme**: the division of the page in smaller area called frames.
-
-• **Decoration**: the look and feel of the page
-
-### <a id="showlets"></a> Showlet
-
-
-Entando is a system that operates on a centralized set of services through components called Showlets.
-
-Each showlet provides part of markup that must be incorporated in the final layout. The engine portal contains the logic control and aggregation of showlets and services. Showlets provide the ideal link between services and portal: in this regard showlets are best viewed as a simplification of portlet.
-
-The Showlet is an object used to display information and functionality or services on the pages of the Portal: each frame of the page, as defined by the Page Model, can host a different showlet.
-
-**Note**:
-
-Showlets in Entando are similar to the portlet (JSR 168 standard), but are simpler and do not follow the standard: therefore they have a different name.
-
-**Showlet = JSP model + Logic + Configuration**.
-
-[top](#top)
-
-## <a id="resources"></a> Resources
-
-
-Resources usually corresponds to information on file, which you can attach to content. Resources can be of different types (eg images, documents, etc.). Each type of resource provides a repository and tools to manage it. A resource, in general, includes several files (eg the same image in different sizes, or a document in several languages) and also support attributes (eg file name, extension, etc..).
-
-A resource is a set of objects on file that form a logical unit. The different files of a resource represent different "instances" or "views" or "versions", for example, different sizes or cuttings of a picture.
-
-The concept of "multiple files for the same resource" is reserved for the following cases:
-
- 1. the end user is allowed to access a single resource-file per time;
-
- 2. the context defines which resource-file have to be used.
-
-### <a id="res_types"></a> Resources types:
-
-- **Image**: multidimensional image (resource characterized by a number
-of instances/views composed by the original image and those obtained
-from resize).
-
-- **Attach**: word document, pdf, txt or similar (resource characterized by a single instance).
-
-The resource types are defined in XML format on the sysconfig table:
-
-A resource type definition example is shown below
+Create a new `<PROJECT_NAME>-struts.xml` in the directory
+`main/resource`. This file must contain all the references to the
+configuration files of the new actions of the project and is similar to
+the following example:
 
 ```xml
-<resourcetypes> 
-  <resourcetype code="Image" folder="cms/images" class="...">
-  <resourcetype code="Attach" folder="cms/documents" class="...">
-</resourcetypes>
+    <struts> <include file="org/entando/entando/projectname/apsadmin/card/card.xml"/></struts>
 ```
 
-The XML associated to an image, automatically generated is the
-following:
+
+The xml file containing the definitions of the various actions of the project must be declared in the parameter `Struts2Config` within the `main/webapp/WEB-INF/web.xml` file.  
+As always the definition must be inserted in the last position.
+
+### <a id="local"></a>  Internationalization and localization
+
+The property files reside in the same directory of the newly created Action classes and provide support for the Internationalization (i18n).  
+The Properties file must follow strictly the rules as specified in documentation released in the Struts2 framework website.
+
+In the properties files must be inserted not only the static labels of the JSP files of the user interfaces, but all the labels correlated to the validation support. These labels must be provided for all the languages supported: e.g. for English and Italian languages you must provide the files `package_it.properties` and `package_en.properties`.
+
+As for the ID of the service beans, the keys of the labels must not match any of the common resources keys contained in the files `global-messages_en.properties` and `global-messages_it.properties`.
+
+To avoid problems, you are encouraged to subdivide the labels in the following groups:
+
+-   on menu basis
+
+-   per titles (h1 e h2)
+
+-   static strings of the JSP files
+
+-   string used by the validation files
+
+### <a id="test"></a> Testing Actions with jUnit
+
+
+To create the proper environment and the classes to test new newly
+created actions you have to:  
+  
+
+-   create a java class named `<PROJECT_NAME>ConfigUtils` (or use the class used to test the manager methods) which extends the class `ConfigUtils`, in `.../src/test/java/org/entando/entando/<``PROJECT_NAME>`.  
+The methods `getSpringConfigFilePaths` and, optionally, `closeDataSources` must be extended as well.  
+The former provide the path for the configuration files of the new service needed by Spring, the latter handles the database connection closure of the new datasources.
+
+-   create a java class `<PROJECT_NAME>ApsAdminTestCase` in `.../src/test/java/org/entando/entando/<PROJECT_NAME>/apsadmin` which extends the class `com.agiletec.apsadmin.ApsAdminBaseTestCase`, then override the method `getConfigUtils` (so that it returns an instance of the class previously created) and the `setInitParameters` (so to load the definitions stored in the various Struts XML files needed to test your actions.)
+
+-   create the Action classes named `Test<NAME_OF_THE_HANDLED_OBJECT>Action` which extends the class of the previous step.  
+Here you will place and organize your unit test having care to always restore the database(if any) at the end of each test.
+
+### <a id="jsp"></a> Creation of the JSP for the Administration area
+
+All the JSP files composing the user interfaces are located in the
+directory  `main/webapp/WEB-INF/<PROJECT_NAME>/apsadmin/jsp/`.
+
+#### <a id="ex_card"></a> Example of the Card service JSP
+
+-   `cardFinder.jsp`: this is the interface for the search card service; the search itself is handled by the Action class `CardFinderAction`.
+
+-   `entryCard.jsp` generates the Card add/remove interface, handled by the Action class `CardAction`.
+
+The (JSP) interfaces must be declared inside the template called
+`main.layout` in the file `main/webapp/WEB-INF/apsadmin/tiles.xml` that
+specifies the configuration of the pages being invoked as a result of
+the action. Such configuration must obey the rules of Tiles2, a Struts2
+plugin.
+
+Define a new Tiles configuration file for the pages,
+`<PROJECT_NAME>-tiles.xml` inside the folder
+`main/webapp/WEB-INF/<PROJECT_NAME>/apsadmin/portalexample-tiles.xml`.  
+The pages must extend the `main.layout` and the single ID represent the
+result (in the form of tiles type) of every action.  
+The tiles configuration must be declared within the parameter
+`org.apache.tiles.impl.BasicTilesContainer.DEFINITIONS_CONFIG` of the
+descriptor file `web.xml` of the web application.  
+Once again, it must be placed in the last position.
+
+
+### <a id="new"></a> Creation of a new voice in the Administration Area
+
+
+To add a new element in the Plugin menu create in the directory
+`main/webapp/WEB-INF/<PROJECT_NAME>/apsadmin/jsp/common/template/` a
+file named `subMenu.jsp` which contains the new menu item referring to
+the new application service (a plugin, in this case) Then create a new
+bean (a Spring Object) with id `<SERVICE_NAME>SubMenu` that refers to
+the class `PluginSubMenuContainer`; this class has a property called
+`submenuFilePath` whose value is the path of the `subMenu.jsp` just
+created.
+
+A possible declaration of the menu is the following:
 
 ```xml
-    <resource id="444" typecode="Image"> 
-      <descr>descrizione</descr> 
-      <categories/> 
-      <instance> 
-        <size>0<size> 
-        <filename>fotografia_0.jpg</filename> 
-        <mimetype>image/jpeg</mimetype> 
-        <lenght>2.8Kb</lenght> 
-      </instance> 
-    <instance> 
-      <size>1<size> 
-      <filename>fotografia_1.jpg</filename> 
-      <mimetype>image/jpeg</mimetype> 
-      <lenght>3.8Kb</lenght> 
-    </instance> 
-    </resource> 
-    <resource id="448" typecode="Attach"> 
-      <descr>descrizione</descr> 
-      <categories/> 
-      <instance> 
-        <size>0</size> 
-        <filename>schema.pdf</filename> 
-        <mimetype>application/pdf</mimetype> 
-        <lenght>440 Kb</lenght> 
-       </instance> 
-    </resource> 
+  <bean id="cardPluginSubMenu"
+		class="com.agiletec.apsadmin.system.plugin.PluginSubMenuContainer">
+		<property name="subMenuFilePath">
+			<value>/WEB-INF/projectname/apsadmin/jsp/common/template/subMenu.jsp
+			</value>
+		</property>
+	</bean>
+```
+  
+Following carefully these steps the new menu item will be included in
+the `Plugin` menu in the administration area.
+
+### <a id="modify"></a> Modify the existing administration area interfaces
+
+If the Application service is going to modify exinsting interfaces for
+any reason (eg. integration of new modules, link or whatever) you are
+advised to *avoid any modification of the Core interfaces*. Create
+instead in the tiles configuration file `<PROJECT_NAME>-tiles.xml` a new
+definition with the same name of the core interface to override. So the
+element to modify is simply rewritten from scratch.
+
+An example of a possible redefinition of the "Pages Tree" interface
+would be to copy the following definition in the files
+`<PROJECT_NAME>-tiles.xml`:
+
+```xml
+<definition extends="main.layout" name="admin.Page.viewTree">
+  <put-attribute name="title" value="title.pageManagement" />
+	<put-attribute name="extraResources"
+		value="/WEB-INF/apsadmin/jsp/common/template/extraresources/pageTree.jsp" />
+	<put-attribute name="body"
+		value="/WEB-INF/projectname/apsadmin/jsp/page/pageTree.jsp" />
+</definition>
 ```
 
-[top](#top)
 
-##  <a id="categories"></a> Categories
+where the `admin.Page.viewTree` is the ID of the interface of the page
+tree handler.
 
-With categories the administrator can classify arbitrarily information; this classification is useful to present aggregates of information to the final users.
-
-A Category is a label that can be assigned to the information so to satisfy the need to aggregate them regardless of the type in a flexible manner. Each category has a *code* and a *title* that can be specified for every language configured in the system
-
-Every Category is inserted in a hierarchical structure organized in a tree, namely **Categories Tree**. It's possible to create other categories and branches of nested Categories.
-
-The ability to group together similar information by argument, makes possible to enlarge the concept of archive by creating sets of selected information.
-
-### <a id="categ_contents"></a> Categorized contents
+The path of the JSP must be the same of the JSP files of the interface
+to extend *with the solely exclusion* of the root directory of your
+project.
 
 
-The most common use of the categories is to prepare Contents for automatic publishing: the Contents are automatically grouped by category and then shown in the portal pages.
-
-A real use case is represented by a portal page that presents to the users all the Contents whose topic is "Sport". First a category "Sport" must be created if not available in the category tree; then you must associate the category to the target Contents. Finally you have to publish the Showlet configured to show all the contents whose topic is "Sport". The list is automatically refreshed whenever a new Content is labeled with the "Sport" category.
-
-### <a id="categ_resources"></a> Categorized resources
-
-
-As for contents, Resources can be grouped with the Categories . This is handy when the number of Resources grows (and so the Categories Tree): in the Resource archive is possible to search by categories to restrict the number of the results found.
-
-[top](#top)
-
-## <a id="user_manag"></a> User management
-
-
-The access to information and the ability to use services and perform operations are mediated by the **Permissions**, the **Roles** and the **Groups** associated to the current user.
-
-### <a id="users"></a> Users
-
-A User in Entando represents an entity which has the ability to perform operations and access to the information.
-
-The actions allowed to a certain user are given by the combination of the Roles and Groups.
-
-### <a id="permissions"></a> Permissions
-
-A *Permission* represents the authorization to perform a certain action in the portal.
-
-Entando has a number of built-in permissions that restrict the access to the CMS functions: *Content Editing* and *Supervision of Contents*, *Operations on Pages*, *Operations on Resources* e *Operations on Categories* related to the management of information.
-
-There are also a more generic Permissions like *Access to Administration Area* that affects the entire system; one of them, *All functions*, grants access to all the system services.
-
-_Note: It's important to understand that Permission are not arranged hierarchically. They only express the ability to perform a certain action._
-
-Each Permission may appear in several Roles and new ones can be further added when the system grows with its functionality.
-
-Single Permissions cannot be directly assigned to the users, but must be grouped in a Role.
-
-### <a id="roles"></a> Roles
-
-
-A *Role* is a set of Permissions. You can associate several Roles to a User using the CMS administration interface.
-
-Mixing together Permissions and Roles it is possible to finely tune the accesses and the interaction of the users with services and information.
-
-Like for Permissions, the Roles are mutually independent and cannot be hierarchically arranged.
-
-### <a id="groups"></a> Groups
-
-A *Group* is a container of Users.
-
-Groups are used to restrict or grant the access to information and services independently of the Roles of the single Users.
-
-Users may belong to several Groups; the access to the functionalities is performed on Group basis.
-
-Groups play a prominent role in the Content Redaction and in the *Pages Tree*.
-
-[top](#top)
-
-## <a id="plugin"></a> Plugin
-
-
-A plugin is is a module that adds new functionalities to Entando. The application services are implemented as Plugins; the CMS itself is a plugin!
-
-A Plugin can be classified as:
-
-• **PurePlugin**
-
-• **Modification**
-
-Several Plugins may be installed in Entando; the way they interact is explained in the document *Pattern for application services creation and integration*.
-
-Plugins allow a faster development of new functionalities of the system; furthermore they are integrated seamlessly with the underlying system.
-
-### <a id="plugin_pur"></a> PurePlugin
-
-
-The plugin introducing new functionalities without affecting in any manner the existing core functionalities is said to be *pure*: they are commonly called PurePlugin.
-
-### <a id="plugin_mod"></a> Modifications
-
-
-The Plugins that extend or modify the existing core functionalities are defined Modification .
+Whenever it's possible please follow these guidelines: if the new
+service adds some new functionality extending the existing ones, a good
+practice is to use the submenu technique showed for the plugins so to
+create the entry point for the new service.
 
 [top](#top)
