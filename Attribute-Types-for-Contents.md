@@ -58,9 +58,7 @@ The study of the organization of the information and of the content is
 an important part in the development of a web portal and it is important
 to understand that a website works if its contents are well arranged.
 
-Organizing contents in Entando means putting together the types of
-information needed to build the structure of Content Types, as shown in
-the document [[Content Types mini-howto]].
+Organizing contents in Entando means putting together the types of information needed to build the structure of Content Types, as shown in [[Content Types mini-howto]].
 
 The Attributes Types for Contents represent the “atomic” information;
 putting them together structures the information in the portal.
@@ -70,7 +68,7 @@ however, older versions (\< 2.2) of Entando required the XML defining a
 Content Type to be loaded in the system database.
 
 **Note**: for the purpose of the current document we focus on the XML as found in
-the database; today they are generated when administrator create new
+the database; today they are generated when the administrator create new
 Content Types from the administration interface.
 
 The XML configuration is contained in the table *sysconfig* of the
