@@ -1,67 +1,167 @@
-ODT
+# Entando plugin: Content Versioning
 
-[x] controllare il codice e il nome del plugin nel pom del plugin di riferimento CORREGGERE i riferimenti con questa stringa:
+>WARNING: this guide is currently under revision for the release of Entando 3.2
 
+***Installation and configuration of entando-plugin-jpversioning***
 
-    The purpose of this guide is to provide a complete description of the Action Logger
-    Plugin whose code is XXXX-YYYY-ZZZZ (simply ZZZZ throughout this guide) for the Entando
-    platform.
+<a id="toc"></a> ***Table of Contents***
 
-
-[x] sostituire occorrenze di Framework con Platform quando ci si riferisce ad Entando
-[x] ant-contrib non è opzionale
-[x] invertire le procedure di installazione (prima DEVELOPMENT poi PRODUCTION)
-[x] Aggiungere ${entando.version} al posto della versione nella modifica del pom.xml
-[x] rigenerare l'indice
-[x] worth noting AL POSTO DI noticing
-[x] allineare versione PDF
-[x] le liste puntate iniziano con la minuscola
-
-
-Wiki aziendale 3.0:
-
-[x] sostituire la parola document con guide se il documento è per il wiki online
-[x] rigenerare il l'indice
+- [Introduction](#intro)
+  - [Target Audience](#target)
+  - [Prerequisites](#prereq)
+  - [Resources](#resources)
+- [Overview](#oview)
+  - [Technical specification](#specs)
+  - [Packages](#packages)
+  - [Installation in a development environment](#installdev)
+  - [Installation in a production environment](#installprod)
+- [Content tracing](#tracing)
+  - [Content revisions](#revisions)
+  - [Resources](#resources)
 
 
-Per la 3.2
-
-Documentazione generale
-
-wiki:
-[ ] >WARNING: this guide is currently under revision for the release of Entando 3.2
+##  <a id="intro"></a> Introduction
 
 
-Plugin
+The purpose of this document is to provide a complete description of the  **Content Versioning Plugin** whose code is **entando-plugin-jpversioning** (simply *jpversioning* throughout this document) for the *Entando* platform.
 
-[ ] >WARNING: this guide is currently under revision for the release of Entando 3.2
-[ ] Levare il rif artefatto "zip" dalle istruzioni di installazione (pom.xml)
-[ ] Levare il rif artefatto "zip" dalle istruzioni di installazione (pacchetti maven central)
-[ ] cambiare la dicitura degli artifatti necessari E aggiornare i riferimenti ai WAR
+###  <a id="target"></a> Target Audience
 
-  To install XXXX in a production environment the file XXXXX.war is needed; we will refer to this file as WAR package.
+This document is intended for both administrators and developers who wish to explore the capabilities of the Entando Plugin Content Versioning and are considering a possible integration into a running production environment or in a Development Environment.
 
-[ ] levare il riferimento al db nella procedura di installazione in produzione
+###  <a id="prereq"></a> Prerequisites
 
-[ ] cambiare con questa frase prima dell'artefatto da aggiunger nel pom
+In order to take maximum advantage from the present document, it is necessary to have basic knowledge of the Java platform, the servlet engine Apache Tomcat, PostgreSQL (or MySQL) DBMS and the Entando platform.
 
-  Open the `pom.xml` of your project: locate the `<dependencies>` tag toward the end of the file, after the `<build>` tag; if the tag dependencies doesn't exist just create a new one just after the closure of build.
+Moreover, it's necessary to have read the [[Plugin Pattern]] document for the installation procedure and an explanation of the standard directory layout.
+
+[top](#toc)
+
+## <a id="oview"></a> Overview
+
+The jpversioning allows to trace, and restore selectively, the versions of single contents. This plugin adds new administration interfaces related to the content tracking; the resources - here intended as attachments and images – receive a slightly different treatment: changes across the same element are not traced, instead a backup of all the deleted resources is kept.
+
+Please also be aware that a resource referenced by older versions of the content cannot be deleted to avoid inconsistency on restore.
+
+Though the plugin installation is not difficult at all, we are going to modify the system tables, so a backup of your database is highly recommended. Furthermore, you may be required to customize the scripts to your needs before installation.
+
+For the purpose of the current document, a few Maven and Ant commands are shown: your IDE has probably the ability to execute those commands for you in background.
+
+### <a id="specs"></a> Technical specification
+
+
+jpversioning is a **pure** plugin, thus it neither affects the core of the system nor the existing functionality.
+
+### <a id="packages"></a> Packages
+
+
+jpversioning directories are organized following the [Maven Standard Directory
+Layout](http://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html) as shown in the [[Plugin Pattern]].
+
+### <a id="installdev"></a> Installation in a development environment
+
+It is worth noting that the plugin installation is greatly changed from the previous releases (thank you, Maven!).
+
+> As always when it comes down to install new things, stop your servlet container before moving on.
+
+
+Open the `pom.xml` of your project: locate the `\<dependencies\>` tag toward the end of the file, after the `\<build\>` tag; if the tag dependencies doesn't exist just create a new one just after the closure of build.
 
 Add the following snippet inside the dependencies:
 
-[ ] aggiungere alla fine dell'installazione nell'ambiente di produzione la dicitura
+```xml
+    <dependency>
+        <groupId>org.entando.entando.plugins</groupId>
+        <artifactId>entando-plugin-jpversioning</artifactId>
+        <version>${entando.version}</version>
+        <type>war</type>
+    </dependency>
+```
 
-	Now the servlet container can be restarted.
+You are done! You can verify the correct installation of the plugin going to the administration area and checking for the new item in the *Plugins* menu.
 
-[ ] levare tutta la parte relativa al setup del db
+### <a id="installprod"></a> Installation in a production environment
+
+From now we will use the name *myPortal* when referring to your deployed Entando application or, in other words, to the artifact ID of the deployed portal.
+
+All Entando plugins can be downloaded from the [Maven Central repository](http://search.maven.org/#search|ga|1|entando%20plugin), just filter by code and by version.
+
+To install jpversioning in a production environment the file
+[entando-plugin-jpversioning-3.2.0.war](http://search.maven.org/remotecontent?filepath=org/entando/entando/plugins/entando-plugin-jpversioning/3.2.0/entando-plugin-jpversioning-3.2.0.war) is needed; we will refer to this file as WAR package.
+
+The WAR package might contain the dependencies of other plugins; when performing copy operations you may accidentally overwrite your previous customizations of the JSP files, so you are warmly recommended to create a backup of your installation.
+
+> The integration activity must be performed after the servlet container has been stopped.
+
+-  copy the content of `WEB-INF/lib` directory of the WAR package, to `myportal/WEB-INF/lib/` directory
+
+-  create the directory `myportal/WEB-INF/plugins/` if it does not exist.
+  Copy the content of `WEB-INF/plugins/` directory of the WAR package, to `myportal/**WEB-INF/plugins/`
+
+-  create the directory `myportal/resources/plugins/` if it does not exist. Copy the content of the directory `resources/plugins` of the WAR package into `myportal/resources/plugins/` within the servlet container
+
+Now the servlet container can be restarted.
+
+[top](#toc)
+
+## <a id="tracing"></a> Content tracing
 
 
+As stated before, this plugin does not have an administration interface by itself because its aim is to provide new options in the administration interfaces. However we access to its functionality through the usual left menu *Plugins* → *Versioning*
 
-TODO:
-  MD: sostituire i nomi dei plugin con i link
-      Note: -->   ">"
-  ODT: sostituire i riferimenti ai plugin con i nomi completi entando-plugin-XXXXX
-       ' let '
-  controllare la procedura di installazione
-  controllare che il la dicitura developer's guide sia ancora in vigore
+### <a id="revisions"></a> Content revisions
 
+
+Selecting Content from the plugin menu we access to the history management
+
+[[/img/plugin-content-versioning/Entando_Content_Versioning_plugin_html_m3329cc7b.png]]  
+  
+  
+
+What we have here is the usual search facility that allows the user to quickly locate the content of interest. For each content we are given the possibility to manage the various version by clicking on the description as well as some information, such as the date of the
+modification the user which made the changes.
+
+
+Clicking on the content description we access to the history of that
+content
+
+[[/img/plugin-content-versioning/Entando_Content_Versioning_plugin_html_458ceb0c.png]]  
+
+
+A note on the version number: provided that the content version has the pattern \<major\_number\>.\<minor\_number\>, a new version of the content always increases the minor number. The major number is incremented (and the minor number is set to zero) only when a content is
+published.
+
+You can restore the content to the wanted version by clicking the arrow icon, or delete the record (version numbers don't change in this case)
+
+The administrator can visualize the content of a given version simply by clicking on the description.
+
+[[/img/plugin-content-versioning/Entando_Content_Versioning_plugin_html_m738fb568.png]]
+
+
+This plugin adds the *History* section to the *Content Editing* page of the content administration interface:
+
+[[/img/plugin-content-versioning/Entando_Content_Versioning_plugin_html_50562f29.png]]
+
+
+Newest versions are listed first. You can restore a previous version by clicking the yellow arrow. Please note that the restore action when confirmed, loads only a previous version of the content. You have to save your changes with the Save button to finalize the restore process. 
+Naturally the version replaced is tracked by the plugin.
+
+
+### <a id="resources"></a> Resources
+
+
+Resource and Images are traced only when deleted. That is, if you edit a resource and change the file or the description your changes are not saved.
+
+Resources are placed in a “recycle bin” so that they can be later restored only when deleted.
+
+This recycle bin can be access from the left menu *Plugins* → *Versioning* → *Images* or *Attachments*
+
+You can restore and delete permanently the resources using the arrow and the remove icons
+
+[[/img/plugin-content-versioning/Entando_Content_Versioning_plugin_html_5ee1ba9.png]]
+  
+  
+
+The same concepts apply for the deleted attachments, whose management page is nearly identical to the image management page shown above.
+
+[top](#toc)
