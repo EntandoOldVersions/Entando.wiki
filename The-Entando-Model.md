@@ -33,7 +33,7 @@
 
 Entando is an integrated open source enterprise portal platform and content management system. It has been successfully adopted in many demanding public and private sector projects, which have high functional and legal requirements for accessibility, ease of use and mobility. Its agile, modern and user-centric platform is designed for building custom web portals quickly, which can be easily integrated with other systems and changed in line with end-user demands. It’s open source technology means that modules or entire portals can be shared and reused throughout organizations.
 
-This document briefly describes the elements that are the foundations of
+This guide briefly describes the elements that are the foundations of
 Entando platform:
 
 -   Content, Content Models and Categories
@@ -49,9 +49,9 @@ Entando platform:
   
   
 
-Please note that some of the elements above belongs to the *core* of the platform – e.g. The Pages Tree – others are specific to the Content Management System which is a *plugin* (whose code is **jacms**) bundled with the platform. For the purpose of this document we will treat them organically without making distinctions between core and plugin elements.
+Please note that some of the elements above belongs to the *core* of the platform – e.g. The Pages Tree – others are specific to the Content Management System which is a *plugin* (whose code is **jacms**) bundled with the platform. For the purpose of this guide we will treat them organically without making distinctions between core and plugin elements.
 
-Another important aspect to consider is that Entando makes an extensive use of XML to represent the vast majority of the elements of the list above: some of them need to be inserted manually in the database (for example the definition of Showlets and Page Models) other are created transparently from the administration interface (e.g. Contents and Content Types). In this document we give a definition of each of these elements and when possible their XML structure as found in the database.
+Another important aspect to consider is that Entando makes an extensive use of XML to represent the vast majority of the elements of the list above: some of them need to be inserted manually in the database (for example the definition of Showlets and Page Models) other are created transparently from the administration interface (e.g. Contents and Content Types). In this guide we give a definition of each of these elements and when possible their XML structure as found in the database.
 
 [top](#top)
 
@@ -183,7 +183,7 @@ For example the attribute *required =*[ true | false ] makes the attribute manda
 
 The *searchable =* [ true | false ] attribute will result in the value of the attribute being replicated in a table used by the internal search engine for search operations.
 
-Attributes can be subdivided in several ways depending on the characteristic of interest: they can be **simple** and **composite** or **basic** and **complex**: their description in detail is beyond the scope of the present document; for more information please consult the document **Attributes Types for Contents**.
+Attributes can be subdivided in several ways depending on the characteristic of interest: they can be **simple** and **composite** or **basic** and **complex**: their description in detail is beyond the scope of the present guide; for more information please consult [[Attributes Types for Contents]].
 
 
 ### <a id="content_models"></a> Content Models
@@ -437,18 +437,18 @@ A Plugin can be classified as:
 
 • **Modification**
 
-Several Plugins may be installed in Entando; the way they interact is explained in the document *Pattern for application services creation and integration*.
+Several Plugins may be installed in Entando; the way they interact is explained in [[Pattern for application services creation and integration]].
 
 Plugins allow a faster development of new functionalities of the system; furthermore they are integrated seamlessly with the underlying system.
 
 ### <a id="plugin_pur"></a> PurePlugin
 
 
-The plugin introducing new functionalities without affecting in any manner the existing core functionalities is said to be *pure*: they are commonly called PurePlugin.
+Those plugins which introduce new functionalities without affecting _in any manner_ the existing core functionalities are said to be _pure_: they are commonly called PurePlugin.
 
 ### <a id="plugin_mod"></a> Modifications
 
 
-The Plugins that extend or modify the existing core functionalities are defined Modification .
+Those Plugins which modify _in any manner_ the existing core functionalities are defined _modification_.
 
 [top](#top)
