@@ -100,7 +100,7 @@ The WAR package might contain the dependencies of other plugins; when performing
 -   create the directory `myportal/WEB-INF/plugins/` if it does not exist. Copy the content of `WEB-INF/plugins/` directory of the WAR package, to `myportal/WEB-INF/plugins/`
 
 
-Now restart the servlet container.
+Now the servlet container can be restarted.
 
 [top](#toc)
 
