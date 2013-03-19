@@ -1,5 +1,7 @@
 # Entando plugin: Email Sender
 
+>WARNING: this guide is currently under revision for the release of Entando 3.2
+
 ***Installation and configuration of entando-plugin-jpmail***
 
 <a id="toc"></a> ***Table of Contents***
@@ -16,8 +18,7 @@
   - [Network configuration](#netw)
   - [Sender management](#smtp)
 
-  
-  
+    
 
 ## <a id="intro"></a> Introduction
 
@@ -62,9 +63,9 @@ It is worth noting that the plugin installation is greatly changed from the prev
 > As always when it comes down to install new things, stop your servlet container before moving on.
 
 
-Open the `pom.xml` of your project: locate the **dependencies** tag toward the end of the file, after the **build** tag; if the tag **dependencies** doesn't exist just create a new one just after the closure of *build*.
+Open the `pom.xml` of your project: locate the `<dependencies>` tag toward the end of the file, after the `<build>` tag; if the tag dependencies doesn't exist just create a new one just after the closure of build tag.
 
-Add the following snippet inside the dependencies, having care to modify the version to your needs:
+Add the following snippet inside the dependencies:
 
 ```xml
             <dependency>
@@ -73,22 +74,7 @@ Add the following snippet inside the dependencies, having care to modify the ver
                 <version>${entando.version}</version><!-- version. Don't remove this comment. -->
                 <type>war</type>
             </dependency>
-            <dependency>
-                <groupId>org.entando.entando.plugins</groupId>
-                <artifactId>entando-plugin-jpmail</artifactId>
-                <version>${entando.version}</version><!-- version. Don't remove this comment. -->
-                <type>zip</type>
-                <classifier>misc</classifier>
-            </dependency> 
 ```
-  
-  
-
-At this point we update the project references with a simple `mvn clean process-resources`.
-
-The last step is to update the database tables. If you have previously installed the `ant-contrib` package this is as easy as typing `ant PG-db-restore-plugins` from the terminal window; otherwise you have to update manually the tables, using your preferred DB management tool (e.g. PgAdmin).
-
-To obtain the database scripts just go to Maven Central and locate the *misc* package of your plugin, selecting the correct version e.g. `entando-plugin-jpmail-3.0.0-misc.zip`. This file contains the script, namely `port.sql`, for both MySQL and PostgrSQL DBMS.
 
 You are done! You can verify the correct installation of the plugin going to the administration area and checking for the new item in the *Plugins* menu.
 
@@ -104,11 +90,8 @@ All Entando plugins can be downloaded from the [Maven Central repository]
 
   
   
-To install jpmail in a production environment two files are needed:
-[entando-plugin-jpmail-3.0.0.war](http://search.maven.org/remotecontent?filepath=org/entando/entando/plugins/entando-plugin-jpmail/3.0.0/entando-plugin-jpmail-3.0.0.war)
-and
-[entando-plugin-jpmail-3.0.0-misc.zip](http://search.maven.org/remotecontent?filepath=org/entando/entando/plugins/entando-plugin-jpmail/3.0.0/entando-plugin-jpmail-3.0.0-misc.zip);
-we will refer to these files as WAR and ZIP package, respectively.
+To install jpmail in a production environment the file
+[entando-plugin-jpmail-3.2.0.war](http://search.maven.org/remotecontent?filepath=org/entando/entando/plugins/entando-plugin-jpmail/3.2.0/entando-plugin-jpmail-3.2.0.war) is needed; we will refer to this file as WAR package.
 
 > The integration activity must be performed after the servlet container has been stopped.
 
@@ -119,7 +102,7 @@ we will refer to these files as WAR and ZIP package, respectively.
     otherwise create it. Copy the content of `WEB-INF/plugins/` directory
     of the WAR package, to `myportal/WEB-INF/plugins/`.
 
--   execute the script file `port.sql`, from the `sql` directory of the ZIP package, in the Port db or your Entando application, using your preferred DBMS management tool. The script has the parameter `version` set to `production`, change it accordingly to your needs.
+Now the servlet container can be restarted.
 
 [top](#toc)
 
