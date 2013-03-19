@@ -32,21 +32,17 @@
 ## <a id="introduction"></a> Introduction
 
 
-This document will describe the Attributes Types available to create a
-Contents Types from scratch
+This guide will describe the Attributes Types available to create Contents Types from scratch
 
 ### <a id="target"></a> Target Audience
 
 
-The reading is recommended to anyone who is designing / organizing the
-Contents for a new portal and is preparing to create the Content Types.
+The reading is recommended to anyone who is designing / organizing the Contents for a new portal and is preparing to create the Content Types.
 
 ### <a id="prereq"></a> Prerequisites
 
 
-This document assumes that the reader has already read the following documents:
-- [[The Entando Model]]
-- [[Content Types mini-howto]]
+This guide assumes that the reader has already read [[The Entando Model]] and [[Content Types mini-howto]]
 
 
 [top](#top)
@@ -54,22 +50,15 @@ This document assumes that the reader has already read the following documents:
 ## <a id="attr_types"></a> Attributes Types
 
 
-The study of the organization of the information and of the content is
-an important part in the development of a web portal and it is important
-to understand that a website works if its contents are well arranged.
+The study of the organization of the information and of the content is an important part in the development of a web portal and it is important to understand that a website works if its contents are well arranged.
 
 Organizing contents in Entando means putting together the types of information needed to build the structure of Content Types, as shown in [[Content Types mini-howto]].
 
-The Attributes Types for Contents represent the “atomic” information;
-putting them together structures the information in the portal.
+The Attributes Types for Contents represent the “atomic” information; putting them together structures the information in the portal.
 
-Content Types can be easily created from the administration interface;
-however, older versions (\< 2.2) of Entando required the XML defining a
-Content Type to be loaded in the system database.
+Content Types can be easily created from the administration interface; however, older versions (\< 2.2) of Entando required the XML defining a Content Type to be loaded in the system database.
 
-**Note**: for the purpose of the current document we focus on the XML as found in
-the database; today they are generated when the administrator create new
-Content Types from the administration interface.
+> for the purpose of the current guide we focus on the XML as found in the database; today they are generated when the administrator create new Content Types from the administration interface.
 
 The XML configuration is contained in the table *sysconfig* of the
 *Port* database, in the item *contenttypes.*
