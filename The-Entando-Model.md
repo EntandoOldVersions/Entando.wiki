@@ -444,11 +444,11 @@ Plugins allow a faster development of new functionalities of the system; further
 ### <a id="plugin_pur"></a> PurePlugin
 
 
-The plugin introducing new functionalities without affecting in any manner the existing core functionalities is said to be *pure*: they are commonly called PurePlugin.
+Those plugins which introduce new functionalities without affecting _in any manner_ the existing core functionalities are said to be _pure_: they are commonly called PurePlugin.
 
 ### <a id="plugin_mod"></a> Modifications
 
 
-The Plugins that extend or modify the existing core functionalities are defined Modification .
+Those Plugins which modify _in any manner_ the existing core functionalities are defined _modification_.
 
 [top](#top)
