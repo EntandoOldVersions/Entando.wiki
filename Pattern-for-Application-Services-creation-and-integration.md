@@ -208,9 +208,8 @@ with existing ones, without modifying the Base Core sources (java
 classes, JSP files, configurations, etc).
 
 For the purpose of this guide we use the Personal Card Service (or
-simply `Card`) as example: you can find the actual code in the project
-**portalExample** in our [Github page](https://github.com/entando/portalexample).  
-You are strongly advised to consult the implemented code as you proceed
+simply `Card`) as reference: as found in the [Portal Example project in our GitHub page](https://github.com/entando/portalexample).  
+Readers are strongly advised to consult the implemented code as you proceed
 reading on, to have a look to the code in its entirety.
 
 ### <a id="data_layer"></a> Business Layer and Data Layer
