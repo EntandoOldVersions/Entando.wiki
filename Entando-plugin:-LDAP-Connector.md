@@ -1,12 +1,14 @@
 # Entando plugin LDAP Connector
 
+>WARNING: this guide is currently under revision for the release of Entando 3.2
+
 ***Installation and configuration of entando-plugin-jpldap***
 
 
 <a id="toc"></a> ***Table of Contents***
 
 - [Introduction](#intro)
-	- [Target Audience](#target)
+  - [Target Audience](#target)
 	- [Prerequisites](#prereq)
 - [Overview](#oview)
 	- [Technical specification](#tech)
@@ -65,9 +67,9 @@ It is worth noting that the plugin installation is greatly changed from the prev
 
 As always when it comes down to install new things, stop your servlet container before moving on.
 
-Open the `pom.xml` of your project: locate the *dependencies* tag toward the end of the file, after the *build* tag; if the tag *dependencies* doesn't exist just create a new one just after the closure of *build*.
+Open the `pom.xml` of your project: locate the `<dependencies>` tag toward the end of the file, after the `<build>` tag; if the tag dependencies doesn't exist just create a new one just after the closure of the build tag.
 
-Add the following snippet inside the dependencies, having care to modify the version to your needs:
+Add the following snippet inside the dependencies:
 
 ```xml
             <dependency>
@@ -77,9 +79,8 @@ Add the following snippet inside the dependencies, having care to modify the ver
                 <type>war</type>
             </dependency>
 ```
-  
 
-At this point we update the project references with a simple `mvn clean process-resources`.
+You are done!
 
 
 ### <a id="installprod"></a> Installation in a production environment
@@ -89,14 +90,13 @@ From now we will use the name *myportal* when referring to your deployed Entando
 
 All Entando plugins can be downloaded from the [Maven Central repository](http://search.maven.org/#search|ga|1|entando-plugin), just filter by code and by version.
 
-To install jpldap in a production environment the
-[entando-plugin-jpldap-3.0.0.war](http://search.maven.org/remotecontent?filepath=org/entando/entando/plugins/entando-plugin-jpldap/3.0.0/entando-plugin-jpldap-3.0.0.war)
+To install jpldap in a production environment the file 
+[entando-plugin-jpldap-3.2.0.war](http://search.maven.org/remotecontent?filepath=org/entando/entando/plugins/entando-plugin-jpldap/3.2.0/entando-plugin-jpldap-3.2.0.war)
 is needed; we will refer to this file as WAR package.
 
 The WAR package might contain the dependencies of other plugins; when performing copy operations you may accidentally overwrite your previous customizations of the JSP files, so you are warmly recommended to create a backup of your installation.
 
-Note: that the integration activity must be performed after the servlet
-container has been stopped.
+>The integration activity must be performed after the servlet container has been stopped.
 
 -   copy the content of WEB-INF/lib directory of the WAR package, to
     *myportal/WEB-INF/lib/* directory
@@ -104,6 +104,8 @@ container has been stopped.
 -   create the directory myportal/WEB-INF/plugins/ if it does not exist.
     Copy the content of *WEB-INF/plugins/*directory of the WAR package,
     to *myportal/WEB-INF/plugins/*.
+
+Now the servlet container can be restarted.
 
 [top](#toc)
 
