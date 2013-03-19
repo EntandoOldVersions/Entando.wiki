@@ -1,5 +1,9 @@
 # Pattern for application services creation and integration
 
+>WARNING: this guide is currently under revision for the release of Entando 3.2
+
+<!-- The only reference to the version of Entando is the "scope" -->
+
 
 ***How to add application services to the Entando platform***
 
@@ -17,9 +21,9 @@
 - [How to create an Entando service](#create)
   - [Business Layer and Data Layer](#data_layer)
   - [Implementation](#implementation)
-      - [Example of a possible init method](#ex_init)
+      - [Example of a possible init method](#ex_init)
       - [Example of the name definition of the manager through a constant](#ex_man)
-      - [Example of a possible DAO Class](#ex_dao)
+      - [Example of a possible DAO Class](#ex_dao)
       - [Example of a complete bean declaration](#ex_bean)
   - [jUnit tests for the Data Layer and Business Layer](#junit)
   - [How to extend existing Entando Managers](#extend)
@@ -36,15 +40,13 @@
 ## <a id="scope"></a> Scope of the document
 
 
-The aim of this document is to give a detailed description of the
-architectural model of Entando 3.0 and the steps to follow to create a
-new application service.
+The aim of this document is to give a detailed description of the architectural model of Entando 3.2 and the steps to follow to create a new application service.
 
 ### <a id="audience"></a> Intended audience
 
 
 This document is for developers aiming to build a new *application
-Service* for Entando 3.0.
+Service* for the Entando platform.
 
 ### <a id="prereq"></a> Prerequisites
 
@@ -198,7 +200,7 @@ the Administration Area).
 ## <a id="create"></a> How to create an Entando service
 
 The following paragraphs explains in detail how to create a new service
-in the Entando 3.0 platform.
+in the Entando platform.
 
 The main objective of the present document is to allow the
 Entando-Developers a fast development of new services to *integrate*
@@ -441,7 +443,7 @@ extend.
 
 ```xml
   <bean id="UserManager" class="it.projectname.aps.system.services.user.UserManager" 
-    	parent="abstractService" >
+      parent="abstractService" >
   	<property name="userDAO" >
   		<bean class="it.projectname.aps.system.services.user.UserDAO">
   			<property name="dataSource" ref="servDataSource" />
@@ -473,7 +475,7 @@ interfaces developed following the same structure used in the core.
 ### <a id="implement"></a> Implementation
 
 Create the package -outside the Core path!- respecting the schema used
-in Entando 3.0, as stated earlier.
+in Entando, as stated earlier.
 
 Suppose to have the need to create Actions to handle the Cards (defined
 in the homonym class): the resulting name of the package will be:
@@ -722,3 +724,5 @@ practice is to use the submenu technique showed for the plugins so to
 create the entry point for the new service.
 
 [top](#top)
+
+>RIMOSSO: riferimenti alla versione di Entando
