@@ -58,7 +58,7 @@ The Attributes Types for Contents represent the “atomic” information; puttin
 
 Content Types can be easily created from the administration interface; however, older versions (\< 2.2) of Entando required the XML defining a Content Type to be loaded in the system database.
 
-> for the purpose of the current guide we focus on the XML as found in the database; today they are generated when the administrator create new Content Types from the administration interface.
+> For the purpose of the current guide we focus on the XML as found in the database; today they are generated when the administrator create new Content Types from the administration interface.
 
 The XML configuration is contained in the table *sysconfig* of the
 *Port* database, in the item *contenttypes.*
