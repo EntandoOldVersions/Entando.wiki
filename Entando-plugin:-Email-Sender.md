@@ -48,7 +48,7 @@ For the purpose of the current guide, a few Maven and Ant commands are shown: yo
 ### <a id="tech"></a> Technical specification
 
 
-The Email Sender plugin is a *pure** plugin because its installation neither modifies nor alters any system functionality.
+The Email Sender plugin is a **pure** plugin because its installation neither modifies nor alters any system functionality.
 
 ## <a id="pack"></a> Packages
 
