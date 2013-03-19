@@ -437,7 +437,7 @@ A Plugin can be classified as:
 
 • **Modification**
 
-Several Plugins may be installed in Entando; the way they interact is explained in the document [[Pattern for application services creation and integration]].
+Several Plugins may be installed in Entando; the way they interact is explained in [[Pattern for application services creation and integration]].
 
 Plugins allow a faster development of new functionalities of the system; furthermore they are integrated seamlessly with the underlying system.
 
