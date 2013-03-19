@@ -45,7 +45,7 @@ This plugin does not have a configuration interface, because the only configurat
 
 Though the plugin installation is not difficult at all, we are going to modify the system tables, so a backup of your database is highly recommended. Furthermore, you may be required to customize the scripts to your needs before installation.
 
-For the purpose of the current document, a few Maven and Ant commands are shown: your IDE has probably the ability to execute those commands for you in background.
+For the purpose of the current guide, a few Maven and Ant commands are shown: your IDE has probably the ability to execute those commands for you in background.
 
 ### <a id="specs"></a> Technical specification
 
