@@ -95,7 +95,7 @@ The goal is to make the IDE able to handle Maven projects and to deploy Entando 
 
 #### <a id="tomcat"></a> Tomcat
 
-Tomcat can be downloaded from the Apache Tomcat website, version [6.x](http://tomcat.apache.org/download-60.cgi) ([install instructions](http://tomcat.apache.org/tomcat-6.0-doc/setup.html)) or [7.x](http://tomcat.apache.org/download-70.cgi) ([install instructions](http://tomcat.apache.org/tomcat-7.0-doc/setup.html)) are both fine. 
+Tomcat can be downloaded from the Apache Tomcat website, version [6.x](http://tomcat.apache.org/download-60.cgi) ([install instructions](http://tomcat.apache.org/tomcat-6.0-doc/setup.html)).
 
 Please make sure that the CATALINA\_HOME system variable points to your local Tomcat installation
 directory, otherwise create it.
