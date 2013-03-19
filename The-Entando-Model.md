@@ -1,6 +1,5 @@
-# Pattern for application services creation and integration
+# The Entando Model
 
->WARNING: this guide is currently under revision for the release of Entando 3.2
 
 ***How to add application services to the Entando platform***
 
@@ -50,26 +49,19 @@ Service* for Entando 3.2.
 ### <a id="prereq"></a> Prerequisites
 
 
-In order to take the maximum advantage of the present document, it is
-necessary to have a basic knowledge about: the Java platform, the Apache
+In order to take the maximum advantage of the present document, it is necessary to have a basic knowledge about: the Java platform, the Apache
 Tomcat servlet container.
 
-You are also required to fully understand what Struts² and Tiles
-framework are because they are extensively used within the system: in
-this respect we won't analyze the code in detail; this makes the present
-document more of a step-by-step recipe to cook new services.
+You are also required to fully understand what Struts² and Tiles framework are because they are extensively used within the system: in this respect we won't analyze the code in detail; this makes the present document more of a step-by-step recipe to cook new services.
 
 [top](#top)
 
 ## <a id="introduction"></a> Introduction
 
 
-We define the Entando Manager as a part of the Entando Core which
-implements a basic system funtionality. A Manger is also the main
-handler of that particular functionality.
+We define the Entando Manager as a part of the Entando Core which implements a basic system funtionality. A Manger is also the main handler of that particular functionality.
 
-Services are divided in two groups, basic services and CMS services;
-please note that CMS services are served by the jACMS plugin which is
+Services are divided in two groups, basic services and CMS services; please note that CMS services are served by the jACMS plugin which is
 provided in bundle with Entando itself.  
   
 
