@@ -1,4 +1,4 @@
-# Attribute types for Content Models
+# Attribute types for Content
 
 ***Attributes available to create Content Types in the Entando platform***
 
