@@ -70,8 +70,7 @@ implements a basic system funtionality. A Manger is also the main
 handler of that particular functionality.
 
 Services are divided in two groups, basic services and CMS services;
-please note that CMS services are served by the jACMS plugin which is
-provided in bundle with Entando itself.  
+please note that CMS services are served by the `jACMS` plugin which is provided in bundle with Entando itself.  
   
 
 The basic services comprehend:  
