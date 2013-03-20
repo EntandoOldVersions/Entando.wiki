@@ -197,9 +197,9 @@ To conclude the configuration process you have to place the Widgets, shown in th
 
 **User Registration**: let the user start the registration process.
 
-**User Registration - with profile choice**: like the Widget above, with the difference that the user can choose his / her profile type among those made available.
+**User Registration - with profile choice**: the same as above, with the difference that users can choose their profile type among those made available.
 
-**User suspension**: let the user suspend his / her own account.
+**User suspension**: let users suspend their own account.
 
 **User Recover**: let the user retrieve access credentials by providing the correct username or email address.
 
