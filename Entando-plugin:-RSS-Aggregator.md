@@ -6,7 +6,7 @@
 <a id="toc"></a> ***Table of Contents***
 
 - [Introduction](#intro)
-	- [Target Audience](#target)
+  - [Target Audience](#target)
 	- [Prerequisites](#prereq)
 - [Overview](#oview)
 	- [Technical specification](#tech)
@@ -63,9 +63,9 @@ It is worth noting that the plugin installation is greatly changed from the prev
 
 As always when it comes down to install new things, stop your servlet container before moving on.
 
-Open the `pom.xml` of your project: locate the **dependencies** tag toward the end of the file, after the **build** tag; if the tag **dependencies** doesn't exist just create a new one just after the closure of *build*.
+Open the `pom.xml` of your project: locate the `<dependencies>` tag toward the end of the file, after the `<build>` tag; if the tag dependencies doesn't exist just create a new one just after the closure of the build tag.
 
-Add the following snippet inside the dependencies, having care to modify the version to your needs:
+Add the following snippet inside the dependencies:
 
 ```xml
             <dependency>
@@ -74,22 +74,7 @@ Add the following snippet inside the dependencies, having care to modify the ver
                 <version>${entando.version}</version><!-- version. Don't remove this comment. -->
                 <type>war</type>
             </dependency>
-            <dependency>
-                <groupId>org.entando.entando.plugins</groupId>
-                <artifactId>entando-plugin-jprssaggregator</artifactId>
-                <version>${entando.version}</version><!-- version. Don't remove this comment. -->
-                <type>zip</type>
-                <classifier>misc</classifier>
-            </dependency> 
 ```
-
-
-At this point we update the project references with a simple `mvn clean process-resources`.
-
-The last step is to update the database tables: if you have previously installed the `ant-contrib` package this is as easy as typing `ant PG-db-restore-plugins` from the terminal window; otherwise you have to update manually the tables, using your preferred DB management tool (e.g. PgAdmin).
-
-To obtain the database scripts just go to Maven Central and locate the *misc* package of your plugin, selecting the correct version e.g. `entando-plugin-jprssaggregator-3.0.0-misc.zip`. This file contains the scripts, namely `port.sql` and `serv.sql` for both MySQL and PostgrSQL
-DBMS.
 
 You are done! You can verify the correct installation of the plugin going to the administration area and checking for the new item in the `Plugins` menu.
 
@@ -100,11 +85,8 @@ From now we will use the name *myportal* when referring to your deployed Entando
 
 All Entando plugins can be downloaded from the [Maven Central repository](http://search.maven.org/#search|ga|1|entando-plugin), just filter by code and by version.
 
-To install jprssaggregator in a production environment two files are needed:
-[entando-plugin-jprssaggregator-3.0.0.war](http://search.maven.org/remotecontent?filepath=org/entando/entando/plugins/entando-plugin-jprssaggregator/3.0.0/entando-plugin-jprssaggregator-3.0.0.war)
-and
-[entando-plugin-jprssaggregator-3.0.0-misc.zip](http://search.maven.org/remotecontent?filepath=org/entando/entando/plugins/entando-plugin-jprssaggregator/3.0.0/entando-plugin-jprssaggregator-3.0.0-misc.zip);
-we will refer to these files as WAR and ZIP package, respectively.
+To install jprssaggregator in a production environment the file
+[entando-plugin-jprssaggregator-3.2.0.war](http://search.maven.org/remotecontent?filepath=org/entando/entando/plugins/entando-plugin-jprssaggregator/3.2.0/entando-plugin-jprssaggregator-3.2.0.war) is needed; we will refer to this file as WAR package.
 
 The WAR package might contain the dependencies of other plugins; when performing copy operations you may accidentally overwrite your previous customizations of the JSP files, so you are warmly recommended to create a backup of your installation.
 
@@ -122,14 +104,7 @@ container has been stopped.
 -   copy the content of the directory `resources/plugins` of the package
     into `myportal/resources/plugins/`
 
--   update the Port database using the `port.sql` script, located in the
-    `sql/[PostgreSQL|MySQL]` directory of the ZIP package. The script
-    has the *version* parameter set to *production*; change it to your
-    needs in the unlikely case that the portal has a different value.
-
--   similarly update the Serv database using the `serv.sql` script
-    located in the `sql/[PostgreSQL|MySQL]` directory of the ZIP
-    package.
+Now the servlet container can be restarted.
 
 [top](#toc)
 
