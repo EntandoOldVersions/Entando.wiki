@@ -1,6 +1,6 @@
 # Introduction
 
->WARNING: this guide is currently under revision for the release of Entando 3.2
+
 
 <a id="intro"></a> 
 Please consider all the material of this wiki as a work in progress: we are always tuning the documentation as soon as we receive feedback from users: we consider these pages as a starting point toward a better documentation (which makes Entando a _better_ platform)
@@ -22,7 +22,7 @@ In the **General documentation** section are listed the following guides:
 - **[[The Entando model]]**  
     This is an overall view of the model of the platform. Users, Groups, Contents etc. are introduced from an high level perspective, without going too deep in the subject.
 - [[Build an Entando portal]]  
-  The material contained in this page resumes some of the concepts already seen in the Entando Model, to deepen subjects such as Pages, Contents and Showlets; the aim is to provide quick information to build a portal.
+  The material contained in this page resumes some of the concepts already seen in the Entando Model, to deepen subjects such as Pages, Contents and Widgets; the aim is to provide quick information to build a portal.
 - **[[Pattern for application services creation and integration]]**  
   This developers-oriented document shows the way and the conventions adopted to create Application Services in the Entando core.
 - **[[Plugin Pattern]]**  
@@ -50,7 +50,7 @@ In the **Community Plugins** section we are going to list the plugins made avail
 - **Fast Content Edit** allows administrator edit contents directly from the portal pages
 - **My Portal Plus** let users arrange the widgets in a page with the drag and drop
 - **Share With** let visitors share portal contents in their preferred social network
-- **Showlet Replicator** echoes the showlet contained in a given frame of a page in another page of the portal
+- **Widget Replicator** echoes the Widget contained in a given frame of a page in another page of the portal
 - **Survey - Questionnaire** lets administrator create polls for the portal visitors
 - **Address Book** creates an address book using [[user profiles | Entando plugin: Manage User Profile]] (or let users manage their own private address book)
 - **Avatar** let users associate an avatar taken from [Gravatar](https://en.gravatar.com/) to their portal account
