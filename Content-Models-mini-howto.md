@@ -50,7 +50,7 @@ In order to take the maximum advantage of the present document, it is necessary 
 
 The purpose of Content Models is to represent in the proper manner information, which are enclosed in Contents, within the pages of an Entando-based portal.
 
-Usually each Content Type has at least two models: one is used to display the details of a given Content, the other is needed when the content appears in a list (for example in the ListViewer Showlet).
+Usually each Content Type has at least two models: one is used to display the details of a given Content, the other is needed when the content appears in a list (for example in the ListViewer Widget).
 
 Content Models can be created from the administration interface from the left menu → **Contents** → **Content** **Models**.
 
