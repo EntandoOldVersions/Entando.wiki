@@ -89,7 +89,7 @@ The basic services comprehend:
 -   **PageManager**: page handler
 -   **PageModelManager**: this service handles the various page models
 -   **RoleManager**: role manager
--   **ShowletTypeManager**: this service manages the showlets (ShowletTypes) types defined in the system
+-   **ShowletTypeManager**: this service manages the Widgets (ShowletTypes) types defined in the system
 -   **UrlManager**: this manager creates a URL to page of the Portal from essential information
 -   **UserManager**: account manager
 -   **ShortcutManager**: this manager handles the shortcuts of the main page of the administration view
@@ -154,8 +154,8 @@ plugin, on the contrary, has elements in the Business layer only.
 ### <a id="port_view"></a> Portal View
 
 This is the part of the presentation layer where the results of the
-queries to system services are displayed mainly through the Showlets.
-Showlets are the preferred method to use to make the system services
+queries to system services are displayed mainly through the Widgets.
+Widgets are the preferred method to use to make the system services
 interact with users. The tasks of the Portal View are to provide
 services based on the current user permissions (every element of the
 Portal Layer incorporates the rules which govern the access to services)
@@ -443,7 +443,7 @@ extend.
   <bean id="UserManager" class="it.projectname.aps.system.services.user.UserManager" 
       parent="abstractService" >
     <property name="userDAO" >
-  		<bean class="it.projectname.aps.system.services.user.UserDAO">
+    	<bean class="it.projectname.aps.system.services.user.UserDAO">
   			<property name="dataSource" ref="servDataSource" />
   			<property name="encrypter">
   				<bean class="com.agiletec.aps.util.DefaultApsEncrypter"></bean>
