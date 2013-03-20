@@ -89,7 +89,7 @@ It is worth of note that the plugin installation is greatly changed from the pre
 As always when it comes down to install new things, stop your servlet container before moving on.
  
 
-pen the `pom.xml` of your project: locate the `<dependencies>` tag toward the end of the file, after the `<build>` tag; if the tag dependencies doesn't exist just create a new one just after the closure of the build tag.
+Open the `pom.xml` of your project: locate the `<dependencies>` tag toward the end of the file, after the `<build>` tag; if the tag dependencies doesn't exist just create a new one just after the closure of the build tag.
 
 Add the following snippet inside the dependencies:
 
