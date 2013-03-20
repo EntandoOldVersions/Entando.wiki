@@ -185,7 +185,7 @@ In the image below we have assigned the correct role jpuserprofile:mail to an at
 ### <a id="showcfg"></a> Widget configuration
 
 
-To conclude the configuration process you have to place the Widgets, shown in the picture below, in the pages of choice; the list of all the system Widgets can be accessed from the left menu → Widgets in the administration area.
+To conclude the configuration process you have to place the Widgets, shown in the picture below, in the pages of choice; the list of all the system Widgets can be accessed from the left menu → **Widgets** in the administration area.
 
 [[img/plugin-user-registration/Entando_User_Registration_plugin_html_m1eba1366.png]]  
   
