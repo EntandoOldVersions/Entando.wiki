@@ -340,7 +340,7 @@ The **Dynamic Web Forms – Publish the form for a message type** is used to pro
 ### <a id="pview"></a> Portal View
 
 
-Here are some screenshots of the Widgets in action. Please remember that all the Widgets provided do not have any graphical decoration, so the actual images may differ.
+Here are some screenshots of showlets in action. Please remember that all showlets provided do not have any graphical decoration, so the actual images may differ.
 
 The following picture shows the **Dynamic Web Forms – Choice a type of a
 type Message** Widget.
