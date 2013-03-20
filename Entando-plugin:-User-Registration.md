@@ -227,7 +227,7 @@ To conclude the configuration process you have to place the showlets, shown in t
 
 **User Registration**: let the user start the registration process.
 
-**User Registration - with profile choice**: like the showlet above, with the difference that the user can choose his / her profile type among those made available.
+**User Registration - with profile choice**: the same as above, with the difference that the user can choose his / her profile type among those made available.
 
 **User suspension**: let the user suspend his / her own account.
 
