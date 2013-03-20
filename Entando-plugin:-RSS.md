@@ -6,7 +6,7 @@
 <a id="toc"></a> ***Table of Contents***
 
 - [Introduction](#intro)
-	- [Target Audience](#target)
+  - [Target Audience](#target)
 	- [Prerequisites](#prereq)
 - [Overview](#oview)
 	- [Technical specification](#tech)
@@ -14,7 +14,7 @@
 	- [Installation in a development environment](#installdev)
 	- [Installation in a production environment](#installprod)
 - [Configuration](#config)
-	- [RSS Showlet](#rssshow)
+	- [RSS Widget](#rssshow)
 
   
   
@@ -45,7 +45,7 @@ The jprss plugin allows to serve the portal contents through RSS channels. This 
 
 -   a backend interface used by the administrator to create and manage the contents served through RSS channel. This interface adheres strictly to the preexisting back-end graphics and settings.
 
--   the *RSS Channels* showlet for the front-end designed to serve the list of the links of the active channels. The link to RSS contents served in the portal always follows this pattern:
+-   the *RSS Channels* Widget for the front-end designed to serve the list of the links of the active channels. The link to RSS contents served in the portal always follows this pattern:
     **[http://ipaddress:8080/myportal/do/jprss/Rss/Feed/show.action?id](http://ipaddress:8080/myportal/do/jprss/Rss/Feed/show.action?id)** where *ipaddress* is the ip of the *myportal* portal and the *id* is the ID of the served content.
 
 Though the plugin installation is not difficult at all, we are going to modify the system tables, so a backup of your database is highly recommended. Furthermore, you may be required to customize the scripts to your needs before installation.
@@ -70,9 +70,9 @@ It is worth noting that the plugin installation is greatly changed from the prev
 As always when it comes down to install new things, stop your servlet container before moving on.
 
 
-Open the `pom.xml` of your project: locate the **dependencies** tag toward the end of the file, after the **build** tag; if the tag **dependencies** doesn't exist just create a new one just after the closure of *build*.
+Open the `pom.xml` of your project: locate the `<dependencies>` tag toward the end of the file, after the `<build>` tag; if the tag dependencies doesn't exist just create a new one just after the closure of the build tag.
 
-Add the following snippet inside the dependencies, having care to modify the version to your needs:
+Add the following snippet inside the dependencies:
 
 ```xml
             <dependency>
@@ -81,24 +81,10 @@ Add the following snippet inside the dependencies, having care to modify the ver
                 <version>${entando.version}</version><!-- version. Don't remove this comment. -->
                 <type>war</type>
             </dependency>
-            <dependency>
-                <groupId>org.entando.entando.plugins</groupId>
-                <artifactId>entando-plugin-jprss</artifactId>
-                <version>${entando.version}</version><!-- version. Don't remove this comment. -->
-                <type>zip</type>
-                <classifier>misc</classifier>
-            </dependency> 
 ```
-  
-  
-
-At this point we update the project references with a simple `mvn clean process-resources`.
-
-The last step is to update the database tables: if you have previously installed the `ant-contrib` package this is as easy as typing `ant PG-db-restore-plugins` from the terminal window; otherwise you have to update manually the tables, using your preferred DB management tool (e.g. PgAdmin).
-
-To obtain the database scripts just go to Maven Central and locate the *misc* package of your plugin, selecting the correct version e.g. `entando-plugin-jprss-3.0.0-misc.zip`. This file contains the scripts, namely `port.sql` and `serv.sql` for both MySQL and PostgrSQL DBMS.
 
 You are done! You can verify the correct installation of the plugin going to the administration area and checking for the new item in the Plugins menu.
+
 
 ### <a id="installprod"></a> Installation in a production environment
 
@@ -107,11 +93,8 @@ From now we will use the name **myportal** when referring to your deployed Entan
 
 All Entando plugins can be downloaded from the [Maven Central repository](http://search.maven.org/#search|ga|1|entando-plugin), just filter by code and by version.
 
-To install jprss in a production environment two files are needed:
-[entando-plugin-jprss-3.0.0.war](http://search.maven.org/remotecontent?filepath=org/entando/entando/plugins/entando-plugin-jprss/3.0.0/entando-plugin-jprss-3.0.0.war)
-and
-[entando-plugin-jprss-3.0.0-misc.zip](http://search.maven.org/remotecontent?filepath=org/entando/entando/plugins/entando-plugin-jprss/3.0.0/entando-plugin-jprss-3.0.0-misc.zip);
-we will refer to these files as WAR and ZIP package, respectively.
+To install jprss in a production environment the file
+[entando-plugin-jprss-3.2.0.war](http://search.maven.org/remotecontent?filepath=org/entando/entando/plugins/entando-plugin-jprss/3.2.0/entando-plugin-jprss-3.2.0.war) is needed; we will refer to this file as WAR package.
 
 The WAR package might contain the dependencies of other plugins; when
 performing copy operations you may accidentally overwrite your previous
@@ -130,14 +113,7 @@ a backup of your installation.
 -   copy the content of the directory `resources/plugins` of the WAR
     package to `myportal/resources/plugins/`
 
--   update the Port database using the `port.sql` script, located in the
-    `sql/[PostgreSQL|MySQL]` directory of the ZIP package. The script
-    has the *version* parameter set to *production*; change it to your
-    needs in the unlikely case that the portal has a different value
-
--   similarly update the Serv database using the `serv.sql` script
-    located in the `sql/[PostgreSQL|MySQL]` directory of the ZIP
-    package.
+Now the servlet container can be restarted.
 
 [top](#toc)
 
@@ -225,31 +201,19 @@ arrange its position using the arrows icons.
 Once that you have saved the configuration (the Save button was omitted
 in the picture above) you return to the Channel Management list:
 
-
-
 [[img/plugin-rss/Entando_RSS_plugin_html_30d23bca.png]] 
-  
-
 
 You find two separate lists:
 
--   **Channel List** lets the administrator to edit the channel settings
-    by clicking on the title link, gives immediate information such as
-    activity status, the content type which carries the RSS feed and the
-    RSS standard used. You can also delete a channel with a click on the
-    remove icon.
+-   **Channel List** lets the administrator to edit the channel settings by clicking on the title link, gives immediate information such as activity status, the content type which carries the RSS feed and the RSS standard used. You can also delete a channel with a click on the remove icon.
 
--   **Content types** gives the list of all contents types of the system.
-    Those suitable for publication in a RSS feed have the attributes
-    shown in the Info column. You can click on the description of the
-    content type in order to edit it and make it suitable for RSS
-    publication.
+-   **Content types** gives the list of all contents types of the system. Those suitable for publication in a RSS feed have the attributes shown in the Info column. You can click on the description of the content type in order to edit it and make it suitable for RSS publication.
 
 
-### <a id="rssshow"></a> RSS Showlet
+### <a id="rssshow"></a> RSS Widget
 
 
-This plugin offers a showlet that makes a list of the channel in the
+This plugin offers a Widget that makes a list of the channel in the
 various languages of the portal. However this is seldom used because the
 nowadays practice wants a simple link placed in the page that lands the
 feeder directly to the channel.
