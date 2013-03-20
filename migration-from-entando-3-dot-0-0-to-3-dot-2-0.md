@@ -24,7 +24,11 @@ In order to take maximum advantage from the present document, it is necessary to
 
 This document is a step by step guide to update a base version of Entando 3.0.0 to the latest 3.2.0. Is a responsibility of the developers or the system administrators to port custom developments to the new portal.
 
-Both version are managed with Maven so we are going to take advantage of its characteristics to make the transition process as smooth as possible; basically we are going to a) instantiate a new portal based on the latest version available b) make porting of the layout, showlets and models to the new portal. In other words we are about to create a new Entando portal with the look of the old version.
+Both version are managed with Maven so we are going to take advantage of its characteristics to make the transition process as smooth as possible; basically we are going to:
+- instantiate a new portal based on the latest version available
+- make porting of the layout, widgets and models to the new portal
+
+In other words we are about to create a new Entando portal with the look of the old version.
 
 ### Upgrading to Entando 3.2.0
 
