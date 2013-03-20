@@ -6,7 +6,7 @@
 <a id="toc"></a> ***Table of Contents***
 
 - [Introduction](#intro)
-	- [Target Audience](#target)
+  - [Target Audience](#target)
 	- [Prerequisites](#prereq)
 - [Overview](#oview)
 	- [Technical specification](#tech)
@@ -17,7 +17,7 @@
 	- [Profile management](#manprof)
 	- [Current user profile](#curprof)
 	- [Profile Search](#profsrc)
-- [Showlets](#show)
+- [Widgets](#show)
 
   
 
@@ -46,7 +46,7 @@ Moreover, it's necessary to have read the [[Plugin Pattern]] guide for the insta
 The Manage User Profile plugin let you associate a profile to the Entando users. Such profiles are composed by a variety of attributes, that can be freely mixed to let a user carry additional information.
 This plugin was designed with the goal of the simplicity and flexibility in mind: profile can be associated to *any* Entando user, whatever its source is (local DB, LDAP directory etc ).
 
-This plugin adds three showlets in the system: **Edit Current user**, **Edit Current User Password**, *Edit Current User Profile**. Through these a visiting user of the portal can manage his/her profile as well as changing the password.
+This plugin adds three Widgets in the system: **Edit Current user**, **Edit Current User Password**, *Edit Current User Profile**. Through these a visiting user of the portal can manage his/her profile as well as changing the password.
 
 Though the plugin installation is not difficult at all, we are going to modify the system tables, so a backup of your database is highly recommended. Furthermore, you may be required to customize the scripts to your needs before installation.
 
@@ -70,9 +70,9 @@ It is worth noting that the plugin installation is greatly changed from the prev
 As always when it comes down to install new things, stop your servlet container before moving on.
 
 
-Open the *pom.xml* of your project: locate the *dependencies* tag toward the end of the file, after the *build* tag; if the tag *dependencies* doesn't exist just create a new one just after the closure of *build*.
+Open the `pom.xml` of your project: locate the `<dependencies>` tag toward the end of the file, after the `<build>` tag; if the tag dependencies doesn't exist just create a new one just after the closure of the build tag.
 
-Add the following snippet inside the dependencies, having care to modify the version to your needs:
+Add the following snippet inside the dependencies:
 
 ```xml
             <dependency>
@@ -81,23 +81,8 @@ Add the following snippet inside the dependencies, having care to modify the ver
                 <version>${entando.version}</version><!-- version. Don't remove this comment. -->
                 <type>war</type>
             </dependency>
-            <dependency>
-                <groupId>org.entando.entando.plugins</groupId>
-                <artifactId>entando-plugin-jpuserprofile</artifactId>
-                <version>${entando.version}</version><!-- version. Don't remove this comment. -->
-                <type>zip</type>
-                <classifier>misc</classifier>
-            </dependency> 
 ```
   
-  
-
-At this point we update the project references with a simple `mvn clean process-resources`.
-
-The last step is to update the database tables: if you have previously installed the `ant-contrib` package this is as easy as typing `ant PG-db-restore-plugins` from the terminal window; otherwise you have to update manually the tables, using your preferred DB management tool (e.g. PgAdmin).
-
-To obtain the database scripts just go to Maven Central and locate the *misc* package of your plugin, selecting the correct version e.g. `entando-plugin-jpuserprofile-3.0.0-misc.zip`. This file contains the scripts, namely `port.sql` and `serv.sql` for both MySQL and PostgrSQL DBMS.
-
 You are done! You can verify the correct installation of the plugin going to the administration area and checking for the new item in the *Plugins* menu.
 
 ### <a id="installprod"></a> Installation in a production environment
@@ -108,11 +93,8 @@ From now we will use the name *myportal* when referring to your deployed Entando
 All Entando plugins can be downloaded from the [Maven Central repository](http://search.maven.org/#search|ga|1|entando-plugin),
 just filter by code and by version.
 
-To install jpuserprofile in a production environment two files are needed:
-[entando-plugin-jpuserprofile-3.0.0.war](http://search.maven.org/remotecontent?filepath=org/entando/entando/plugins/entando-plugin-jpuserprofile/3.0.0/entando-plugin-jpuserprofile-3.0.0.war)
-and
-[entando-plugin-jpuserprofile-3.0.0-misc.zip](http://search.maven.org/remotecontent?filepath=org/entando/entando/plugins/entando-plugin-jpuserprofile/3.0.0/entando-plugin-jpuserprofile-3.0.0-misc.zip);
-we will refer to these files as WAR and ZIP package, respectively.
+To install jpuserprofile in a production environment the file
+[entando-plugin-jpuserprofile-3.2.0.war](http://search.maven.org/remotecontent?filepath=org/entando/entando/plugins/entando-plugin-jpuserprofile/3.2.0/entando-plugin-jpuserprofile-3.2.0.war) is needed; we will refer to this file as WAR package.
 
 > The integration activity must be performed after the servlet
 container has been stopped.
@@ -123,9 +105,7 @@ container has been stopped.
 
 -   copy the content of the directory `resources/plugins` of the WAR package into `myportal/resources/plugins/` within the servlet container.
 
--   locate the SQL scripts in the *sql* directory inside the ZIP package. Execute the script `port.sql` (eg. using the free program PgAdmin) to update the Port database in production. The script has the parameter *version* set to *production*, change it accordingly to your needs.
-
--   In the *sql* directory of the ZIP package, locate and execute the script `serv.sql` to update the Serv database in production.
+Now the servlet container can be restarted.
 
 [top](#toc)
 
@@ -233,17 +213,17 @@ You may appreciate the fact that despite being not mandatory (have a look at the
 
 [top](#toc)
 
-## <a id="show"></a> Showlets
+## <a id="show"></a> Widgets
 
 
-The three showlets added to the system allow a visiting user of the portal to manage his/her own profile, account and finally change password.
+The three Widgets added to the system allow a visiting user of the portal to manage his/her own profile, account and finally change password.
 
-In the following picture we find the the showlets **Edit Current User Password** and the **Edit Current User Profile** in the same page
+In the following picture we find the the Widgets **Edit Current User Password** and the **Edit Current User Profile** in the same page
 
 [[img/plugin-manage-user-profile/Entando_User_Profile_plugin_html_42ebf5bd.png]]  
   
   
 
-> The same result can be achieved publishing only the showlet **Edit current user**, if you don't need to separate the two showlets.
+> The same result can be achieved publishing only the Widget **Edit current user**, if you don't need to separate the two Widgets.
 
 [top](#toc)
