@@ -12,7 +12,7 @@
   - [Content Models](#content_models)
 - [Pages](#pages)
   - [Page models](#page_models)
-  - [Showlets](#showlets)
+  - [Widgets](#Widgets)
 - [Resources](#resources)
   - [Resource types](#res_types)
 - [Categories](#categories)
@@ -42,7 +42,7 @@ Entando platform:
 
 -   Resources
 
--   Showlets
+-   Widgets
 
 -   Links
 
@@ -51,7 +51,7 @@ Entando platform:
 
 Please note that some of the elements above belongs to the *core* of the platform – e.g. The Pages Tree – others are specific to the Content Management System which is a *plugin* (whose code is **jacms**) bundled with the platform. For the purpose of this guide we will treat them organically without making distinctions between core and plugin elements.
 
-Another important aspect to consider is that Entando makes an extensive use of XML to represent the vast majority of the elements of the list above: some of them need to be inserted manually in the database (for example the definition of Showlets and Page Models) other are created transparently from the administration interface (e.g. Contents and Content Types). In this guide we give a definition of each of these elements and when possible their XML structure as found in the database.
+Another important aspect to consider is that Entando makes an extensive use of XML to represent the vast majority of the elements of the list above: some of them need to be inserted manually in the database (for example the definition of Widgets and Page Models) other are created transparently from the administration interface (e.g. Contents and Content Types). In this guide we give a definition of each of these elements and when possible their XML structure as found in the database.
 
 [top](#top)
 
@@ -213,7 +213,7 @@ the following:
 <div class="news-2">
   <h2>$content.Title.text</h2>
 
-	#if ( $content.Image1.getImagePath("3")!="" )
+  #if ( $content.Image1.getImagePath("3")!="" )
 	<img src="$content.Image1.getImagePath("3")" alt="$content.Image1.text" />
 	#end
 
@@ -258,9 +258,9 @@ Pages in Entando consist of three main elements:
 
 • **Property**
 
-• **Showlet configuration**
+• **Widget configuration**
 
-In other words a *Page = Model + Property + Showlet Configuration*
+In other words a *Page = Model + Property + Widget Configuration*
 
 ### <a id="page_models"></a> Page models
 
@@ -273,20 +273,20 @@ Each page has a single model associated; the Model is characterized by two eleme
 
 • **Decoration**: the look and feel of the page
 
-### <a id="showlets"></a> Showlet
+### <a id="Widgets"></a> Widgets
 
 
-Entando is a system that operates on a centralized set of services through components called Showlets.
+Entando is a system that operates on a centralized set of services through components called Widgets.
 
-Each showlet provides part of markup that must be incorporated in the final layout. The engine portal contains the logic control and aggregation of showlets and services. Showlets provide the ideal link between services and portal: in this regard showlets are best viewed as a simplification of portlet.
+Each Widget provides part of markup that must be incorporated in the final layout. The engine portal contains the logic control and aggregation of Widgets and services. Widgets provide the ideal link between services and portal: in this regard Widgets are best viewed as a simplification of portlet.
 
-The Showlet is an object used to display information and functionality or services on the pages of the Portal: each frame of the page, as defined by the Page Model, can host a different showlet.
+The Widget is an object used to display information and functionality or services on the pages of the Portal: each frame of the page, as defined by the Page Model, can host a different Widget.
 
 **Note**:
 
-Showlets in Entando are similar to the portlet (JSR 168 standard), but are simpler and do not follow the standard: therefore they have a different name.
+Widgets in Entando are similar to the portlet (JSR 168 standard), but are simpler and do not follow the standard: therefore they have a different name.
 
-**Showlet = JSP model + Logic + Configuration**.
+**Widget = JSP model + Logic + Configuration**.
 
 [top](#top)
 
@@ -371,7 +371,7 @@ The ability to group together similar information by argument, makes possible to
 
 The most common use of the categories is to prepare Contents for automatic publishing: the Contents are automatically grouped by category and then shown in the portal pages.
 
-A real use case is represented by a portal page that presents to the users all the Contents whose topic is "Sport". First a category "Sport" must be created if not available in the category tree; then you must associate the category to the target Contents. Finally you have to publish the Showlet configured to show all the contents whose topic is "Sport". The list is automatically refreshed whenever a new Content is labeled with the "Sport" category.
+A real use case is represented by a portal page that presents to the users all the Contents whose topic is "Sport". First a category "Sport" must be created if not available in the category tree; then you must associate the category to the target Contents. Finally you have to publish the Widget configured to show all the contents whose topic is "Sport". The list is automatically refreshed whenever a new Content is labeled with the "Sport" category.
 
 ### <a id="categ_resources"></a> Categorized resources
 
