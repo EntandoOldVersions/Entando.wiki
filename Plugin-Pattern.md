@@ -163,7 +163,7 @@ You may want to edit the `entando-plugins-parent/pom.xml` and make sure that the
 ### <a id="plug_dep"></a> What about plugin dependencies?
 
 Let's say that our new shining plugin depends on
-`entando-plugin-jpmail`: we have to manually specify this dependency in the POM of the `entando-plugin-jpmyspecialthingy`.  It's worth noting that you have to add *five* entries for each dependency, as shown below:
+`jpmail`: we have to manually specify this dependency in the `pom.xml` of `jpmyspecialthingy`.  It's worth noting that you have to add *three* entries for each dependency, as shown below:
 
 ```xml
     <dependencies>
@@ -171,13 +171,13 @@ Let's say that our new shining plugin depends on
             <dependency>
                 <groupId>org.entando.entando.plugins</groupId>
                 <artifactId>entando-plugin-jpmail</artifactId>
-                <version>3.0.0</version><!-- version. Don't remove this comment. -->
+                <version>${entando.version}</version><!-- version. Don't remove this comment. -->
                 <type>war</type>
             </dependency>
             <dependency>
                 <groupId>org.entando.entando.plugins</groupId>
                 <artifactId>entando-plugin-jpmail</artifactId>
-                <version>3.0.0</version><!-- version. Don't remove this comment. -->
+                <version>${entando.version}</version><!-- version. Don't remove this comment. -->
                 <type>jar</type>
                 <classifier>classes</classifier>
                 <scope>provided</scope>
@@ -185,7 +185,7 @@ Let's say that our new shining plugin depends on
             <dependency>
                 <groupId>org.entando.entando.plugins</groupId>
                 <artifactId>entando-plugin-jpmail</artifactId>
-                <version>3.0.0</version><!-- version. Don't remove this comment. -->
+                <version>${entando.version}</version><!-- version. Don't remove this comment. -->
                 <type>jar</type>
                 <classifier>tests</classifier>
                 <scope>test</scope>
@@ -194,8 +194,20 @@ Let's say that our new shining plugin depends on
         </dependencies>
 ```
 
+Then the dependencies must be declared in the `entando-plugin-jpmyspecialthingy/src/main/resources/component/plugins/jpmyspecialthingy/component.xml` of the plugin:
 
-Please do not copy and paste blindly! Take care of the version of the plugin that, starting from Entando 3.0, matches the core version.
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<component>
+  <code>jpmyspecialthingy</code>
+	<description>My special thing</description>
+	<dependencies>
+		<code>jpmail</code>
+		<!-- other dependencies here -->
+	</dependencies>
+...
+</component>
+```
 
  
 [top](#top)
