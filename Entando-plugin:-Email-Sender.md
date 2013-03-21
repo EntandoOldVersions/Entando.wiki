@@ -4,7 +4,7 @@
 >WARNING: this guide is currently under revision for the release of Entando 3.2
 -->
 
-***Installation and configuration of entando-plugin-jpmail***
+***Installation and configuration of the plugin jpmail***
 
 <a id="toc"></a> ***Table of Contents***
 
@@ -24,8 +24,7 @@
 
 ## <a id="intro"></a> Introduction
 
-The purpose of this guide is to provide a complete description of the Entando **Email Sender** Plugin whose code is **entando-plugin-jpmail** (simply *jpmail* throughout this guide) for the
-*Entando* framework.
+The purpose of this guide is to provide a complete description of the Entando **Email Sender** Plugin whose code is **jpmail** for the Entando framework.
 
 ### <a id="target"></a> Target Audience
 
