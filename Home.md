@@ -1,7 +1,8 @@
 # Welcome to the Entando wiki on GitHub!
 
 Welcome to the wiki of the [Entando Platform](http://www.entando.com/portal/). Newcomers might want to read a detailed [[Introduction]] to the material here contained, in a more verbose fashion.  
-The **latest** stable release of Entando [[3.2 | latest release]] released on March 15th, 2013 The impatient (that is, those who know that it is tremendously easy to setup a portal with few commands) [[might want to start from here | entando:-an-unexpected-journey]]!  
+The **latest** stable release of Entando [[3.2 | latest release]] released on March 15th, 2013.  
+The impatient (that is, those who know that it is tremendously easy to setup a portal with few commands) [[might want to start from here | entando:-an-unexpected-journey]]!  
 
 ## General documentation
 * [[Migration from Entando 3.0 to 3.2 | migration from entando 3 dot 0 0 to 3 dot 2 0]]
