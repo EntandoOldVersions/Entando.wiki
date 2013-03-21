@@ -1,6 +1,7 @@
 # Latest release
 
-The current stable version of Entando is **3.2**, released on March 21st, 2013. (Developers [[should read carefully these notes | notes]]!)
+The current stable version of Entando is **3.2**, released on March 21st, 2013.  
+Developers [[should read carefully these notes | notes]]!
 
 ## News and newsworthy
 
