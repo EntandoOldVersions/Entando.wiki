@@ -63,6 +63,7 @@ In the **Community Plugins** section we are going to list the plugins made avail
 - **Photo gallery** adds a photogallery to the portal
 - **Statistics** elaborates the statistical figures relative to portal pages and published contents
 - **Token API** let users access Entando platform REST APIs through a security token
+- **Front Shortcut** allows portal administrators to edit, configure and manage contents, services and pages directly from the front-end of the portal.
 
 
 [top](#intro)
