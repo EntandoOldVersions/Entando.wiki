@@ -26,6 +26,6 @@ To achieve this result:
 
 ## Change of naming conventions
 
-Developers should read 
+Developers [[should read carefully these notes | notes]]!
 
 
