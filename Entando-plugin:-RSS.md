@@ -1,7 +1,6 @@
 # Entando plugin RSS
 
-***Installation and configuration of entando-plugin-jprss***
-
+***Installation and configuration of the plugin jprss***
 
 <a id="toc"></a> ***Table of Contents***
 
@@ -22,7 +21,7 @@
 ## <a id="intro"></a> Introduction
 
 
-The purpose of this guide is to provide a complete description of the Entando **RSS** plugin whose code is **entando-plugin-jprss** (simply **jprss** throughout this guide) for the Entando platform.
+The purpose of this guide is to provide a complete description of the Entando **RSS** plugin whose code is **jprss** for the Entando platform.
 
 ### <a id="target"></a> Target Audience
 
