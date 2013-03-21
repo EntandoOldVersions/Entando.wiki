@@ -1,7 +1,7 @@
 # Welcome to the Entando wiki on GitHub!
 
 Welcome to the wiki of the [Entando Platform](http://www.entando.com/portal/). Newcomers might want to read a detailed [[Introduction]] to the material here contained, in a more verbose fashion.  
-The **latest** stable release of Entando is [[version 3.2 | latest release]] released on March 15th, 2013. 
+The **latest** stable release of Entando is [[version 3.2 | latest release]] released on March 15th, 2013.  
 The impatient [[might want to start from here | entando:-an-unexpected-journey]].  
 Developers [[should read carefully these notes | notes]]!
 
