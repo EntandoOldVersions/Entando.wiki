@@ -19,7 +19,7 @@
 ## <a id="intro"></a> Introduction
 
 
-The purpose of this guide is to provide a complete description of the Entando **LDAP Connector** plugin  whose code is **jpldap** Entando platform.
+The purpose of this guide is to provide a complete description of the Entando **LDAP Connector** plugin  whose code is **jpldap** for the Entando platform.
 
 ### <a id="target"></a> Target Audience
 
