@@ -1,6 +1,6 @@
 # Entando plugin User Registration
 
-***Installation and configuration of entando-plugin-jpuserreg***
+***Installation and configuration of the plugin jpuserreg***
 
 
 <a id="toc"></a> ***Table of Contents***
@@ -24,8 +24,7 @@
 ## <a id="intro"></a> Introduction
 
 
-The purpose of this document is to provide a complete description of the Entando **User Registration** plugin whose code is
-**entando-plugin-jpuserreg** (simply **jpuserreg** throughout this guide) for the Entando platform.
+The purpose of this document is to provide a complete description of the Entando **User Registration** plugin whose code is **jpuserreg**  for the Entando platform.
 
 ### <a id="target"></a> Target Audience
 
