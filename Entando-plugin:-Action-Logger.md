@@ -1,6 +1,6 @@
 # Entando plugin: Action Logger
 
-***Installation and configuration of the jpactionlogger***
+***Installation and configuration of the plugin jpactionlogger***
 
 
 <a id="toc"></a> ***Table of Contents***
