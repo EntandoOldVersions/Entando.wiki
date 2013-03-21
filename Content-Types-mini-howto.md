@@ -1,7 +1,8 @@
 # Content Types in Entando mini-howto
 
+<!--
 >WARNING: this guide is currently under revision for the release of Entando 3.2
-
+-->
 ***Definition and real world examples***
 
 <a id="top"></a> **Table of Contents** 
