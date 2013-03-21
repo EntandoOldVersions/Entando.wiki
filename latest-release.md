@@ -4,7 +4,7 @@ The current stable version of Entando is **3.2**, released on March 15th, 2013.
 
 ## News and newsworthy
 
-With this release the R&D team focused on the simplification of all the development stages, starting from the installation process, ideally continuing in the path which led to the adoption of Maven for the release 2.4, not to mention the effort to made information available on multiple streams.
+With this release the R&D team focused on the simplification of all the development stages, starting from the installation process, ideally continuing in the path which led to the adoption of Maven for the release 2.4, not to mention the effort to made information available on multiple channels.
 
 To achieve this result:
 
