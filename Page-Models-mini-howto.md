@@ -1,6 +1,8 @@
 # Page Models in Entando mini-howto
 
+<!--
 >WARNING: this guide is currently under revision for the release of Entando 3.2
+-->
 
 ***How to configure Page Models with some real-life examples***
 
