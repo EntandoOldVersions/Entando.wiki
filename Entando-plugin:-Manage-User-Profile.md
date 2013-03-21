@@ -1,6 +1,6 @@
 # Entando plugin Manage User Profile
 
-***Installation and configuration of entando-plugin-jpuserprofile***
+***Installation and configuration of the plugin jpuserprofile***
 
 
 <a id="toc"></a> ***Table of Contents***
@@ -24,7 +24,7 @@
 ## <a id="intro"></a> Introduction
 
 
-The purpose of this guide is to provide a complete description of the Entando **Manage User Profile** plugin whose code is **entando-plugin-jpuserprofile** (simply **jpuserprofile** throughout this guide) for the *Entando* platform.
+The purpose of this guide is to provide a complete description of the Entando **Manage User Profile** plugin whose code is **jpuserprofile** for the Entando platform.
 
 ### <a id="target"></a> Target Audience
 
