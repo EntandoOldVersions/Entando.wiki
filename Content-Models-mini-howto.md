@@ -1,7 +1,7 @@
 # Content Models mini-howto
-
+<!--
 >WARNING: this guide is currently under revision for the release of Entando 3.2
-
+-->
 ***What Content Models are and how to configure them***
 
 <a id="top"></a> **Table of Contents**
