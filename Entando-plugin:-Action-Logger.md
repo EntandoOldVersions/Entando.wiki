@@ -1,6 +1,8 @@
 # Entando plugin: Action Logger
 
+<!--
 >WARNING: this guide is currently under revision for the release of Entando 3.2
+-->
 
 ***Installation and configuration of the entando-plugin-jpactionlogger***
 
@@ -205,4 +207,6 @@ The correct configuration of the parameters to be excluded is shown below:
 
 [top](#toc)
 
+<!--
 >RIMOSSO: artefatti zip, pacchetto zip da scaricare e istruzioni relative al setup db
+-->
