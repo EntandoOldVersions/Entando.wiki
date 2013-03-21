@@ -1,6 +1,8 @@
 # Developer's Guide - Plugins
 
+<!--
 >WARNING: this guide is currently under revision for the release of Entando 3.2
+-->
 
 ***The Entando path to plugins***  
 
@@ -465,4 +467,6 @@ usual subdirectories in `css`, `img`, `js`.
 [top](#top)
 
 
+<!--
 > RIMOSSO: riferimento al pacchetto zip con gli script del db, riferimenti ad ant-contrib per l'installazione del plugin
+-->
