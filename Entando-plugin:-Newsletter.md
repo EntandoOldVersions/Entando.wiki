@@ -1,6 +1,6 @@
 # Entando plugin Newsletter
 
-***Installation and configuration of the entando-plugin-jpnewsletter***
+***Installation and configuration of the plugin jpnewsletter***
 
 
 
@@ -26,7 +26,7 @@
 
 ## <a id="intro"></a> Introduction
 
-The purpose of this document is to provide a complete description of the Entando **Newsletter** plugin whose code is **entando-plugin-jpnewsletter** (simply **jpnewsletter** throughout this guide) for the *Entando* platform.
+The purpose of this document is to provide a complete description of the Entando **Newsletter** plugin whose code is **jpnewsletter** for the Entando platform.
 
 ### <a id="target"></a> Target Audience
 
