@@ -1,7 +1,8 @@
 # Pattern for application services creation and integration
 
+<!--
 >WARNING: this guide is currently under revision for the release of Entando 3.2
-
+-->
 <!-- The only reference to the version of Entando is the "scope" -->
 
 
@@ -723,4 +724,6 @@ create the entry point for the new service.
 
 [top](#top)
 
+<!--
 >RIMOSSO: riferimenti alla versione di Entando
+-->
