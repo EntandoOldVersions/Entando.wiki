@@ -18,7 +18,7 @@
 
 ## <a id="intro"></a> Introduction
 
-The purpose of this guide is to provide a complete description of the *Action Logger* Plugin whose code is **jpactionlogger** for the *Entando* platform.
+The purpose of this guide is to provide a complete description of the **Action Logger** Plugin whose code is **jpactionlogger** for the Entando platform.
 
 ### <a id="target"></a> Target Audience
 
