@@ -1,6 +1,7 @@
 # Entando plugin: Content Versioning
-
+<!--
 >WARNING: this guide is currently under revision for the release of Entando 3.2
+-->
 
 ***Installation and configuration of entando-plugin-jpversioning***
 
