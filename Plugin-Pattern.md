@@ -186,23 +186,9 @@ Let's say that our new shining plugin depends on
                 <groupId>org.entando.entando.plugins</groupId>
                 <artifactId>entando-plugin-jpmail</artifactId>
                 <version>3.0.0</version><!-- version. Don't remove this comment. -->
-                <type>zip</type>
-                <classifier>misc</classifier>
-            </dependency>
-            <dependency>
-                <groupId>org.entando.entando.plugins</groupId>
-                <artifactId>entando-plugin-jpmail</artifactId>
-                <version>3.0.0</version><!-- version. Don't remove this comment. -->
                 <type>jar</type>
                 <classifier>tests</classifier>
                 <scope>test</scope>
-            </dependency>
-            <dependency>
-                <groupId>org.entando.entando.plugins</groupId>
-                <artifactId>entando-plugin-jpmail</artifactId>
-                <version>3.0.0</version><!-- version. Don't remove this comment. -->
-                <type>zip</type>
-                <classifier>misc-test</classifier>
             </dependency>
       .....
         </dependencies>
