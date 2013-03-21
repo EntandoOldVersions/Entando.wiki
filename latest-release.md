@@ -24,6 +24,8 @@ To achieve this result:
 <!-- -->
 - we enhanced the API Engine module which allows to query, update, and delete contents, resources stored in your Entando portals.
 
+## Change of naming conventions
 
+Developers should read 
 
 
