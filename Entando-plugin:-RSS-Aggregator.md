@@ -1,6 +1,6 @@
 # Entando plugin RSS Aggregator
 
-***Installation and configuration of entando-plugin-jprssaggregator***
+***Installation and configuration of the plugin jprssaggregator***
 
 
 <a id="toc"></a> ***Table of Contents***
@@ -19,7 +19,7 @@
 ## <a id="intro"></a> Introduction
 
 
-The purpose of this document is to provide a complete description of the Entando **RSS Aggregator** plugin whose code is **entando-plugin-jprssaggregator** (simply **jprssaggregator** throughout this guide) for the *Entando* platform.
+The purpose of this document is to provide a complete description of the Entando **RSS Aggregator** plugin whose code is **jprssaggregator** for the Entando platform.
 
 ### <a id="target"></a> Target Audience
 
