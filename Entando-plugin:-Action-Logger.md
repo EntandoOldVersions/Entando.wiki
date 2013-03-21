@@ -1,6 +1,6 @@
 # Entando plugin: Action Logger
 
-***Installation and configuration of the entando-plugin-jpactionlogger***
+***Installation and configuration of the jpactionlogger***
 
 
 <a id="toc"></a> ***Table of Contents***
@@ -18,7 +18,7 @@
 
 ## <a id="intro"></a> Introduction
 
-The purpose of this guide is to provide a complete description of the *Action Logger* Plugin whose code is **entando-plugin-jpactionlogger** (simply *jpactionlogger* throughout this guide) for the *Entando* platform.
+The purpose of this guide is to provide a complete description of the *Action Logger* Plugin whose code is **jpactionlogger** for the *Entando* platform.
 
 ### <a id="target"></a> Target Audience
 
