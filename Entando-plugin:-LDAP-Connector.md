@@ -4,7 +4,7 @@
 >WARNING: this guide is currently under revision for the release of Entando 3.2
 -->
 
-***Installation and configuration of entando-plugin-jpldap***
+***Installation and configuration of the plugin jpldap***
 
 
 <a id="toc"></a> ***Table of Contents***
@@ -23,7 +23,7 @@
 ## <a id="intro"></a> Introduction
 
 
-The purpose of this guide is to provide a complete description of the Entando **LDAP Connector** plugin  whose code is **entando-plugin-jpldap** (simply **jpldap** throughout this guide) for the *Entando* platform.
+The purpose of this guide is to provide a complete description of the Entando **LDAP Connector** plugin  whose code is **jpldap** Entando platform.
 
 ### <a id="target"></a> Target Audience
 
