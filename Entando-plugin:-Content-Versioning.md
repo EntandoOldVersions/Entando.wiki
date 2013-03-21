@@ -1,6 +1,6 @@
 # Entando plugin: Content Versioning
 
-***Installation and configuration of entando-plugin-jpversioning***
+***Installation and configuration of the plugin jpversioning***
 
 <a id="toc"></a> ***Table of Contents***
 
@@ -21,7 +21,7 @@
 ##  <a id="intro"></a> Introduction
 
 
-The purpose of this document is to provide a complete description of the  **Content Versioning Plugin** whose code is **entando-plugin-jpversioning** (simply *jpversioning* throughout this document) for the *Entando* platform.
+The purpose of this guide is to provide a complete description of the **Action Logger** Plugin whose code is **jpactionlogger** for the Entando platform.
 
 ###  <a id="target"></a> Target Audience
 
