@@ -1,6 +1,6 @@
 # Entando plugin Web Dynamic Forms
 
-***Installation and configuration of entando-plugin-jpwebdynamicform***
+***Installation and configuration of the plugin jpwebdynamicform***
 
 
 <a id="toc"></a> ***Table of Contents***
@@ -25,8 +25,7 @@
 ## <a id="intro"></a> Introduction
 
 
-The purpose of this guide is to provide a complete description of the Entando **Web Dynamic Forms** plugin whose code is **entando-plugin-jpwebdynamicform** (simply **jpwebdynamicform**
-throughout this guide) for the Entando platform.
+The purpose of this guide is to provide a complete description of the Entando **Web Dynamic Forms** plugin whose code is **jpwebdynamicform** for the Entando platform.
 
 ### <a id="target"></a> Target Audience
 
