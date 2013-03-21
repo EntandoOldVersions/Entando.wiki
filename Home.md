@@ -47,6 +47,7 @@ The [[introduction page | Introduction]] contains a description of each plugin w
 - **Photo gallery**
 - **Statistics**
 - **Token API**
+- **Front Shortcut plugin**
 
 
 ## Some quick links and use cases:
