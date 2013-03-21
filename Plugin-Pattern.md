@@ -194,7 +194,7 @@ Let's say that our new shining plugin depends on
         </dependencies>
 ```
 
-Then the dependencies must be declared in the `entando-plugin-jpmyspecialthingy/src/main/resources/component/plugins/jpmyspecialthingy/component.xml` of the plugin:
+Then the dependency must be declared in the component descriptor of the plugin: modify the file `entando-plugin-jpmyspecialthingy/src/main/resources/component/plugins/jpmyspecialthingy/component.xml` as report below:
 
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
