@@ -32,7 +32,7 @@ So, for the quick way:
 1. install openssh-server on SERVER
 1. on SERVER, give `root` a password so you can now log in as root
 1. (optional) on SERVER, have also a regular user which is also a sudoer (more on this later)
-1. download somewhere on LOCAL: https://gist.github.com/raw/3973728/e2daa1c135dec6814f1277bc743fcc1baafd9596/provision-entando-1-system-update.sh
+1. download somewhere on LOCAL: https://gist.github.com/trumbitta/3973728/raw/e2daa1c135dec6814f1277bc743fcc1baafd9596/provision-entando-1-system-update.sh
 1. download somewhere on LOCAL: 
 https://gist.github.com/trumbitta/3973728/raw/bd0a94d3ae0b029581a712a517fd345d4782f0d8/provision-entando-2-system-environment.sh
 1. open and edit `provision-entando-2-system-environment.sh`, find this block at the very top:  
