@@ -5,7 +5,7 @@ This guide is aimed at a well defined environment:
 
 * Ubuntu 12.04 LTS - Server - @32bit
 * Fresh install, no additions but openssh-server
-* Application based on Entando 3.0.0
+* Application based on Entando 3.2.0
 
 BTW, we'll be very glad to review any proposed addition for different environments (and bug fixes for this environment, of course)!
 
@@ -43,7 +43,7 @@ FQDN="www.mydomain.com"
 APPNAME="helloentando"
 PG_USER="uentando"
 PG_PASSWORD="pentando"
-ENTANDO_VERSION="3.0.0"
+ENTANDO_VERSION="3.2.0"
 #
 # END conf
 ```
@@ -315,6 +315,13 @@ The values in the following examples must of course be adapted to your environme
 [... ignorable snippet ...]
 ```
 #### 2. `src/main/filters/filter-production.properties`  
+Comment out all the `# --------------------- Database Configuration: <DBMS> ---------------------` lines you find.  
+Then, uncomment only the group of lines starting with:  
+`# --------------------- Database Configuration: PostgreSQL ---------------------`  
+and ending with:  
+` --------------------- Database Configuration: MySQL ---------------------`
+
+Then you can edit the proper properties:  
 ```properties
 # [... ignorable snippet ...]
 profile.application.baseurl.hostname=www.mydomain.com
@@ -343,17 +350,14 @@ imagemagick.enabled=true
 ```
 
 ### Preparing the databases
-__WARNING! Please understand that the following command is destructive, will replace any existing databases with fresh new ones, and then will proceed to populate them with the data stored in__ `src/main/db/tar`.
+Create now two empty schemas, which Entando will populate with its data later on startup.  
 ```
-$> ant PG-db-full-update
+$> ant PG-db-create
 ```
 Done.  
 No really, it's done.
 
 ### Preparing the WAR
-Don't miss this fix and check if your application needs it too: https://github.com/entando/entando-archetype-portal-generic/commit/fe9af2de17b29b9ecba04808cfa88924247975e4#diff-1
-
-Somebody at the `tomcat7-maven-plugin` dev team thought it would have been funny reverting back some weeks worth of improvements in version 2.0-SNAPSHOT while releasing a full-featured 2.0
 ```
 $> ant WAR-build
 ```
