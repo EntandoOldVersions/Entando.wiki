@@ -1,6 +1,8 @@
 # How to start my own portal based on _mavenized_ Entando
 
+<!--
 >WARNING: this guide is currently under revision for the release of Entando 3.2
+-->
 
 ## Use case
 I work at _My Company_, whose website is <http://www.mycompany.com/>
@@ -27,4 +29,6 @@ Done. You can:
 
 When you are ready to deploy, check and edit `src/main/filters/filter-production.properties` and launch `ant WAR-build`.
 
+<!--
 >MODIFICATO: aggiunto procedura per il creare le tabelle in caso di modifica del filtro
+-->
