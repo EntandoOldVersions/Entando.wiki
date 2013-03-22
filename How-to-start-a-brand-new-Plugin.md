@@ -1,6 +1,8 @@
 # How to start a brand new Plugin
 
+<!--
 >WARNING: this guide is currently under revision for the release of Entando 3.2
+-->
 
 ## Use case
 I want to start a brand new Plugin: `entando-plugin-jpmyspecialthingy`
@@ -74,7 +76,25 @@ Say you want to use entando-plugin-jpmail as a dependency.
 </dependency>
 
 ```
+
+Then the dependency must be declared in the component descriptor of the plugin: modify the file `entando-plugin-jpmyspecialthingy/src/main/resources/component/plugins/jpmyspecialthingy/component.xml` as report below:
+
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<component>
+  <code>jpmyspecialthingy</code>
+  <description>My special thing</description>
+	<dependencies>
+		<code>jpmail</code>
+		<!-- other dependencies here -->
+	</dependencies>
+...
+</component>
+```
+
 2. Done!
    Go try some mvn commands :)
 
+<!--
 > RIMOSSO: riferimento agli artifact zip MODIFICATO: versione del plugin mettere ${entando.version} o suggerire che si può fare?
+-->
