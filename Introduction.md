@@ -1,5 +1,7 @@
 # Introduction
 
+
+
 <a id="intro"></a> 
 Please consider all the material of this wiki as a work in progress: we are always tuning the documentation as soon as we receive feedback from users: we consider these pages as a starting point toward a better documentation (which makes Entando a _better_ platform)
 
@@ -12,18 +14,20 @@ If you follow us on [Twitter](http://twitter.com/#!/EntandoSrl), [Facebook](http
 
 We are uploading and arranging the materials so to meet the needs of the newcomers:
 
-In the **General documentation** section are listed the following guides:
-  - **[[Setup a Java development environment for the Entando Platform]]**  
+In the **General documentation** section are listed the following guides:  
+- **[[Migration from Entando 3.0 to 3.2 | migration from entando 3 dot 0 0 to 3 dot 2 0]]**  
+  This step by step guide shows the procedure to port the core of your Entando 3.0 installation to version 3.2
+- **[[Setup a Java development environment for the Entando Platform]]**  
     This document explains how to setup a development environment for Java developers. Those who are approaching "Entando" for the first time will find all the software needed in the first place to _run_, and then a few configuration hints to develop _on_ the Entando platform.
-  - **[[The Entando model]]**  
+- **[[The Entando model]]**  
     This is an overall view of the model of the platform. Users, Groups, Contents etc. are introduced from an high level perspective, without going too deep in the subject.
-  - [[Build an Entando portal]]  
-  The material contained in this page resumes some of the concepts already seen in the Entando Model, to deepen subjects such as Pages, Contents and Showlets; the aim is to provide quick information to build a portal.
-  - **[[Pattern for application services creation and integration]]**  
+- [[Build an Entando portal]]  
+  The material contained in this page resumes some of the concepts already seen in the Entando Model, to deepen subjects such as Pages, Contents and Widgets; the aim is to provide quick information to build a portal.
+- **[[Pattern for application services creation and integration]]**  
   This developers-oriented document shows the way and the conventions adopted to create Application Services in the Entando core.
-  - **[[Plugin Pattern]]**  
+- **[[Plugin Pattern]]**  
   This guide explains how to create applications services in form of Entando plugins.
-  - **[[Entando Rest API Engine|Entando REST API Engine]]**  
+- **[[Entando Rest API Engine|Entando REST API Engine]]**  
 This guide shows how to implement a REST based service
 
 In the **Community Plugins** section we are going to list the plugins made available for the community.
@@ -46,7 +50,7 @@ In the **Community Plugins** section we are going to list the plugins made avail
 - **Fast Content Edit** allows administrator edit contents directly from the portal pages
 - **My Portal Plus** let users arrange the widgets in a page with the drag and drop
 - **Share With** let visitors share portal contents in their preferred social network
-- **Showlet Replicator** echoes the showlet contained in a given frame of a page in another page of the portal
+- **Widget Replicator** echoes the Widget contained in a given frame of a page in another page of the portal
 - **Survey - Questionnaire** lets administrator create polls for the portal visitors
 - **Address Book** creates an address book using [[user profiles | Entando plugin: Manage User Profile]] (or let users manage their own private address book)
 - **Avatar** let users associate an avatar taken from [Gravatar](https://en.gravatar.com/) to their portal account
@@ -59,6 +63,7 @@ In the **Community Plugins** section we are going to list the plugins made avail
 - **Photo gallery** adds a photogallery to the portal
 - **Statistics** elaborates the statistical figures relative to portal pages and published contents
 - **Token API** let users access Entando platform REST APIs through a security token
+- **Front Shortcut** allows portal administrators to edit, configure and manage contents, services and pages directly from the front-end of the portal.
 
 
 [top](#intro)
@@ -88,3 +93,6 @@ All our effort is aimed at building a community so we always try our hardest to 
 All the relevant questions in the Google Groups will be included in the FAQ section
 
 [top](#intro)
+
+
+>TODO: capire come si relazionano **Entando: unexpected journey** con __How to start my own portal based on mavenized Entando__

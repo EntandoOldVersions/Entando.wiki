@@ -1,5 +1,9 @@
 # Page Models in Entando mini-howto
 
+<!--
+>WARNING: this guide is currently under revision for the release of Entando 3.2
+-->
+
 ***How to configure Page Models with some real-life examples***
 
 
@@ -42,9 +46,9 @@ In order to take the maximum advantage of the present document, it is necessary 
 
 
 A Page Model is a summary of the characteristics of a Page: every page in the Entando platform has a model associated with it which lets administrators to configure the properties of the page and to deploy
-Showlets into it.
+Widgets into it.
 
-Pages have two souls: the **XML** and the **Markup**. The XML configuration specifies the positions – or **frames** – where Showlets can be placed, while the Markup defines the graphical aspect.
+Pages have two souls: the **XML** and the **Markup**. The XML configuration specifies the positions – or **frames** – where Widgets can be placed, while the Markup defines the graphical aspect.
 
 Even if Portal can have as many Page Model as it needs, usually two are always present: a page model for the home page and another one for the internal pages.
 
@@ -54,7 +58,7 @@ Dessì](https://twitter.com/NKjoep) made available for public use a tool that as
 ### <a id="xml"></a> The two souls of a Page Model \#1 : XML
 
 
-The first decision the designer must make is about the structure of the pages: that means establishing the position of default Showlets and to organize the spaces where the remaining Showlets can be placed by the
+The first decision the designer must make is about the structure of the pages: that means establishing the position of default Widgets and to organize the spaces where the remaining Widgets can be placed by the
 administrator.
 
 Let's say we have just created a new project whose artifactId is **myportal**: the project will have a database named *myportlPort*; this is the where we are going to put the configuration of the Page Models providing, in the table named - guess how? - **pagemodels,** the following data:
@@ -72,8 +76,8 @@ _home_,  *internal_2columns*
 ```xml
 <frames>
   <frame pos="0">
-		<descr>Language</descr>
-		<defaultShowlet code="lang" />
+    <descr>Language</descr>
+  	<defaultShowlet code="lang" />
 	</frame>
 	<frame pos="1">
 		<descr>Search</descr>
@@ -101,9 +105,9 @@ _Important_: if the configuration is not for the homepage, don't forget to speci
 
 The configuration above represents a page with *twelve* frames, starting from 0 to 11. Some frame has a description which helps the administrator or the designer to figure out what is the aim of that frame.
 
-When a group of Showlets repeats itself over all pages which use a given page model it is handy to use the tag *\<defaultShowlet/\>* so that the system automatizes the deploy process (on request).
+When a group of Widgets repeats itself over all pages which use a given page model it is handy to use the tag *\<defaultShowlet/\>* so that the system automatizes the deploy process (on request).
 
-Some Showlets might also require a configuration: in this case the properties must be specified. In the following example the administrator is creating a menu with all the pages which derive from the Homepage:
+Some Widgets might also require a configuration: in this case the properties must be specified. In the following example the administrator is creating a menu with all the pages which derive from the Homepage:
 
 ```xml
 <properties> 
@@ -126,14 +130,14 @@ be:
 
 `home.jsp`, `internal_2columns.jsp`
 
-How we declare the presence of a showlet within the jsp? This is easily accomplished by placing a \<wp\> tag a place of our choice:
+How we declare the presence of a Widget within the jsp? This is easily accomplished by placing a \<wp\> tag a place of our choice:
 
 
 ```xml
 <%@ taglib prefix="wp" uri="/aps-core" %>
 <!-- insert content negotiation, doctype etc. -->
 . . . .
-<!-- Show me the frame 0 showlet in all its splendor -->
+<!-- Show me the frame 0 Widget in all its splendor -->
 <wp:show frame="0">
 . . . .
 
@@ -142,7 +146,7 @@ How we declare the presence of a showlet within the jsp? This is easily accompli
 Interface experts will also need to create CSS files in the directory
 `…/src/main/webapp/resources/static/ css`.
 
-Designers are strongly encouraged to organize their CSS' in apposite folders; for example, the Entando team usually create the *pagemodels*, *contentmodels* and *Showlets* directories, depending on the project requirements.
+Designers are strongly encouraged to organize their CSS' in apposite folders; for example, the Entando team usually create the *pagemodels*, *contentmodels* and *Widgets* directories, depending on the project requirements.
 
 For your convenience, the tag **\<wp:cssURL /\>** points to this folder.
 
@@ -226,7 +230,7 @@ Please do not copy and paste blindly from this document because embedded element
 ```
  
 In this example we see the model for the Homepage: we have 15 frames (0 → 14).
-Some Showlets, namely the *search form*, *breadcrumbs*, the two *menus*, *latest news* and the *latest events* are declared as defaults for the respective frames whereas the remaining frames are left free for general use. The corresponding showlet code are, respectively: *search_form*, *navigation_breadcrumbs*, *navigation_menu*, *news_latest*, *events_latest*
+Some Widgets, namely the *search form*, *breadcrumbs*, the two *menus*, *latest news* and the *latest events* are declared as defaults for the respective frames whereas the remaining frames are left free for general use. The corresponding Widget code are, respectively: *search_form*, *navigation_breadcrumbs*, *navigation_menu*, *news_latest*, *events_latest*
 
 It is important to notice that:
 
@@ -287,7 +291,7 @@ But the configuration alone would be nothing without the associated markup page 
 </html>
 ```
 
-In this example we see how to include the Showlets in the Markup.
+In this example we see how to include the Widgets in the Markup.
 
 Please note how:
 
@@ -359,7 +363,7 @@ Please note how:
 
 In the example above we have an Internal Page with 12 frames (again, 0 → 11)
 
-We have a number of default showlet namely *search_form*, *navigation_breadcrumbs*, *navigation_menu* while the remaining Frames were left free.
+We have a number of default Widget namely *search_form*, *navigation_breadcrumbs*, *navigation_menu* while the remaining Frames were left free.
 
 The menu placed in the Box #1 of the first column has been configured to display all the child pages originating from the homepage, while the menu in the footer displays the site map e the contact-us page.
 

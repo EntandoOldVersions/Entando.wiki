@@ -1,7 +1,9 @@
 # Content Types in Entando mini-howto
 
+<!--
+>WARNING: this guide is currently under revision for the release of Entando 3.2
+-->
 ***Definition and real world examples***
-
 
 <a id="top"></a> **Table of Contents** 
 
@@ -159,8 +161,8 @@ representation similar to the following:
 
 <contenttype typecode="CNG" typedescr="Generic Content"
   viewpage="contentview" listmodel="11" defaultmodel="1">
-	<attributes>
-		<attribute name="Title" attributetype="Text" indexingtype="text"
+  <attributes>
+  	<attribute name="Title" attributetype="Text" indexingtype="text"
 			searcheable="true" required="true" />
 		<attribute name="Abstract" attributetype="Longtext"
 			indexingtype="text" />

@@ -1,4 +1,9 @@
 # What if I want to write and test a new feature in my own portal?
+
+<!--
+>WARNING: this guide is currently under revision for the release of Entando 3.2
+-->
+
 ## Writing and testing a feature which isn't using any Plugin
 No panic.
 
@@ -25,7 +30,7 @@ Say your are writing a feature that uses `entando-plugin-jpaddressbook`, here is
      dependency of type = war)  
 -->
 <dependency>
-	<groupId>org.entando.entando.plugins</groupId>
+  <groupId>org.entando.entando.plugins</groupId>
 	<artifactId>entando-plugin-jpaddressbook</artifactId>
 	<version>0.0.3-SNAPSHOT</version>
 	<type>jar</type>
@@ -47,19 +52,8 @@ Say your are writing a feature that uses `entando-plugin-jpaddressbook`, here is
 	<classifier>classes</classifier>
 	<scope>test</scope>
 </dependency>
+```
 
 <!--
-     You added the sql files for runtime. 
-     Now add the sql files for testing, but NOT with scope = test. 
-     Otherwise they are not going to be resolved transitively.
-     And this IS being a bug of Maven since 2005.
-     http://jira.codehaus.org/browse/MNG-1378
+	>RIMOSSO: riferimto all'artefatto zip
 -->
-<dependency>
-	<groupId>org.entando.entando.plugins</groupId>
-	<artifactId>entando-plugin-jpaddressbook</artifactId>
-	<version>0.0.3-SNAPSHOT</version>
-	<type>zip</type>
-	<classifier>misc-test</classifier>
-</dependency>
-```

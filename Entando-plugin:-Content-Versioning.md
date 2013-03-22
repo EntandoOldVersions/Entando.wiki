@@ -1,4 +1,7 @@
 # Entando plugin: Content Versioning
+<!--
+>WARNING: this guide is currently under revision for the release of Entando 3.2
+-->
 
 ***Installation and configuration of the plugin jpversioning***
 
@@ -21,7 +24,7 @@
 ##  <a id="intro"></a> Introduction
 
 
-The purpose of this guide is to provide a complete description of the **Action Logger** Plugin whose code is **jpactionlogger** for the Entando platform.
+The purpose of this document is to provide a complete description of the  **Content Versioning Plugin** whose code is **jpversioning** for the Entando platform.
 
 ###  <a id="target"></a> Target Audience
 
@@ -48,8 +51,7 @@ For the purpose of the current document, a few Maven and Ant commands are shown:
 ### <a id="specs"></a> Technical specification
 
 
-jpversioning is a *pure* plugin, thus it neither affects the core of the
-system nor the existing functionality.
+jpversioning is a **pure** plugin, thus it neither affects the core of the system nor the existing functionality.
 
 ### <a id="packages"></a> Packages
 
@@ -64,9 +66,9 @@ It is worth noting that the plugin installation is greatly changed from the prev
 > As always when it comes down to install new things, stop your servlet container before moving on.
 
 
-Open the `pom.xml` of your project: locate the *dependencies* tag toward the end of the file, after the **build** tag; if the tag **dependencies** doesn't exist just create a new one just after the closure of **build**.
+Open the `pom.xml` of your project: locate the `<dependencies>` tag toward the end of the file, after the `<build>` tag; if the tag dependencies doesn't exist just create a new one just after the closure of the build tag.
 
-Add the following snippet inside the dependencies, having care to modify the version to your needs:
+Add the following snippet inside the dependencies:
 
 ```xml
     <dependency>
@@ -75,22 +77,7 @@ Add the following snippet inside the dependencies, having care to modify the ver
         <version>${entando.version}</version>
         <type>war</type>
     </dependency>
-    <dependency>
-        <groupId>org.entando.entando.plugins</groupId>
-        <artifactId>entando-plugin-jpversioning</artifactId>
-        <version>${entando.version}</version>
-        <type>zip</type>
-        <classifier>misc</classifier>
-    </dependency> 
 ```
-
-
-At this point we update the project references with a simple `mvn clean process-resources`.
-
-The last step is to update the database tables: if you have previously installed the `ant-contrib` package this is as easy as typing `ant PG-db-restore-plugins` from the terminal window; otherwise you have to update manually the tables, using your preferred DB management tool (e.g. PgAdmin).
-
-To obtain the database scripts just go to Maven Central and locate the *misc* package of your plugin, selecting the correct version e.g. `entando-plugin-jpversioning-3.0.0-misc.zip`. This file contains the scripts, namely `port.sql` and `serv.sql` for both MySQL and PostgrSQL
-DBMS.
 
 You are done! You can verify the correct installation of the plugin going to the administration area and checking for the new item in the *Plugins* menu.
 
@@ -100,13 +87,12 @@ From now we will use the name *myPortal* when referring to your deployed Entando
 
 All Entando plugins can be downloaded from the [Maven Central repository](http://search.maven.org/#search|ga|1|entando%20plugin), just filter by code and by version.
 
-To install jpversioning in a production environment two files are
-needed:
-[entando-plugin-jpversioning-3.0.0.war](http://search.maven.org/remotecontent?filepath=org/entando/entando/plugins/entando-plugin-jpversioning/3.0.0/entando-plugin-jpversioning-3.0.0.war) and [entando-plugin-jpversioning-3.0.0-misc.zip](http://search.maven.org/remotecontent?filepath=org/entando/entando/plugins/entando-plugin-jpversioning/3.0.0/entando-plugin-jpversioning-3.0.0-misc.zip); we will refer to these file as WAR and ZIP package, respectively.
+To install jpversioning in a production environment the file
+[entando-plugin-jpversioning-3.2.0.war](http://search.maven.org/remotecontent?filepath=org/entando/entando/plugins/entando-plugin-jpversioning/3.2.0/entando-plugin-jpversioning-3.2.0.war) is needed; we will refer to this file as WAR package.
 
 The WAR package might contain the dependencies of other plugins; when performing copy operations you may accidentally overwrite your previous customizations of the JSP files, so you are warmly recommended to create a backup of your installation.
 
-> the integration activity must be performed after the servlet container has been stopped.
+> The integration activity must be performed after the servlet container has been stopped.
 
 -  copy the content of `WEB-INF/lib` directory of the WAR package, to `myportal/WEB-INF/lib/` directory
 
@@ -115,7 +101,7 @@ The WAR package might contain the dependencies of other plugins; when performing
 
 -  create the directory `myportal/resources/plugins/` if it does not exist. Copy the content of the directory `resources/plugins` of the WAR package into `myportal/resources/plugins/` within the servlet container
 
--   update the Port database using the `port.sql` script, located in the `sql/[PostgreSQL|MySQL]` directory of the ZIP package. The sript has the *version* parameter set to *production*; change it to your needs in the unlikely case that the portal has a different value.
+Now the servlet container can be restarted.
 
 [top](#toc)
 

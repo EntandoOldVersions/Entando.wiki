@@ -1,5 +1,7 @@
 # Content Models mini-howto
-
+<!--
+>WARNING: this guide is currently under revision for the release of Entando 3.2
+-->
 ***What Content Models are and how to configure them***
 
 <a id="top"></a> **Table of Contents**
@@ -48,7 +50,7 @@ In order to take the maximum advantage of the present document, it is necessary 
 
 The purpose of Content Models is to represent in the proper manner information, which are enclosed in Contents, within the pages of an Entando-based portal.
 
-Usually each Content Type has at least two models: one is used to display the details of a given Content, the other is needed when the content appears in a list (for example in the ListViewer Showlet).
+Usually each Content Type has at least two models: one is used to display the details of a given Content, the other is needed when the content appears in a list (for example in the ListViewer Widget).
 
 Content Models can be created from the administration interface from the left menu → **Contents** → **Content** **Models**.
 
@@ -253,8 +255,8 @@ simply **CNG** -
 ```xml
 <contenttype typecode="CNG" typedescr="Contenuto generico"
   viewpage="contentview" listmodel="11" defaultmodel="1">
-	<attributes>
-		<attribute name="Title" attributetype="Text" required="true" />
+  <attributes>
+  	<attribute name="Title" attributetype="Text" required="true" />
 		<attribute name="Abstract" attributetype="Longtext" />
 		<attribute name="Body" attributetype="Hypertext" />
 		<attribute name="Image_1" attributetype="Image" />

@@ -1,12 +1,17 @@
 # Pattern for application services creation and integration
 
+<!--
+>WARNING: this guide is currently under revision for the release of Entando 3.2
+-->
+<!-- The only reference to the version of Entando is the "scope" -->
+
 
 ***How to add application services to the Entando platform***
 
 
 <a id="top"></a> **Table of Contents**
 
-- [Scope of the document](#scope)
+- [Scope of the guide](#scope)
   - [Intended audience](#audience)
   - [Prerequisites](#prereq)
 - [Introduction](#introduction)
@@ -17,9 +22,9 @@
 - [How to create an Entando service](#create)
   - [Business Layer and Data Layer](#data_layer)
   - [Implementation](#implementation)
-      - [Example of a possible init method](#ex_init)
+      - [Example of a possible init method](#ex_init)
       - [Example of the name definition of the manager through a constant](#ex_man)
-      - [Example of a possible DAO Class](#ex_dao)
+      - [Example of a possible DAO Class](#ex_dao)
       - [Example of a complete bean declaration](#ex_bean)
   - [jUnit tests for the Data Layer and Business Layer](#junit)
   - [How to extend existing Entando Managers](#extend)
@@ -33,30 +38,28 @@
   - [Creation of a new voice in the Administration Area](#new)
   - [Modifying the existing administration area interfaces](#modify)
 
-## <a id="scope"></a> Scope of the document
+## <a id="scope"></a> Scope of the guide
 
 
-The aim of this document is to give a detailed description of the
-architectural model of Entando 3.0 and the steps to follow to create a
-new application service.
+The aim of this guide is to give a detailed description of the architectural model of Entando 3.2 and the steps to follow to create a new application service.
 
 ### <a id="audience"></a> Intended audience
 
 
-This document is for developers aiming to build a new *application
-Service* for Entando 3.0.
+This guide is for developers aiming to build a new *application
+Service* for the Entando platform.
 
 ### <a id="prereq"></a> Prerequisites
 
 
-In order to take the maximum advantage of the present document, it is
+In order to take the maximum advantage of the present guide, it is
 necessary to have a basic knowledge about: the Java platform, the Apache
 Tomcat servlet container.
 
 You are also required to fully understand what Struts² and Tiles
 framework are because they are extensively used within the system: in
 this respect we won't analyze the code in detail; this makes the present
-document more of a step-by-step recipe to cook new services.
+guide more of a step-by-step recipe to cook new services.
 
 [top](#top)
 
@@ -68,8 +71,7 @@ implements a basic system funtionality. A Manger is also the main
 handler of that particular functionality.
 
 Services are divided in two groups, basic services and CMS services;
-please note that CMS services are served by the jACMS plugin which is
-provided in bundle with Entando itself.  
+please note that CMS services are served by the `jACMS` plugin which is provided in bundle with Entando itself.  
   
 
 The basic services comprehend:  
@@ -88,7 +90,7 @@ The basic services comprehend:
 -   **PageManager**: page handler
 -   **PageModelManager**: this service handles the various page models
 -   **RoleManager**: role manager
--   **ShowletTypeManager**: this service manages the showlets (ShowletTypes) types defined in the system
+-   **ShowletTypeManager**: this service manages the Widgets (ShowletTypes) types defined in the system
 -   **UrlManager**: this manager creates a URL to page of the Portal from essential information
 -   **UserManager**: account manager
 -   **ShortcutManager**: this manager handles the shortcuts of the main page of the administration view
@@ -144,8 +146,8 @@ presence of the elements of the new service in all of the three layers
 depends on characteristics of the service itself. The typical service
 which needs the usual addition, removal, editing and searching
 operations will have elements in each layer - take as reference the
-"Personal Card" management service explained further in this document
-and found implemented in the "Portal Example" demo.   
+"Personal Card" management service explained further in this guide
+and found implemented in the [Portal Example demo](https://github.com/entando/portalexample).   
 Moreover the "Personal Card" service has customized elements in the
 "View" layer, both in the Portal and the Administration area. The LDAP
 plugin, on the contrary, has elements in the Business layer only.
@@ -153,8 +155,8 @@ plugin, on the contrary, has elements in the Business layer only.
 ### <a id="port_view"></a> Portal View
 
 This is the part of the presentation layer where the results of the
-queries to system services are displayed mainly through the Showlets.
-Showlets are the preferred method to use to make the system services
+queries to system services are displayed mainly through the Widgets.
+Widgets are the preferred method to use to make the system services
 interact with users. The tasks of the Portal View are to provide
 services based on the current user permissions (every element of the
 Portal Layer incorporates the rules which govern the access to services)
@@ -198,17 +200,16 @@ the Administration Area).
 ## <a id="create"></a> How to create an Entando service
 
 The following paragraphs explains in detail how to create a new service
-in the Entando 3.0 platform.
+in the Entando platform.
 
-The main objective of the present document is to allow the
+The main objective of the present guide is to allow the
 Entando-Developers a fast development of new services to *integrate*
 with existing ones, without modifying the Base Core sources (java
 classes, JSP files, configurations, etc).
 
-For the purpose of this document we use the Personal Card Service (or
-simply `Card`) as example: you can find the actual code in the project
-**portalExample** in our [Github page](https://github.com/entando/portalexample).  
-You are strongly advised to consult the implemented code as you proceed
+For the purpose of this guide we use the Personal Card Service (or
+simply `Card`) as reference: as found in the [Portal Example project in our GitHub page](https://github.com/entando/portalexample).  
+Readers are strongly advised to consult the implemented code as you proceed
 reading on, to have a look to the code in its entirety.
 
 ### <a id="data_layer"></a> Business Layer and Data Layer
@@ -441,9 +442,9 @@ extend.
 
 ```xml
   <bean id="UserManager" class="it.projectname.aps.system.services.user.UserManager" 
-    	parent="abstractService" >
-  	<property name="userDAO" >
-  		<bean class="it.projectname.aps.system.services.user.UserDAO">
+      parent="abstractService" >
+    <property name="userDAO" >
+    	<bean class="it.projectname.aps.system.services.user.UserDAO">
   			<property name="dataSource" ref="servDataSource" />
   			<property name="encrypter">
   				<bean class="com.agiletec.aps.util.DefaultApsEncrypter"></bean>
@@ -473,7 +474,7 @@ interfaces developed following the same structure used in the core.
 ### <a id="implement"></a> Implementation
 
 Create the package -outside the Core path!- respecting the schema used
-in Entando 3.0, as stated earlier.
+in Entando, as stated earlier.
 
 Suppose to have the need to create Actions to handle the Cards (defined
 in the homonym class): the resulting name of the package will be:
@@ -722,3 +723,7 @@ practice is to use the submenu technique showed for the plugins so to
 create the entry point for the new service.
 
 [top](#top)
+
+<!--
+>RIMOSSO: riferimenti alla versione di Entando
+-->

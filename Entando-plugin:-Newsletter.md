@@ -7,7 +7,7 @@
 <a id="toc"></a> ***Table of Contents***
 
 - [Introduction](#intro)
-	- [Target Audience](#target)
+  - [Target Audience](#target)
 	- [Prerequisites](#prereq)
 - [Overview](#oview)
 	- [Technical specification](#tech)
@@ -74,7 +74,7 @@ For the purpose of the current document, a few Maven and Ant commands are shown:
 jpnewsletter is a **pure** plugin, thus it neither affects the core of the system nor the existing functionality.
 
   
-This module installs three new showlets and has four management pages in the backend; note that the showlets have no graphical decoration.
+This module installs three new Widgets and has four management pages in the backend; note that the Widgets have no graphical decoration.
 
 ### <a id="packages"></a> Packages
 
@@ -90,9 +90,9 @@ It is worth noting that the plugin installation is greatly changed from the prev
 As always when it comes down to install new things, stop your servlet container before moving on.
 
 
-Open the `pom.xml` of your project: locate the **dependencies** tag toward the end of the file, after the **build** tag; if the tag **dependencies** doesn't exist just create a new one just after the closure of *build*.
+Open the `pom.xml` of your project: locate the `<dependencies>` tag toward the end of the file, after the `<build>` tag; if the tag dependencies doesn't exist just create a new one just after the closure of the build tag.
 
-Add the following snippet inside the dependencies, having care to modify the version to your needs:
+Add the following snippet inside the dependencies:
 
 ```xml
             <dependency>
@@ -101,23 +101,7 @@ Add the following snippet inside the dependencies, having care to modify the ver
                 <version>${entando.version}</version><!-- version. Don't remove this comment. -->
                 <type>war</type>
             </dependency>
-            <dependency>
-                <groupId>org.entando.entando.plugins</groupId>
-                <artifactId>entando-plugin-jpnewsletter</artifactId>
-                <version>${entando.version}</version><!-- version. Don't remove this comment. -->
-                <type>zip</type>
-                <classifier>misc</classifier>
-            </dependency> 
 ```
-  
-  
-
-At this point we update the project references with a simple `mvn clean process-resources`.
-
-The last step is to update the database tables: if you have previously installed the `ant-contrib` package this is as easy as typing `ant PG-db-restore-plugins` from the terminal window; otherwise you have to update manually the tables, using your preferred DB management tool (e.g. PgAdmin).
-
-To obtain the database scripts just go to Maven Central and locate the *misc* package of your plugin, selecting the correct version e.g. *entando-plugin-jpnewsletter-3.0.0-misc.zip*. This file contains the scripts, namely `port.sql` and `serv.sql` for both MySQL and PostgrSQL
-DBMS.
 
 You are done! You can verify the correct installation of the plugin
 going to the administration area and checking for the new item in the
@@ -130,11 +114,8 @@ From now we will use the name *myportal* when referring to your deployed Entando
 
 All Entando plugins can be downloaded from the [Maven Central repository](http://search.maven.org/#search|ga|1|entando-plugin), just filter by code and by version.
 
-To install jpnewsletter in a production environment two files are needed:
-[entando-plugin-jpnewsletter-3.0.0.war](http://search.maven.org/remotecontent?filepath=org/entando/entando/plugins/entando-plugin-jpnewsletter/3.0.0/entando-plugin-jpnewsletter-3.0.0.war)
-and
-[entando-plugin-jpnewsletter-3.0.0-misc.zip](http://search.maven.org/remotecontent?filepath=org/entando/entando/plugins/entando-plugin-jpnewsletter/3.0.0/entando-plugin-jpnewsletter-3.0.0-misc.zip);
-we will refer to these files as WAR and ZIP package, respectively.
+To install jpnewsletter in a production environment the file
+[entando-plugin-jpnewsletter-3.2.0.war](http://search.maven.org/remotecontent?filepath=org/entando/entando/plugins/entando-plugin-jpnewsletter/3.2.0/entando-plugin-jpnewsletter-3.2.0.war) is needed; we will refer to this file as WAR package.
 
 The WAR package might contain the dependencies of other plugins; when performing copy operations you may accidentally overwrite your previous customizations of the JSP files, so you are warmly recommended to create a backup of your installation.
 
@@ -149,9 +130,7 @@ The WAR package might contain the dependencies of other plugins; when performing
     exist. Copy the content of `WEB-INF/plugins/` directory of the WAR
     package, to `myportal/WEB-INF/plugins/`.
 
--   update the Port database using the `port.sql` script, located in the `sql/[PostgreSQL|MySQL]` directory of the ZIP package. The script has the *version* parameter set to *production*; change it to your needs in the unlikely case that the portal has a different value.
-
--   similarly update the Serv database using the `serv.sql` script located in the `sql/[PostgreSQL|MySQL]` directory of the ZIP package.
+Now the servlet container can be restarted.
 
 [top](#top)
 
@@ -234,7 +213,7 @@ For the process described above to work is necessary to configure properly the f
 
 For **Subscription**:
 
--   **Confirm page** is the page where is placed the showlet **Newsletter – Subscription** **Confirm** where the visitors receive confirmation of
+-   **Confirm page** is the page where is placed the Widget **Newsletter – Subscription** **Confirm** where the visitors receive confirmation of
     their subscription.
 
 -   **Link validity** is the validity of the link provided with the confirmation mail, expressed in days.
@@ -243,7 +222,7 @@ For **Subscription**:
 
 For **Cancellation**:
 
--   **Confirm page** is the page where the user lands to confirm the removal operation; in other words this is the page where the showlet **Newsletter - Unsubscription** is placed.
+-   **Confirm page** is the page where the user lands to confirm the removal operation; in other words this is the page where the Widget **Newsletter - Unsubscription** is placed.
 
 -   **Plain Text – Footer** and **HTML – Footer** are the templates of the footer inserted in the newsletter (again, for the guest visitors only): the token **{unsubscribeLink}** will be expanded with the link generated by the system.
 
@@ -313,31 +292,24 @@ column labeled **A** in the relative list entry.
 ## <a id="ftend"></a> Frontend
 
 
-The administrator must choose the page where the showlet *Newsletter -
+The administrator must choose the page where the Widget *Newsletter -
 Subscription* is placed. The following screenshot is taken from the
-PortalExample 3.0.0 demo and actually images may differ; please remember
-that the showlets of the package have no graphical decoration at all
+PortalExample 3.2.0 demo and actually images may differ; please remember
+that the Widgets of the package have no graphical decoration at all
 
 [[img/plugin-newsletter/Entando_Newsletter_plugin_html_m5c71358b.png]]
 
 As explained earlier, the administrator must configure in the *Plugins* → *Newsletter* → *Configure* the pages where the guest visitors receive confirmation of the subscription or removal processes.
 
-After clicking in the confirmation link received in the mail the user receives confirmation from the *Newsletter – Subscription Confirmation* showlet
+After clicking in the confirmation link received in the mail the user receives confirmation from the *Newsletter – Subscription Confirmation* Widget
 
 [[img/plugin-newsletter/Entando_Newsletter_plugin_html_5cd064ce.png]]
   
   
 
-Clicking on the removal link of the newsletter received, the user lands where the showlet *Newsletter – Unsubscription* is placed:
+Clicking on the removal link of the newsletter received, the user lands where the Widget *Newsletter – Unsubscription* is placed:
 
 [[img/plugin-newsletter/Entando_Newsletter_plugin_html_59c59236.png]]
   
  
 [top](#toc)
-
-  
-  
-
-  
-  
-

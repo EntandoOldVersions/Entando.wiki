@@ -6,7 +6,7 @@
 <a id="toc"></a> ***Table of Contents***
 
 - [Introduction](#intro)
-	- [Target Audience](#target)
+  - [Target Audience](#target)
 	- [Prerequisites](#prereq)
 - [Overview](#oview)
 	- [Technical specification](#tech)
@@ -16,7 +16,7 @@
 - [Configuration](#config)
 	- [Administration interface](#admin)
 	- [Registration profiles](#regprof)
-	- [Showlet configuration](#showcfg)
+	- [Widget configuration](#showcfg)
 
   
   
@@ -24,7 +24,8 @@
 ## <a id="intro"></a> Introduction
 
 
-The purpose of this document is to provide a complete description of the Entando **User Registration** plugin whose code is **jpuserreg**  for the Entando platform.
+The purpose of this document is to provide a complete description of the Entando **User Registration** plugin whose code is
+**jpuserreg**  for the Entando platform.
 
 ### <a id="target"></a> Target Audience
 
@@ -46,7 +47,7 @@ Moreover, it's necessary to have read the [[Plugin Pattern]] and the documentati
 ## <a id="oview"></a> Overview
 
 
-The User Registration plugin let users register themselves to the portal and later to sign in. This is accomplished with a number of showlets: **Login Form - With registration management**, **User Activation**, **User Reactivation**, **User Recover**, **User Registration**, **User Registration - With profile choice** and **User Suspension**. As for the administration area, you need to configure mail templates and a few other options that will be shown later.
+The User Registration plugin let users register themselves to the portal and later to sign in. This is accomplished with a number of Widgets: **Login Form - With registration management**, **User Activation**, **User Reactivation**, **User Recover**, **User Registration**, **User Registration - With profile choice** and **User Suspension**. As for the administration area, you need to configure mail templates and a few other options that will be shown later.
 
 The registration procedure requires the insertion of fields name, surname, language and email. When user provides required data, he receives an email with a link with a ticket valid for account activation. By ticket we mean a special code -called *token*- provided in form of a HTTP link which lets users interact with the registration system for a fixed amount of time.
 
@@ -84,10 +85,9 @@ It is worth noting that the plugin installation is greatly changed from the prev
 As always when it comes down to install new things, stop your servlet container before moving on.
 
 
-Open the `pom.xml` of your project: locate the **dependencies** tag toward the end of the file, after the **build** tag; if the tag *dependencies* doesn't exist just create a new one just after the closure of *build*.
+Open the `pom.xml` of your project: locate the `<dependencies>` tag toward the end of the file, after the `<build>` tag; if the tag dependencies doesn't exist just create a new one just after the closure of the build tag.
 
-Add the following snippet inside the dependencies, having care to modify
-the version to your needs:
+Add the following snippet inside the dependencies:
 
 ```xml
             <dependency>
@@ -96,24 +96,7 @@ the version to your needs:
                 <version>${entando.version}</version><!-- version. Don't remove this comment. -->
                 <type>war</type>
             </dependency>
-            <dependency>
-                <groupId>org.entando.entando.plugins</groupId>
-                <artifactId>entando-plugin-jpuserreg</artifactId>
-                <version>${entando.version}</version><!-- version. Don't remove this comment. -->
-                <type>zip</type>
-                <classifier>misc</classifier>
-            </dependency> 
 ```
-  
-  
-
-At this point we update the project references with a simple `mvn clean process-resources`.
-
-The last step is to update the database tables: if you have previously installed the `ant-contrib` package this is as easy as typing `ant PG-db-restore-plugins` from the terminal window; otherwise you have to update manually the tables, using your preferred DB management tool (e.g. PgAdmin).
-
-  
-
-To obtain the database scripts just go to Maven Central and locate the *misc* package of your plugin, selecting the correct version e.g.`entando-plugin-jpuserreg-3.0.0-misc.zip`. This file contains the scripts, namely `port.sql` and `serv.sql` for both MySQL and PostgrSQL DBMS.
 
 You are done! You can verify the correct installation of the plugin going to the administration area and checking for the new item in the *Plugins* menu.
 
@@ -123,11 +106,8 @@ From now we will use the name *myportal* when referring to your deployed Entando
 
 All Entando plugins can be downloaded from the [Maven Central repository](http://search.maven.org/#search|ga|1|entando-plugin), just filter by code and by version.
 
-To install jpuserreg in a production environment two files are needed:
-[entando-plugin-jpuserreg-3.0.0.war](http://search.maven.org/remotecontent?filepath=org/entando/entando/plugins/entando-plugin-jpmail/3.0.0/entando-plugin-jpmail-3.0.0-sources.jar)
-and
-[entando-plugin-jpuserreg-3.0.0-misc.zip](http://search.maven.org/remotecontent?filepath=org/entando/entando/plugins/entando-plugin-jpuserreg/3.0.0/entando-plugin-jpuserreg-3.0.0-misc.zip);
-we will refer to these file as WAR and ZIP package, respectively.
+To install jpuserreg in a production environment the file 
+[entando-plugin-jpuserreg-3.2.0.war](http://search.maven.org/remotecontent?filepath=org/entando/entando/plugins/entando-plugin-jpmail/3.2.0/entando-plugin-jpmail-3.2.0-sources.jar)  is needed; we will refer to this file as WAR package.
 
 The WAR package might contain the dependencies of other plugins; when performing copy operations you may accidentally overwrite your previous customizations of the JSP files, so you are warmly recommended to create a backup of your installation.
 
@@ -148,23 +128,14 @@ The WAR package might contain the dependencies of other plugins; when performing
     package into `myportal/resources/plugins/` within the servlet
     container.
 
--   update the Port database using the `port.sql` script, located in the
-    `sql/[PostgreSQL|MySQL]` directory of the ZIP package. The 
-    script has the *version* parameter set to *production*; change it to
-    your needs in the unlikely case that the portal has a different
-    value.
-
--   similarly update the Serv database using the *serv.sql* script
-    located in the `sql/[PostgreSQL|MySQL]` directory of the ZIP
-    package.
-
+Now the servlet container can be restarted.
 
 [top](#toc)
 
 ## <a id="config"></a>  Configuration
 
 
-In a nutshell, to configure this plugin you have to create a profile type (or reuse one of your choice) and then configure the showlets accordingly. You have a number of administrative decisions to take and some email templates to prepare too, and this is just shown below.
+In a nutshell, to configure this plugin you have to create a profile type (or reuse one of your choice) and then configure the Widgets accordingly. You have a number of administrative decisions to take and some email templates to prepare too, and this is just shown below.
 
 ### <a id="admin"></a> Administration interface
 
@@ -201,7 +172,7 @@ When composing the templates (as you may have noticed in the picture above) you 
 ### <a id="regprof"></a> Registration profiles
 
 
-For a newly created profile, to be considered as a possible candidate for the user registration process, it must contain an attribute with the role **jpuserprofile:mail** assigned to it. The name of the attribute is not really important because what triggers the user registration plugin later in the showlet configuration, is uniquely the role of the attribute. So if you want to reuse an existing profile make sure that condition above is met.
+For a newly created profile, to be considered as a possible candidate for the user registration process, it must contain an attribute with the role **jpuserprofile:mail** assigned to it. The name of the attribute is not really important because what triggers the user registration plugin later in the Widget configuration, is uniquely the role of the attribute. So if you want to reuse an existing profile make sure that condition above is met.
 
 [[img/plugin-user-registration/Entando_User_Registration_plugin_html_84cd9a2.png]]  
 
@@ -211,10 +182,10 @@ In the image below we have assigned the correct role jpuserprofile:mail to an at
   
   
 
-### <a id="showcfg"></a> Showlet configuration
+### <a id="showcfg"></a> Widget configuration
 
 
-To conclude the configuration process you have to place the showlets, shown in the picture below, in the pages of choice. First we take a look of the showlets provided by this plugin (left menu → *Showlets*)
+To conclude the configuration process you have to place the Widgets, shown in the picture below, in the pages of choice; the list of all the system Widgets can be accessed from the left menu → **Widgets** in the administration area.
 
 [[img/plugin-user-registration/Entando_User_Registration_plugin_html_m1eba1366.png]]  
   
@@ -226,9 +197,9 @@ To conclude the configuration process you have to place the showlets, shown in t
 
 **User Registration**: let the user start the registration process.
 
-**User Registration - with profile choice**: the same as above, with the difference that the user can choose his / her profile type among those made available.
+**User Registration - with profile choice**: the same as above, with the difference that users can choose their profile type among those made available.
 
-**User suspension**: let the user suspend his / her own account.
+**User suspension**: let users suspend their own account.
 
 **User Recover**: let the user retrieve access credentials by providing the correct username or email address.
 
@@ -236,16 +207,16 @@ To conclude the configuration process you have to place the showlets, shown in t
 
   
 
-Now it's time to configure the page and select the frame where to place the showlets. Then you have to configure the **User Registration** showlet:
+Now it's time to configure the page and select the frame where to place the Widgets. Then you have to configure the **User Registration** Widget:
 
 [[img/plugin-user-registration/Entando_User_Registration_plugin_html_m7dcee7d4.png]]  
   
   
  
 
-As you can see this showlet was configured so that the new registered users will have a profile of type City dweller. Please remember that in the **Profile Type** select will be listed only those profiles that have an attribute configured with the role *jpuserprofile:mail*.
+As you can see this Widget was configured so that the new registered users will have a profile of type City dweller. Please remember that in the **Profile Type** select will be listed only those profiles that have an attribute configured with the role *jpuserprofile:mail*.
 
-The configuration process ends with all the showlets placed in their respective pages; to test this plugin make sure in advance to have a properly configured and working jpmail plugin.
+The configuration process ends with all the Widgets placed in their respective pages; to test this plugin make sure in advance to have a properly configured and working jpmail plugin.
 
 
 [top](#toc)

@@ -6,7 +6,7 @@
 <a id="toc"></a> ***Table of Contents***
 
 - [Introduction](#intro)
-	- [Target Audience](#target)
+  - [Target Audience](#target)
 	- [Prerequisites](#prereq)
 - [Overview](#oview)
 	- [Dependencies](#deps)
@@ -88,10 +88,9 @@ It is worth of note that the plugin installation is greatly changed from the pre
 As always when it comes down to install new things, stop your servlet container before moving on.
  
 
-Open the `pom.xml` of your project: locate the **dependencies** tag toward the end of the file, after the **build** tag; if the tag *dependencies* doesn't exist just create a new one just after the closure of *build*.
+Open the `pom.xml` of your project: locate the `<dependencies>` tag toward the end of the file, after the `<build>` tag; if the tag dependencies doesn't exist just create a new one just after the closure of the build tag.
 
-Add the following snippet inside the dependencies, having care to modify
-the version to your needs:
+Add the following snippet inside the dependencies:
 
 ```xml
             <dependency>
@@ -100,22 +99,7 @@ the version to your needs:
                 <version>${entando.version}</version><!-- version. Don't remove this comment. -->
                 <type>war</type>
             </dependency>
-            <dependency>
-                <groupId>org.entando.entando.plugins</groupId>
-                <artifactId>entando-plugin-jpwebdynamicform</artifactId>
-                <version>${entando.version}</version><!-- version. Don't remove this comment. -->
-                <type>zip</type>
-                <classifier>misc</classifier>
-            </dependency> 
 ```
-  
-  
-
-At this point we update the project references with a simple `mvn clean process-resources`.
-
-The last step is to update the database tables: if you have previously installed the `ant-contrib` package this is as easy as typing `ant PG-db-restore-plugins` from the terminal window; otherwise you have to update manually the tables, using your preferred DB management tool (e.g. PgAdmin).
-
-To obtain the database scripts just go to Maven Central and locate the *misc* package of your plugin, selecting the correct version e.g. `entando-plugin-jpwebdynamicform-3.0.0-misc.zip`. This file contains the scripts, namely `port.sql` and `serv.sql` for both MySQL and PostgrSQL DBMS.
 
 You are done! You can verify the correct installation of the plugin going to the administration area and checking for the new item in the *Plugins* menu.
 
@@ -127,12 +111,8 @@ From now we will use the name *myportal* when referring to your deployed Entando
 All Entando plugins can be downloaded from the [Maven Central repository](http://search.maven.org/#search%7Cga%7C1%7Centando-plugin),
 just filter by code and by version.
 
-To install jpwebdynamicform in a production environment two files are
-needed:
-[jpwebdynamicform-3.0.0.war](http://search.maven.org/remotecontent?filepath=org/entando/entando/plugins/entando-plugin-jpwebdynamicform/3.0.0/entando-plugin-jpwebdynamicform-3.0.0.war)
-and
-[entando-plugin-jpwebdynamicform-3.0.0-misc.zip](http://search.maven.org/remotecontent?filepath=org/entando/entando/plugins/entando-plugin-jpwebdynamicform/3.0.0/entando-plugin-jpwebdynamicform-3.0.0-misc.zip);
-we will refer to these file as WAR and ZIP package, respectively.
+To install jpwebdynamicform in a production environment the file
+[jpwebdynamicform-3.2.0.war](http://search.maven.org/remotecontent?filepath=org/entando/entando/plugins/entando-plugin-jpwebdynamicform/3.2.0/entando-plugin-jpwebdynamicform-3.2.0.war) is needed; we will refer to this file as WAR package.
 
 The WAR package might contain the dependencies of other plugins; when performing copy operations you may accidentally overwrite your previous customizations of the JSP files, so you are warmly recommended to create a backup of your installation.
 
@@ -151,14 +131,7 @@ container has been stopped.
 -   copy the content of `resources/plugins` directory of the WAR
     package, to `myportal/resources/plugins/` directory
 
--   update the Port database using the `port.sql` script, located in the
-    `sql/[PostgreSQL|MySQL]` directory of the ZIP package. The script
-    has the *version* parameter set to *production*; change it to your
-    needs in the unlikely case that the portal has a different value
-
--   similarly update the Serv database using the `serv.sql` script
-    located in the `sql/[PostgreSQL|MySQL]` directory of the ZIP
-    package.
+Now the servlet container can be restarted.
 
 [top](#toc)
 
@@ -326,7 +299,6 @@ The administrator can visualize a summary of the submitted data just clicking on
 
 
 
-
 [[img/plugin-web-dynamic-forms/Entando_Web_Dynamic_Form_plugin_html_69bd8167.png]]  
   
   
@@ -351,18 +323,16 @@ The response is sent immediately clicking the **Send** button.
 ### <a id="setuppg"></a> Page setup
 
 
-This plugin adds two showlets (from the left menu → **Showlets**)
+This plugin adds two Widgets (from the left menu → **Widgets**)
 
 [[img/plugin-web-dynamic-forms/Entando_Web_Dynamic_Form_plugin_html_m5a841efb.png]]  
-  
-  
-  
 
-The **Dynamic Web Forms – Choice a type of a type Message** showlet is used when multiple forms have been defined and we want to give the visitor the possibility to choose the form to apply for.
+
+The **Dynamic Web Forms – Choice a type of a type Message** Widget is used when multiple forms have been defined and we want to give the visitor the possibility to choose the form to apply for.
 
 [[img/plugin-web-dynamic-forms/Entando_Web_Dynamic_Form_plugin_html_763e00d9.png]] 
  
-The **Dynamic Web Forms – Publish the form for a message type** is used to provide a fixed form in the frontend. When this showlet is assigned to a frame the administrator is prompted for the Message Type (or the Dynamic Form) to display as shown below
+The **Dynamic Web Forms – Publish the form for a message type** is used to provide a fixed form in the frontend. When this Widget is assigned to a frame the administrator is prompted for the Message Type (or the Dynamic Form) to display as shown below
 
 [top](#toc)
 
@@ -372,7 +342,7 @@ The **Dynamic Web Forms – Publish the form for a message type** is used to pro
 Here are some screenshots of showlets in action. Please remember that all showlets provided do not have any graphical decoration, so the actual images may differ.
 
 The following picture shows the **Dynamic Web Forms – Choice a type of a
-type Message showlet** showlet.
+type Message** Widget.
 
 [[img/plugin-web-dynamic-forms/Entando_Web_Dynamic_Form_plugin_html_10e98dc7.png]]  
   
@@ -384,19 +354,15 @@ The user makes his choice and then the desired form is displayed
 
 
 
-> The **Dynamic Web Forms – Choice a type of a type Message** showlet would have automatically displayed this form, if configured to
-
+> The **Dynamic Web Forms – Choice a type of a type Message** Widget would have automatically displayed this form, if configured to
 
 
 After the form is submitted it is possible to start the submission of a
 new form.
 
-  
-  
 
 [[img/plugin-web-dynamic-forms/Entando_Web_Dynamic_Form_plugin_html_m2ea697b0.png]]  
   
-  
 
-  
+ 
 [top](#toc)

@@ -1,9 +1,11 @@
 # Welcome to the Entando wiki on GitHub!
 
-Welcome to the wiki of the [Entando Platform](http://www.entando.com/portal/). Newcomers might want to read a detailed [[introduction]] to the material here contained, in a more verbose fashion.
-
+Welcome to the wiki of the [Entando Platform](http://www.entando.com/portal/). Newcomers might want to read a detailed [[introduction | Introduction]] to the material here contained, in a more verbose fashion.  
+The **latest** stable release of Entando is [[version 3.2 | latest release]] released on March 21st, 2013.  
+The quickstart for the impatient [[is here | entando:-an-unexpected-journey]], while developers [[should read carefully these notes | notes]]!
 
 ## General documentation
+* [[Migration from Entando 3.0 to 3.2 | migration from entando 3 dot 0 0 to 3 dot 2 0]]
 * [[Setup a Java development environment for the Entando Platform]]
 * [[The Entando Model]]
 * [[Build an Entando portal]]
@@ -45,6 +47,7 @@ The [[introduction page | Introduction]] contains a description of each plugin w
 - **Photo gallery**
 - **Statistics**
 - **Token API**
+- **Front Shortcut plugin**
 
 
 ## Some quick links and use cases:

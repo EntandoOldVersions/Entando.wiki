@@ -1,4 +1,8 @@
-***Showlet creation and basic information***
+<!--
+>WARNING: this guide is currently under revision for the release of Entando 3.2
+-->
+
+***Widget creation and basic information***
 
 <a id="top"></a> **Table of Contents** 
 
@@ -6,12 +10,12 @@
   - [Target Audience](#target)
   - [Prerequisites](#prereq)
 - [Introduction](#introduction)
-- [Adding a showlet to the catalog](#adding_show)
-  - [Showlet filename conventions](#file_conv)
+- [Adding a Widget to the catalog](#adding_show)
+  - [Widget filename conventions](#file_conv)
 - [Conventions](#conventions)
   - [CSS inclusion](#css_incl)
   - [Javascript inclusion](#js_incl)
-- [The different types of Showlet](#different_show)
+- [The different types of Widget](#different_show)
 - [Some custom tags of Entando](#custom_tag)
   - [URL](#wp_url)
   - [Navigator](#wp_nav)
@@ -21,11 +25,11 @@
       - [Content List](#tag_cont_list)
       - [Content List Filter](#tag_cont_filter)
 - [Examples](#examples)
-  - [Stock Showlet](#show_stock)
-  - [Custom showlet](#show_custom)
+  - [Stock Widget](#show_stock)
+  - [Custom Widget](#show_custom)
       - [Search form](#search)
       - [Latest news](#latest)
-  - [Plugin showlet](#plugin)
+  - [Plugin Widget](#plugin)
       - [Content viewer](#cont_view)
       - [Conten List](#cont_list)
 
@@ -35,14 +39,14 @@
 ## <a id="about"></a> About this howto
 
 
-The purpose of this document is to illustrate the features of Showlets and explain the development process with examples.
+The purpose of this document is to illustrate the features of Widgets and explain the development process with examples.
 
 ### <a id="target"></a> Target Audience
 
 
 This document is for developers who want to create or expand a portal made with Entando.
 
-The examples and concepts in this manual will be useful to developers as a reference for the creation of the Showlets.
+The examples and concepts in this manual will be useful to developers as a reference for the creation of the Widgets.
 
 ### <a id="prereq"></a> Prerequisites
 
@@ -53,21 +57,21 @@ In order to effectively utilize the information in this document is necessary to
 ## <a id="introduction"></a> Introduction
 
 
-Showlets are a key element in the creation of portals in Entando: in a nutshell, Showlets are dynamic 'blocks' of the portal that are expected to be moved, to be modified or to be adapted during the page management.
+Widgets are a key element in the creation of portals in Entando: in a nutshell, Widgets are dynamic 'blocks' of the portal that are expected to be moved, to be modified or to be adapted during the page management.
 
-In the Entando platform all the information contained in portal pages are served through Showlets. Whatever the information is – contents, Content lists or menus – it is always served through Showlets.
+In the Entando platform all the information contained in portal pages are served through Widgets. Whatever the information is – contents, Content lists or menus – it is always served through Widgets.
 
-You can create Showlets depending on the information to be provided; there is no limit to the number of Showlets that can be added to the portal.
+You can create Widgets depending on the information to be provided; there is no limit to the number of Widgets that can be added to the portal.
 
-**Internal** **servlets** are a special type of Showlets where the information is carried through a servlet on its own.
+**Internal** **servlets** are a special type of Widgets where the information is carried through a servlet on its own.
 
-Showlets in reality are nothing but JSP fragments placed automatically by the system in the spaces of the portal pages, called Frames, available for that purpose. This process is handled by the system automatically.
+Widgets in reality are nothing but JSP fragments placed automatically by the system in the spaces of the portal pages, called Frames, available for that purpose. This process is handled by the system automatically.
 
-For what concerns the HTML code, Showlets are best viewed as part of a complete HTML page: being said that, it is important to understand that the output of a showlet must be in harmony with the [[Page Models | Page Models mini-howto]].
+For what concerns the HTML code, Widgets are best viewed as part of a complete HTML page: being said that, it is important to understand that the output of a Widget must be in harmony with the [[Page Models | Page Models mini-howto]].
 
-> IMPORTANT: It's a mistake to include an entire HTML page in a showlet JSP: this would result, for example, in the tag \<head\> or \<body\> being opened within the body of the page (that of the Model)!
+>It's a mistake to include an entire HTML page in a Widget JSP: this would result, for example, in the tag \<head\> or \<body\> being opened within the body of the page (that of the Model)!
 
-From a technical point of view a Showlet is composed by:
+From a technical point of view a Widget is composed by:
 
   
 -   a record in the *showletcatalog* table in the *port* database
@@ -79,42 +83,42 @@ From a technical point of view a Showlet is composed by:
 
 [top](#top)
 
-## <a id="adding_show"></a> Adding a showlet to the catalog
+## <a id="adding_show"></a> Adding a Widget to the catalog
 
 
-Adding a showlet in Entando is a process which requires the following
+Adding a Widget in Entando is a process which requires the following
 steps to be performed:
 
 1.  Create a JSP file within the directory
     `…/src/main/webapp/WEB-INF/aps/jsp/showlets`.
 
-2.  Insert a new record in the showletcatalog in the port database; the record is composed by the following fields:
-  -   _code_: this is the unique name of the showlet, which also happen to be the name of the JSP file aforementioned
-  -   _titles_: a simple XML containing the description - one for each language of the portal – of the Showlet itself
-  -   _parameters_: XML which defines the actions needed to configure the showlet in the administration area
-  -   _plugincode_: the code of the plugin to which the showlet is associated. This field must be specified only when the showlet belongs to a plugin: in that case the JSP file must be placed in the `…/aps/jsp/showlets` within the plugin path. For more information about plugins pattern refer to the **Developer's manual – Plugins**
-  -   _parenttypecode_: when present, indicates that the showlet is a specialization of another showlet and specifies the code of the showlet we want to extend. The configuration of the showlet then must be specified in *defaultconfig*
-  -   _defaultconfig_: this field makes sense only when the *parenttypecode* is present. This is the XML configuration of the parameters of the showlet; the outcome is a showlet whose type is *parenttypecode* and with the *defaultconfig* configuration
-  -   _locked_: this means that the showlet can be replicated from the administration interface
-  -   _maingroup_: the group to which the showlet can be shown to; if left blank no restrictions apply
+2.  Insert a new record in the **showletcatalog** in the port database; the record is composed by the following fields:
+  -   _code_: this is the unique name of the Widget, which also happen to be the name of the JSP file aforementioned
+  -   _titles_: a simple XML containing the description - one for each language of the portal – of the Widget itself
+  -   _parameters_: XML which defines the actions needed to configure the Widget in the administration area
+  -   _plugincode_: the code of the plugin to which the Widget is associated. This field must be specified only when the Widget belongs to a plugin: in that case the JSP file must be placed in the `…/aps/jsp/showlets` within the plugin path. For more information about plugins pattern refer to the **Developer's manual – Plugins**
+  -   _parenttypecode_: when present, indicates that the Widget is a specialization of another Widget and specifies the code of the Widget we want to extend. The configuration of the Widget then must be specified in *defaultconfig*
+  -   _defaultconfig_: this field makes sense only when the *parenttypecode* is present. This is the XML configuration of the parameters of the Widget; the outcome is a Widget whose type is *parenttypecode* and with the *defaultconfig* configuration
+  -   _locked_: this means that the Widget can be replicated from the administration interface
+  -   _maingroup_: the group to which the Widget can be shown to; if left blank no restrictions apply
 
 3.  Reload the system configuration (from the left menu in the administration area: *Tools* → *Reload* *Configuration*)
 
 4.  Now proceed with the insertion of HTML code in the JSP created in the step 1, import the tag libraries needed and create the CSS files. Resources are placed in `…/src/main/webapp/resources/static`.
-Please create the directory `showlets` under img to place optional showlet images in `…/src/main/webapp/resources/static/img/showlets`; create the directory `js/showlets` to place the optional javascript files in `…/src/main/webapp/resources/static/js/showlets`.
+Please create the directory `showlets` under `img` to place optional Widget images in `…/src/main/webapp/resources/static/img/showlets`; create the directory `js/showlets` to place the optional javascript files in `…/src/main/webapp/resources/static/js/showlets`.
 
-3.  Last, associate the Showlet to a frame of a page of choice from the administration area
+3.  Last, associate the Widget to a frame of a page of choice from the administration area
 
-### <a id="file_conv"></a> Showlet filename conventions
+### <a id="file_conv"></a> Widget filename conventions
 
 
-The names of the JSP files, the codes, and CSS file names used for Showlets follow this formula: *servicename\_componentname\_variant*.
+The names of the JSP files, the codes, and CSS file names used for Widgets follow this formula: *servicename\_componentname\_variant*.
 
 For example, the JSP of the search form will be called
 `search_form.jsp;` results will be eventually shown in
 `search_result.jsp`.
 
-The JSP files of the navigation Showlets **Breadcrumbs** and **Menu** have the following names, respectively: `navigation_bradcrumbs.jsp` and `navigation_menu.jsp`
+The JSP files of the navigation Widgets **Breadcrumbs** and **Menu** have the following names, respectively: `navigation_bradcrumbs.jsp` and `navigation_menu.jsp`
 
 [top](#top)
 
@@ -132,7 +136,7 @@ So all you need in order to include a CSS correctly is:
 
 - one tag *outputHeadInfo* in the Page Model
 
-- one tag *headInfo* in the showlet
+- one tag *headInfo* in the Widget
 
 In other words, *headInfo* is the transmitter and the *outputHeadInfo* is the receiver. Obviously they must share the same type of information for this they have the *type* attribute.
 
@@ -140,7 +144,7 @@ Type is a simple string that can be freely used for your needs, with the solely 
 
 ### <a id="js_incl"></a> Javascript inclusion
 
-The same concepts described for the CSS inclusion is perfectly valid for the Javascript files: again, you use the \<outpuHeadInfo\> in the Page Model, and a \<headInfo\> tag in the showlet.
+The same concepts described for the CSS inclusion is perfectly valid for the Javascript files: again, you use the \<outpuHeadInfo\> in the Page Model, and a \<headInfo\> tag in the Widget.
 
 But this time we agreed to used to the type=”JS” to accomplish this task.
 
@@ -148,26 +152,26 @@ But this time we agreed to used to the type=”JS” to accomplish this task.
 
 [top](#top)
 
-## <a id="different_show"></a> The different types of Showlet
+## <a id="different_show"></a> The different types of Widget
 
-Entando is always released with a number of built-in Showlets or, better, **Stock Showlets** which guarantee the basic functionality of the portal.
+Entando is always released with a number of built-in Widgets or, better, **Stock Widgets** which guarantee the basic functionality of the portal.
 
-For example **Internal** **Servlet** and **Login** are stock Showlets.
+For example **Internal** **Servlet** and **Login** are stock Widgets.
 
-**Custom Showlets** are those created by developers to meet specific needs; they can have a mere graphical function or embody complex functionality.
+**Custom Widgets** are those created by developers to meet specific needs; they can have a mere graphical function or embody complex functionality.
 
-**Plugin Showlets** are those showlets added by a plugin to provide specific functionality of the plugin.
+**Plugin Widgets** are those Widgets added by a plugin to provide specific functionality of the plugin.
 
-The most noticeable example is the _jacms_ plugin, bundled with Entando, which provides all the Showlets needed to publish and search contents.
+The most noticeable example is the _jacms_ plugin, bundled with Entando, which provides all the Widgets needed to publish and search contents.
 
 [top](#top)
 
 ## <a id="custom_tag"></a> Some custom tags of Entando
 
 
-This chapter briefly shows some custom tags available for use in the showlets.
+This chapter briefly shows some custom tags available for use in the Widgets.
 
->Important: this chapter does not apply to **Internal Servlet** showlets whose functionality is provided by another servlet and might use different tags_
+>This chapter does not apply to **Internal Servlet** Widgets whose functionality is provided by another servlet and might use different tags_
 
 ### <a id="wp_url"></a> URL
 
@@ -383,8 +387,8 @@ The following code is used to list the last five Content Type of type NEW which 
 <jacms:contentList listName="listNewsVar" contentType="NEW"
   category="sport">
   <jacms:contentListFilter key="Data"
-		attributeFilter="true" order="DESC" />
-	<jacms:contentListFilter key="Title"
+    attributeFilter="true" order="DESC" />
+  <jacms:contentListFilter key="Title"
 		attributeFilter="true" order="ASC" />
 </jacms:contentList>
 <c:forEach var="contentId" items="${listNewsVar}" begin="0"
@@ -404,7 +408,7 @@ rendered.
 ## <a id="examples"></a> Examples
 
 
-### <a id="show_stock"></a> Stock Showlet
+### <a id="show_stock"></a> Stock Widget
 
 
 This fragment allows the developer to invoke an internal action of the
@@ -417,7 +421,7 @@ backend.
   
   
 
-### <a id="show_custom"></a> Custom Showlet
+### <a id="show_custom"></a> Custom Widget
 
 
 #### <a id="search"></a> Search form
@@ -455,7 +459,7 @@ This code shows how to list the last 4 news belonging to the category
 
 [top](#top)
 
-## <a id="plugin"></a> Plugin showlet
+## <a id="plugin"></a> Plugin Widget
 
 
 ### <a id="cont_view"></a> Content viewer
