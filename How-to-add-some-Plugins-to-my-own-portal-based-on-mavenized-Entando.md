@@ -1,6 +1,8 @@
 # How to add some Plugins to my own portal based on _mavenized_ Entando
 
+<!--
 >WARNING: this guide is currently under revision for the release of Entando 3.2
+-->
 
 ## Adding a Plugin which doesn't depend on other Plugins
 
@@ -48,4 +50,6 @@ Same as above, and the dependencies will be resolved and installed automatically
 
 Easy and FTW!
 
+<!--
 >RIMOSSO: riferimento all'artefatto zip, cancellazione della procedura di ripristino del db usando ant-contrib o pg admin
+-->
