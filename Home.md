@@ -7,6 +7,7 @@ The quickstart for the impatient [[is here | entando:-an-unexpected-journey]], w
 ## General documentation
 * [[Migration from Entando 3.0 to 3.2 | migration from entando 3 dot 0 0 to 3 dot 2 0]]
 * [[Setup a Java development environment for the Entando Platform]]
+* [[Entando in production: how to prepare a server, how to deploy your Entando based application | Entando in production: how to prepare a server, how to deploy your Entando based application]]
 * [[The Entando Model]]
 * [[Build an Entando portal]]
 * [[Pattern for application services creation and integration]]
@@ -58,4 +59,3 @@ The [[introduction page | Introduction]] contains a description of each plugin w
 * [[How to port a Plugin from _basic_ Entando to _mavenized_ Entando | How to port a Plugin from basic Entando to mavenized Entando]]
 * [[How to start a brand new Plugin|How to start a brand new Plugin]]
 * [[Checks performed before the release of a new version | Checks performed before the release of a new version]]
-* [[Entando in production: how to prepare a server, how to deploy your Entando based application | Entando in production: how to prepare a server, how to deploy your Entando based application]]
