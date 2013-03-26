@@ -1,7 +1,10 @@
 # Entando: an unexpected journey
+
+<!--
 ## Disclaimer
 This guide is a work in progress.  
 Consider it unstable at least till the release of Entando 3.2.
+-->
 
 ## My portal from scratch
 ### Intro
