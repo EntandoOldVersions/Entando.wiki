@@ -8,6 +8,7 @@ The quickstart for the impatient [[is here | entando:-an-unexpected-journey]], w
 * [[Migration from Entando 3.0 to 3.2 | migration from entando 3 dot 0 0 to 3 dot 2 0]]
 * [[Setup a Java development environment for the Entando Platform]]
 * [[Entando in production: how to prepare a server, how to deploy your Entando based application | Entando in production: how to prepare a server, how to deploy your Entando based application]]
+* [[Entando: an unexpected journey. Or, my portal from scratch. | Entando: an unexpected journey]]
 * [[The Entando Model]]
 * [[Build an Entando portal]]
 * [[Pattern for application services creation and integration]]
