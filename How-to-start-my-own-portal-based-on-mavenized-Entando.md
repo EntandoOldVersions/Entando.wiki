@@ -1,7 +1,7 @@
 # How to start my own portal based on _mavenized_ Entando
 
 
->Even if these instructions are perfectly valid you can check [[a more comprehensive guide here. | Entando: an unexpected journey]]
+>Even if these instructions are perfectly valid you can check out [[a more comprehensive guide here. | Entando: an unexpected journey]]
 <!--
 >WARNING: this guide is currently under revision for the release of Entando 3.2
 -->
