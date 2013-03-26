@@ -19,6 +19,10 @@ In the **General documentation** section are listed the following guides:
   This step by step guide shows the procedure to port the core of your Entando 3.0 installation to version 3.2
 - **[[Setup a Java development environment for the Entando Platform]]**  
     This document explains how to setup a development environment for Java developers. Those who are approaching "Entando" for the first time will find all the software needed in the first place to _run_, and then a few configuration hints to develop _on_ the Entando platform.
+- **[[Entando in production: how to prepare a server, how to deploy your Entando based application]]**  
+This step-by-step guide shows to system or network administrators how to setup a _basic_ server where to deploy your project.
+- **[[Entando: an unexpected journey. Or, my portal from scratch. | Entando: an unexpected journey]]**  
+This guide shows how to create a new portal from scratch _in minutes_.
 - **[[The Entando model]]**  
     This is an overall view of the model of the platform. Users, Groups, Contents etc. are introduced from an high level perspective, without going too deep in the subject.
 - [[Build an Entando portal]]  
@@ -80,8 +84,7 @@ As the portal grows, every good programmer should test new features: this short 
 This guides helps developers to port a plugin to a Mavenized version of Entando
 - **[[How to start a brand new Plugin]]**  
 The title pretty says it all!
-- **[[Entando in production: how to prepare a server, how to deploy your Entando based application]]**  
-This step-by-step guide shows to system or network administrators how to setup a _basic_ server where to deploy your project.
+
 
 [top](#intro)
 
@@ -95,4 +98,6 @@ All the relevant questions in the Google Groups will be included in the FAQ sect
 [top](#intro)
 
 
+<!--
 >TODO: capire come si relazionano **Entando: unexpected journey** con __How to start my own portal based on mavenized Entando__
+-->
