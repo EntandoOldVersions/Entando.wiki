@@ -118,7 +118,7 @@ You will find the plugin there.
 ### <a id="plug_dep"></a> Plugin with dependencies
 
 
-The installation process is the same for those plugins which require other plugins as prerequisite!
+The installation process is the same for those plugins which depends on others plugin: thanks to maven which handles the prerequisites and a new module introduced by Entando 3.2 which handles the database the installation is easier than ever.
 
 [top](#top)
 
