@@ -81,10 +81,6 @@ To install an [Entando community plugin](https://github.com/entando/entando-plug
 
 -   add the plugin dependencies in the POM of the project of interest
 
--   update the dependencies
-
--   update the system tables, both using your favorite DB admin tool (eg. PgAdmin3, phpMyAdmin etc.) or running specific Ant tasks.
-
 If you are familiar with the previous version of Entando (namely, jAPS / jAPS 2.0 Entando) the current installation process is a lot easier.
 
 
