@@ -164,7 +164,7 @@ For example, assume that *oldPortal* has the `Front shortcut` plugin installed: 
 
 	```sql
 
-	ALTER TABLE apicatalog_methods MODIFY COLUMN authorizationrequired character varying(30);
+	ALTER TABLE apicatalog_methods ALTER COLUMN authorizationrequired TYPE character varying(30);
 	ALTER TABLE apicatalog_methods
 	  ADD CONSTRAINT apicatalog_methods_authorizationrequired_fkey FOREIGN KEY (authorizationrequired)
 	      REFERENCES authpermissions (permissionname);
