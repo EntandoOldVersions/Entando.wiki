@@ -177,8 +177,7 @@ Now the servlet container can be restarted.
 ## <a id="config"></a> Configuration
 
 
-This plugin, despite the menu items in the plugins menu has no
-configuration at all, and its use is straightforward.
+This plugin requires no configuration at all, and its use is straightforward.
 
 [top](#toc)
 
