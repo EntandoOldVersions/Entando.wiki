@@ -27,6 +27,7 @@ The [[introduction page | Introduction]] contains a description of each plugin w
 * [[Manage User Profile | Entando plugin: Manage User Profile]]
 * [[User Registration | Entando plugin: User Registration]]
 * [[Web Dynamic Forms | Entando plugin: Web Dynamic Forms]]
+* [[ Address Book | Entando:-plugin-Address-Book]]
 
 >The guides of the following plugins have not been yet translated.
 
