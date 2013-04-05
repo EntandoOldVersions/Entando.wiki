@@ -27,14 +27,14 @@
 ## <a id="intro"></a> Introduction
 
 
-The purpose of this document is to provide a complete description of the
+The purpose of this guide is to provide a complete description of the
 **Entando Address Book** plugin whose code is **jpaddressbook** for the
 Entando platform.
 
 ### <a id="target"></a> Target Audience
 
 
-This document is intended for both administrators and developers who
+This guide is intended for both administrators and developers who
 wish to explore the capabilities of the Entando Plugin Address Book and
 are considering a possible integration into a running production
 environment or in a Development Environment.
@@ -42,7 +42,7 @@ environment or in a Development Environment.
 ### <a id="prereq"></a> Prerequisites
 
 
-In order to take maximum advantage from the present document, it is
+In order to take maximum advantage from the present guide, it is
 necessary to have basic knowledge of the Java platform, the servlet
 engine Apache Tomcat, PostgreSQL (or MySQL) DBMS and the Entando
 platform.
@@ -85,7 +85,7 @@ system tables, so a backup of your database is highly recommended.
 Furthermore, you may be required to customize the scripts to your needs
 before installation.
 
-For the purpose of the current document, a few Maven and Ant commands
+For the purpose of the current guide, a few Maven and Ant commands
 are shown: your IDE has probably the ability to execute those commands
 for you in background.
 
@@ -101,7 +101,7 @@ the system nor the existing functionality.
 jpaddressbook directories are organized following the [Maven Standard
 Directory
 Layout](http://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html)
-as shown in the [[Plugin Pattern]]].
+as shown in the [[Plugin Pattern]].
 
 ### <a id="installdev"></a> Installation in a development environment
 
@@ -113,10 +113,7 @@ As always when it comes down to install new things, stop your servlet
 container before moving on.
 
 
-Open the *pom.xml* of your project: locate the *dependencies* tag toward
-the end of the file, after the *build* tag; if the *dependencies* tag
-does not exist just create a new one just after the closure of the
-*build****tag*.
+Open the `pom.xml` of your project: locate the `<dependencies>` tag toward the end of the file, after the `<build>` tag; if the tag dependencies doesn't exist just create a new one just after the closure of the build tag.
 
 Add the following snippet inside the dependencies:
 
@@ -269,6 +266,8 @@ profile. This is done clicking on the **Continue** button:
 The configuration is completed clicking the **Save** button; users will
 be redirected to the Contact Management page showing the list of private
 contacts.
+
+[top](#toc)
 
 ## <a id="widgets"></a> Widgets
 
