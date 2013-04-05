@@ -45,7 +45,7 @@ In the **Community Plugins** section we are going to list the plugins made avail
 - **[[Manage User Profile | Entando plugin: Manage User Profile]]**  associates a customized profile to a standard Entando user
 - **[[User Registration | Entando plugin: User Registration]]** let users register themselves to the portal and later to sign in
 - **[[Web Dynamic Forms | Entando plugin: Web Dynamic Forms]]** allows administrators create dynamic forms in the portal
-- ** [[Address Book | Entando plugin: Address Book]]** creates an address book using the _public_ [[users profiles | Entando plugin: Manage User Profile]] of the portal and lets users add their own
+- **[[Address Book | Entando plugin: Address Book]]** creates an address book using the _public_ [[users profiles | Entando plugin: Manage User Profile]] of the portal and lets users add their own
 
 >The guides of the following plugins have not been yet translated.
 
