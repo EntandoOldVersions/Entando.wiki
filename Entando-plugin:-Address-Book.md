@@ -187,14 +187,14 @@ The configuration page is accessed from the left menu **Plugins** → **Address 
 The interface above is used to select which fields are going to be shown in generated cards
 and how these fields are related to the profile: in the example we chose to export the Name
 and the Surname ticking the appropriate checkbox. 
-Then, clicking on the Continue button, the following page is shown:
+Then, clicking on the **Continue** button, the following page is shown:
 
 [[img/plugin-address-book/Entando_Address_Book_plugin_html_m6c470f58.png]]  
 
 In this page we explicitly associate the field of the card selected previously
 with a specific field, or attribute, of the profile; the attributes of the profile
 are listed in the drop down menu.
-The configuration is completed clicking the Save button; users will be redirected
+The configuration is completed clicking the **Save** button; users will be redirected
 to the Contact Management page showing the list of private contacts.
 
 
