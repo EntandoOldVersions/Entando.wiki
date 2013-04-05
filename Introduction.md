@@ -45,6 +45,7 @@ In the **Community Plugins** section we are going to list the plugins made avail
 - **[[Manage User Profile | Entando plugin: Manage User Profile]]**  associates a customized profile to a standard Entando user
 - **[[User Registration | Entando plugin: User Registration]]** let users register themselves to the portal and later to sign in
 - **[[Web Dynamic Forms | Entando plugin: Web Dynamic Forms]]** allows administrators create dynamic forms in the portal
+- ** [[Address Book | Entando plugin: Address Book]]** creates an address book using the _public_ [[users profiles | Entando plugin: Manage User Profile]] of the portal and lets users add their own
 
 >The guides of the following plugins have not been yet translated.
 
@@ -56,7 +57,6 @@ In the **Community Plugins** section we are going to list the plugins made avail
 - **Share With** let visitors share portal contents in their preferred social network
 - **Widget Replicator** echoes the Widget contained in a given frame of a page in another page of the portal
 - **Survey - Questionnaire** lets administrator create polls for the portal visitors
-- **Address Book** creates an address book using [[user profiles | Entando plugin: Manage User Profile]] (or let users manage their own private address book)
 - **Avatar** let users associate an avatar taken from [Gravatar](https://en.gravatar.com/) to their portal account
 - **Cas Client** enables the Entando platform services to connect to external servers which require CAS single sign on
 - **Tag Cloud** adds a tag-cloud in the portal which contains the categories of the most-viewed contents
