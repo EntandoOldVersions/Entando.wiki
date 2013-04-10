@@ -14,9 +14,6 @@ Adding `entando-plugin-jpsurvey`, previously known as `jpsurvey`
     * `groupId` : `org.entando.entando.plugins`
     * `artifactId` : `entando-plugin-jpsurvey`
     * `type` : `war`
-3. Then add it again, with:
-    * `type` : `zip`
-    * `classifier` : `misc`
     * Just like this:
 
 ```xml
@@ -32,11 +29,9 @@ Adding `entando-plugin-jpsurvey`, previously known as `jpsurvey`
 </dependency>
 ```
 
-__IMPORTANT! READ THIS [ISSUE ABOUT SOME TYPES OF PLUGINS](https://github.com/entando/entando-plugins-parent/issues/3)__
-
 Done. You can:
 
-* `mvn package` to get the war
+* `ant WAR-build` to get the war
 * or `Run As --> Run on Server` if you use Eclipse Indigo
 * or `mvn jetty:run` if you prefer Jetty
 
@@ -49,7 +44,3 @@ Adding `entando-plugin-jpaddressbook`, previously known as `jpaddressbook`
 Same as above, and the dependencies will be resolved and installed automatically.
 
 Easy and FTW!
-
-<!--
->RIMOSSO: riferimento all'artefatto zip, cancellazione della procedura di ripristino del db usando ant-contrib o pg admin
--->
