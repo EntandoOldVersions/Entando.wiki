@@ -368,7 +368,7 @@ Seriously :) this is not optional.
 #### WYSIWYG,IYAI (What You See Is What You Get, If You Activate It)
 Entando has always cared about Web Accessibility, and that is expecially true when you take a good look at its Administration Area, *Normal* flavor.
 
-This is way we chose not to activate the great [CKEditor](http://ckeditor.com/) by default.
+This is why we chose not to activate the great [CKEditor](http://ckeditor.com/) by default.
 
 But it is just a few clicks away. Go ahead and activated it now:  
 * `Administration Area` → `Settings` 
