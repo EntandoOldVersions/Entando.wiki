@@ -7,7 +7,7 @@
 
 - [Introduction](#intro)
   - [Target Audience](#target)
-	- [Prerequisites](#prereq)
+  - [Prerequisites](#prereq)
 - [Overview](#oview)
 	- [Technical specification](#tech)
 	- [Packages](#packages)
@@ -42,8 +42,7 @@ necessary to have basic knowledge of the Java platform, the servlet
 engine Apache Tomcat, PostgreSQL (or MySQL) DBMS and the Entando
 platform.
 
-Moreover, it's necessary to have read the *Developer's Guide -
-Plugins***guide for the installation procedure and an explanation of
+Moreover, it's necessary to have read the [[Plugin Pattern]] for the installation procedure and an explanation of
 the standard directory layout.
 
 [top](#toc)
@@ -253,4 +252,5 @@ Then, upon authentication:
   
 [top](#toc)
   
- 
+  
+
