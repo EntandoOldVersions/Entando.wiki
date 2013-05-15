@@ -189,25 +189,25 @@ The system will use this address every time users must insert their
 credentials.
 
 A possible example of CAS server login page:
-*https://192.168.0.115:8443/cas/login*
+`https://192.168.0.115:8443/cas/login`
 
 **CAS Server Logout URL**is the URL of the logout page of the CAS
 server. The system will use this address to perform the logout from both
 the CAS and Entando portal.
 
 A possible example of CAS server logout page:
-*https://192.168.0.115:8443/cas/logout*
+`https://192.168.0.115:8443/cas/logout`
 
 **CAS Server Validate URL**is the URL of the CAS page used for
 validation
 
 A possible example of CAS server validation page:
-*https://192.168.0.115:8443/cas/validate*
+`https://192.168.0.115:8443/cas/validate`
 
 **Portalbase URL** is the base URL of the Entando portal to be
 used for building CAS links
 
-A possible address would be *http://192.168.1.115:8080*
+A possible address would be `http://192.168.1.115:8080`
 
 **Page for non authorized users** is the code of the page for those
 users who have successfully authenticated to the CAS server but are not
