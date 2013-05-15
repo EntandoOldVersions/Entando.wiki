@@ -175,7 +175,7 @@ container has been stopped.
 The configuration of the plugin is accessed form the left panel in the
 administration area Plugins → CAS Client → Configuration
 
-![](Entando_CAS_Client_html_m372aa630.png]]  
+[[img/plugin-cas-client/Entando_CAS_Client_html_m372aa630.png]]  
   
   
 
@@ -222,7 +222,7 @@ principal have no domain extension assigned by the CAS server
 Administrators place the **Login – with CAS** widget in a page of choice
 or swapped with the standard login
 
-![](Entando_CAS_Client_html_757ac9c7.png]]  
+[[img/plugin-cas-client/Entando_CAS_Client_html_757ac9c7.png]]  
   
 
 The login widget is used to enforce CAS authentication and requires no
@@ -230,7 +230,7 @@ configuration: if the portal is going to support CAS authentication
 only, the standard login widget should not be not used. However the
 standard login widget has a link to the CAS server login page:
 
-![](Entando_CAS_Client_html_287b68d.png]]  
+[[img/plugin-cas-client/Entando_CAS_Client_html_287b68d.png]]  
   
 
 
@@ -242,15 +242,13 @@ Entando portal with a welcome message and some login information.
 As always, widget contain not graphical decoration: in the image below
 the “raw” widget displays the login link to the CAS server:
 
-![](Entando_CAS_Client_html_3c04e233.png]]  
+[[img/plugin-cas-client/Entando_CAS_Client_html_3c04e233.png]]  
 Then, upon authentication:
 
 
 
-![](Entando_CAS_Client_html_4cb9d50b.png]]  
+[[img/plugin-cas-client/Entando_CAS_Client_html_4cb9d50b.png]]  
   
   
 [top](#toc)
   
-  
-
