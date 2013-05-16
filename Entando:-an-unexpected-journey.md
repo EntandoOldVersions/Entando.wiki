@@ -297,15 +297,14 @@ Now, instruct the `News` Content Type on how to use it.
 
 1. Administration Area → `Content Types` → `News`
 2. Make sure that `Page for on-the-fly publishing` is pointing to `Read the News` (given it's the only page properly configured for the job so far, you should find it selected as expected when you arrive there)
-3. While you are here, also change the `Default Content Model` to `Full - Default`
-4. `Save`
+3. `Save`
 
 Hey, done!  
 Go back to the public side of `myportal`, reload the Home to let Entando update the links for the `View Details` buttons, and try to use one.
 
 You'll be in a Page with the following interesting characteristics:
 - Page Model `2 Columns - Left` with proper default Widgets such as `Navigation - Breadcrumbs` and `Navigation - Vertical Menu`
-- The Content you wanted to publish on-the-fly, rendered with the `Default Content Model` selected a few lines ago
+- The Content you wanted to publish on-the-fly, rendered with the `Default Content Model` you may have noticed a few lines ago while you were in Administration Area → `Content Types` → `News`
 - Document `<title>` (it was `Read the News`, remember) overriden on-the-fly by the title of the Content, thanks to `SEO: When available, use extra titles`
 
 #### News archive
@@ -357,7 +356,7 @@ It **is** better and much more clean and elegant; also, it is even better to cha
 > So - if you're feeling brave - it's now up to you as an exercise to delete those two sister Pages (check the Page Tree for the `Delete` option on a Page) and re-do the steps described in this section applying the proper tiny modifications in order to get that fancier Page Tree layout.
 
 ### Taking care of the Contents
-In the previous section you learned how to take care of a Content Type: you created, configured, and set a Page for on-the-fly publishing, and also set the default Content Model for the News.
+In the previous section you learned how to take care of a Content Type: you created, configured, and set a Page for on-the-fly publishing, and also noticed where it's possible - if ever needed - to change the default Content Model for the News.
 
 Cool. Now go and do it all also for the Generic Content.  
 No need to hurry, take your time.  
