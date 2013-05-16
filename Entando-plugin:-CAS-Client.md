@@ -1,6 +1,3 @@
-
-**Entando plugin CAS Client**
-
 ***Installation and configuration of the Entando jpcasclient plugin***
 
 <a id="toc"></a> ***Table of Contents***
