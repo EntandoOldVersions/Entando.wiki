@@ -9,7 +9,7 @@
   - [Target Audience](#target)
   - [Prerequisites](#prereq)
 - [Overview](#oview)
-	- [Technical specification](#tech)
+  - [Technical specification](#tech)
 	- [Packages](#packages)
 	- [Installation in a development environment](#installdev)
 	- [Installation in a production environment](#installprod)
@@ -227,8 +227,10 @@ or swapped with the standard login
 
 The login widget is used to enforce CAS authentication and requires no
 configuration: if the portal is going to support CAS authentication
-only, the standard login widget should not be not used. However the
-standard login widget has a link to the CAS server login page:
+only, the standard login widget should not be not used.  
+
+The administration area login page has a link to the CAS server login
+page, as shown in the picture below:
 
 [[img/plugin-cas-client/Entando_CAS_Client_html_287b68d.png]]  
   
