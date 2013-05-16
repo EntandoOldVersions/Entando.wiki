@@ -86,7 +86,7 @@ jpcasclient is a **modification** plugin, because we have to change the
 ### <a id="installdev"></a> Packages
 
 jpcasclient directories are organized following the [Maven Standard Directory Layout](http://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html)
-as shown in the *Developers guide – Plugin**document*.
+as shown in the [[Plugin Pattern]].
 
 ### <a id="installdev"></a>  Installation in a development environment
 
