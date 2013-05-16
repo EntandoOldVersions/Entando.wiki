@@ -28,6 +28,7 @@ The [[introduction page | Introduction]] contains a description of each plugin w
 * [[User Registration | Entando plugin: User Registration]]
 * [[Web Dynamic Forms | Entando plugin: Web Dynamic Forms]]
 * [[Address Book | Entando plugin: Address Book]]
+* [[Cas Client | Entando plugin: CAS Client ]]
 
 >The guides of the following plugins have not been yet translated.
 
@@ -40,7 +41,6 @@ The [[introduction page | Introduction]] contains a description of each plugin w
 - **Showlet Replicator**
 - **Survey - Questionnaire**
 - **Avatar**
-- **Cas Client**
 - **Tag Cloud**
 - **Content Types - Categories relations**
 - **Faceted Navigation**
