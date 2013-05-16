@@ -83,7 +83,7 @@ for you in background.
 jpcasclient is a **modification** plugin, because we have to change the
 `web.xml` of the application.
 
-### <a id="installdev"></a> Packages
+### <a id="packages"></a> Packages
 
 jpcasclient directories are organized following the [Maven Standard Directory Layout](http://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html)
 as shown in the [[Plugin Pattern]].
