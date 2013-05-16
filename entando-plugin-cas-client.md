@@ -7,9 +7,15 @@
 
 - [Introduction](#intro)
   - [Target Audience](#target)
+<<<<<<< HEAD
   - [Prerequisites](#prereq)
 - [Overview](#oview)
   - [Technical specification](#tech)
+=======
+	- [Prerequisites](#prereq)
+- [Overview](#oview)
+	- [Technical specification](#tech)
+>>>>>>> 9579259... Created entando plugin cas client (markdown)
 	- [Packages](#packages)
 	- [Installation in a development environment](#installdev)
 	- [Installation in a production environment](#installprod)
@@ -23,7 +29,11 @@
 
 
 The purpose of this guide is to provide a complete description of the
+<<<<<<< HEAD
 **Entando CAS Clientplugin** whose code is **jpcasclient** for the
+=======
+*Entando CAS Client**p**lugin* whose code is *jpcasclient* for the
+>>>>>>> 9579259... Created entando plugin cas client (markdown)
 *Entando* platform.
 
 ### <a id="target"></a>  Target Audience
@@ -42,7 +52,12 @@ necessary to have basic knowledge of the Java platform, the servlet
 engine Apache Tomcat, PostgreSQL (or MySQL) DBMS and the Entando
 platform.
 
+<<<<<<< HEAD
 Moreover, it's necessary to have read the [[Plugin Pattern]] for the installation procedure and an explanation of
+=======
+Moreover, it's necessary to have read the *Developer's Guide -
+Plugins***guide for the installation procedure and an explanation of
+>>>>>>> 9579259... Created entando plugin cas client (markdown)
 the standard directory layout.
 
 [top](#toc)
@@ -83,10 +98,17 @@ for you in background.
 jpcasclient is a **modification** plugin, because we have to change the
 `web.xml` of the application.
 
+<<<<<<< HEAD
 ### <a id="packages"></a> Packages
 
 jpcasclient directories are organized following the [Maven Standard Directory Layout](http://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html)
 as shown in the [[Plugin Pattern]].
+=======
+### <a id="installdev"></a> Packages
+
+jpcasclient directories are organized following the [Maven Standard Directory Layout](http://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html)
+as shown in the *Developers guide – Plugin**document*.
+>>>>>>> 9579259... Created entando plugin cas client (markdown)
 
 ### <a id="installdev"></a>  Installation in a development environment
 
@@ -175,7 +197,11 @@ container has been stopped.
 The configuration of the plugin is accessed form the left panel in the
 administration area Plugins → CAS Client → Configuration
 
+<<<<<<< HEAD
 [[img/plugin-cas-client/Entando_CAS_Client_html_m372aa630.png]]  
+=======
+![](Entando_CAS_Client_html_m372aa630.png]]  
+>>>>>>> 9579259... Created entando plugin cas client (markdown)
   
   
 
@@ -189,25 +215,41 @@ The system will use this address every time users must insert their
 credentials.
 
 A possible example of CAS server login page:
+<<<<<<< HEAD
 `https://192.168.0.115:8443/cas/login`
+=======
+*https://192.168.0.115:8443/cas/login*
+>>>>>>> 9579259... Created entando plugin cas client (markdown)
 
 **CAS Server Logout URL**is the URL of the logout page of the CAS
 server. The system will use this address to perform the logout from both
 the CAS and Entando portal.
 
 A possible example of CAS server logout page:
+<<<<<<< HEAD
 `https://192.168.0.115:8443/cas/logout`
+=======
+*https://192.168.0.115:8443/cas/logout*
+>>>>>>> 9579259... Created entando plugin cas client (markdown)
 
 **CAS Server Validate URL**is the URL of the CAS page used for
 validation
 
 A possible example of CAS server validation page:
+<<<<<<< HEAD
 `https://192.168.0.115:8443/cas/validate`
+=======
+*https://192.168.0.115:8443/cas/validate*
+>>>>>>> 9579259... Created entando plugin cas client (markdown)
 
 **Portalbase URL** is the base URL of the Entando portal to be
 used for building CAS links
 
+<<<<<<< HEAD
 A possible address would be `http://192.168.1.115:8080`
+=======
+A possible address would be *http://192.168.1.115:8080*
+>>>>>>> 9579259... Created entando plugin cas client (markdown)
 
 **Page for non authorized users** is the code of the page for those
 users who have successfully authenticated to the CAS server but are not
@@ -222,24 +264,54 @@ principal have no domain extension assigned by the CAS server
 Administrators place the **Login – with CAS** widget in a page of choice
 or swapped with the standard login
 
+<<<<<<< HEAD
 [[img/plugin-cas-client/Entando_CAS_Client_html_757ac9c7.png]]  
+=======
+![](Entando_CAS_Client_html_757ac9c7.png]]  
+>>>>>>> 9579259... Created entando plugin cas client (markdown)
   
 
 The login widget is used to enforce CAS authentication and requires no
 configuration: if the portal is going to support CAS authentication
+<<<<<<< HEAD
 only, the standard login widget should not be not used.  
 
 The administration area login page has a link to the CAS server login
 page, as shown in the picture below:
 
 [[img/plugin-cas-client/Entando_CAS_Client_html_287b68d.png]]  
+=======
+only, the standard login widget should not be not used. However the
+standard login widget has a link to the CAS server login page:
+
+![](Entando_CAS_Client_html_287b68d.png]]  
+>>>>>>> 9579259... Created entando plugin cas client (markdown)
   
 
 
 The login process is as follows: the Login with CAS widget has a link to
 the CAS server: at this point users are required to enter their CAS
 credentials. Upon a successful login users are redirected back to the
+<<<<<<< HEAD
 Entando portal with a welcome message and some login information: in this
 respect the widget behaves the same of the standard login widget.
   
 [top](#toc)
+=======
+Entando portal with a welcome message and some login information.
+
+As always, widget contain not graphical decoration: in the image below
+the “raw” widget displays the login link to the CAS server:
+
+![](Entando_CAS_Client_html_3c04e233.png]]  
+Then, upon authentication:
+
+
+
+![](Entando_CAS_Client_html_4cb9d50b.png]]  
+  
+  
+[top](#toc)
+  
+ 
+>>>>>>> 9579259... Created entando plugin cas client (markdown)
