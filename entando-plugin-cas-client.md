@@ -239,18 +239,7 @@ page, as shown in the picture below:
 The login process is as follows: the Login with CAS widget has a link to
 the CAS server: at this point users are required to enter their CAS
 credentials. Upon a successful login users are redirected back to the
-Entando portal with a welcome message and some login information.
-
-As always, widget contain not graphical decoration: in the image below
-the “raw” widget displays the login link to the CAS server:
-
-[[img/plugin-cas-client/Entando_CAS_Client_html_3c04e233.png]]  
-Then, upon authentication:
-
-
-
-[[img/plugin-cas-client/Entando_CAS_Client_html_4cb9d50b.png]]  
-  
+Entando portal with a welcome message and some login information: in this
+respect the widget behaves the same of the standard login widget.
   
 [top](#toc)
-  
