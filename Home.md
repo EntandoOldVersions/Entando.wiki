@@ -28,7 +28,7 @@ The [[introduction page | Introduction]] contains a description of each plugin w
 * [[User Registration | Entando plugin: User Registration]]
 * [[Web Dynamic Forms | Entando plugin: Web Dynamic Forms]]
 * [[Address Book | Entando plugin: Address Book]]
-* [[CAS Client | Entando plugin CAS Client  ]]
+* [[CAS Client | Entando plugin: CAS Client]]
 
 >The guides of the following plugins have not been yet translated.
 
