@@ -123,6 +123,16 @@ Though this plugin has no item in the plugin list, you can verify the correct in
 
 Not all of the parameters above are mandatory:
 
+- **Active**  
+
+This checkbox is used to enable the LDAP integration  
+
+
+-   **Security connection type**  
+
+Enforces the communication with the LDAP server using the security protocol specified in the radio buttons. The default is _none_.
+
+
 -   **Provider URL**
 
 The url of the LDAP server to connect to. This setting is *mandatory*.
@@ -170,5 +180,39 @@ Name of the entry attribute that indicates the belonging to a LDAP group. If you
 If the LDAP Connector plugin is not properly configured the answer from the server may be so huge to result in an excessive slowdown of the system eventually leading to a general failure.
 
 This optional parameter is used to limit the results returned by the LDAP manager so to estimate the performance degradation during the fine-tuning of the system.
+
+- **Active user Editing**  
+
+this checkbox toggles the ability to edit and create new users
+
+- **User Base DN**  
+
+distinguished name base utilized for users
+
+- **User object classes**  
+
+classes used by new entries. The default value,  used when the field is left empty, is `top` plus the _value inserted in the user object class field_; for example, a valid value would be:
+
+`top, posixAccount`
+
+- **OU object classes**  
+
+OU classes used by new entries. The default value, used when the field is left empty, is:
+
+`top, organizationalUnit`
+
+- **User Real Attribute**  
+
+is the attribute used for the new users. The default value is `cn`
+
+- **User password  Attribute name**  
+
+is the attribute used to store the password of the new users. The default is `userPassword`
+
+- **User password Algorithm**
+
+encrypt the password using one of the algorithm selected in the radio button. The default is `none`
+
+
 
 [top](#toc)
