@@ -59,7 +59,6 @@ In the **Community Plugins** section we are going to list the plugins made avail
 - **Widget Replicator** echoes the Widget contained in a given frame of a page in another page of the portal
 - **Survey - Questionnaire** lets administrator create polls for the portal visitors
 - **Avatar** let users associate an avatar taken from [Gravatar](https://en.gravatar.com/) to their portal account
-- **Cas Client** enables the Entando platform services to connect to external servers which require CAS single sign on
 - **Tag Cloud** adds a tag-cloud in the portal which contains the categories of the most-viewed contents
 - **Content Types - Categories relations** establishes a relation between categories of a content and its content types
 - **Faceted Navigation** enables faceted navigation of the portal contents organized by categories
