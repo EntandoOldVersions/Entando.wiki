@@ -23,7 +23,7 @@
 
 
 The purpose of this guide is to provide a complete description of the
-*Entando CAS Client**p**lugin* whose code is *jpcasclient* for the
+**Entando CAS Clientplugin** whose code is **jpcasclient** for the
 *Entando* platform.
 
 ### <a id="target"></a>  Target Audience
