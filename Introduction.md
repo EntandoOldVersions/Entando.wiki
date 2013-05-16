@@ -46,6 +46,7 @@ In the **Community Plugins** section we are going to list the plugins made avail
 - **[[User Registration | Entando plugin: User Registration]]** let users register themselves to the portal and later to sign in
 - **[[Web Dynamic Forms | Entando plugin: Web Dynamic Forms]]** allows administrators create dynamic forms in the portal
 - **[[Address Book | Entando plugin: Address Book]]** creates an address book using the _public_ [[users profiles | Entando plugin: Manage User Profile]] of the portal and lets users add their own
+- **[[CAS Client | Entando plugin: CAS Client]]** uthenticate users against a CAS server 
 
 >The guides of the following plugins have not been yet translated.
 
