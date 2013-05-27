@@ -94,7 +94,7 @@ the previous releases (thank you, Maven!).
 As always when it comes down to install new things, stop your servlet
 container before moving on.
 
-Open the `src/config/web.xml` and add the following filter declarations:
+Open the `src/main/config/web.xml` and add the following filter declarations:
 
 ```xml
        <!-- CAS logout // start --> 
