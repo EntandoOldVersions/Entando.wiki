@@ -20,14 +20,19 @@ Now I want to do it with _mavenized_ Entando.
     * `package` : `com.mycompany.projects.myNewPortal`
 2. Check and edit `src/main/filters/filter-development-unix.properties` (or `filter-development-windows.properties` for Windows machines)
 3. Check and edit `buildProperties.xml`
- 
-At this point, _if and only if you have modified the filters to use a database different from the default one_ you have to create the database tables running the proper ant task e.g. `ant MySQL-db-create` or `PG-db-create`
 
 Done. You can:
 
 * `mvn package` to get the war in development mode
 * or `Run As --> Run on Server` if you use Eclipse Indigo
 * or `mvn clean jetty:run` if you prefer Jetty
+
+### Note: Only for v3.2.0:
+
+The default DBMS is Derby, if you want to change:
+1. Go to Administration Area > Tools > Database and Create a Backup
+2. Edit the filters configuration (add comments on the rows about "Database Configuration: DERBY" and remove comments on the rows about the DBMS you want)
+3. Create the database tables running the proper ant task e.g. `ant MySQL-db-create` or `PG-db-create`
 
 When you are ready to deploy, check and edit `src/main/filters/filter-production.properties` and launch `ant WAR-build`.
 
