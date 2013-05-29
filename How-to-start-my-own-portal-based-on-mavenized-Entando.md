@@ -27,7 +27,7 @@ Done. You can:
 * or `Run As --> Run on Server` if you use Eclipse Indigo
 * or `mvn clean jetty:run` if you prefer Jetty
 
-## Note: Only for 3.2.0 version:
+### Note: Only for v3.2.0:
 The default DBMS is Derby, if you want to change:
 1. Go to Administration Area > Tools > Database and Create a Backup 
 2. Edit the filters configuration (add comments on the rows about "Database Configuration: DERBY" and remove comments on the rows about the DBMS you want)
