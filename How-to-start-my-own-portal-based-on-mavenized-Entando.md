@@ -21,7 +21,7 @@ Now I want to do it with _mavenized_ Entando.
 2. Check and edit `src/main/filters/filter-development-unix.properties` (or `filter-development-windows.properties` for Windows machines)
 3. Check and edit `buildProperties.xml`
  
-At this point, _if and only if you have modified the filters to use a database different from the default one_ you have to create the database tables running the proper ant task e.g. `ant MySQL-db-create` or `PG-db-create`
+At this point, _if and only if you have modified the filters to use a database different from the default one_ you have to backup (Administration Area > Tools > Database > Create a Backup) and create the database tables running the proper ant task e.g. `ant MySQL-db-create` or `PG-db-create`
 
 Done. You can:
 
