@@ -324,7 +324,7 @@ often used to filter contents in list by publication date etc.
 
 
 The enumerator attribute represents a textual information which has a
-predefined set of choices.; it is rendered in the form a select in the
+predefined set of choices; it is rendered in the form of a select field in the
 Content edit page.
 
 It supports two additional optional attributes:
