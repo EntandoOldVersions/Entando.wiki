@@ -151,8 +151,7 @@ functionality (e.g. the Newsletter service).
 [[img/plugin-email-sender/Entando_Email_Sender_plugin_html_m29ee92cf.png]]  
 
 
-The insertion, edit and removal operations are carried, respectively, clicking on the *New Sender* link, on the *email address*and on the
-*Remove* button. 
+The insertion, edit and removal operations are carried, respectively, clicking on the *New Sender* link, on the *email address* and on the *Remove* button. 
 
 Insertion of a new email address
 
