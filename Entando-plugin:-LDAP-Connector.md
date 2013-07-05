@@ -40,22 +40,16 @@ Moreover, it's necessary to have read the [[Plugin Pattern]] for the installatio
 
 ## <a id="oview"></a> Overview
 
-The plugin lets Entando to authenticate users from LDAP server and increase the base of system users. These remote users are handled in the same way local users are; moreover, the plugin may leave the authentication process to the LDAP server without altering the way authorizations are handled: both local and remote users are managed through the standard users management interface.
+The plugin lets Entando to authenticate users from LDAP server and increase the base of system users. These remote users are handled in the same way local users are; moreover, the plugin may leave the authentication process to the LDAP server without altering the way authorizations are handled: both local and remote users are managed through the standard **users management** interface.
 
 For the purpose of the current guide, a few Maven commands are shown: your IDE has probably the ability to execute those command for you in background.
 
 ### <a id="tech"></a> Technical specification
 
-The jpldap plugin is classified as **Modification** because it modifies the user management engine to allow remote authentication (in this case, on a LDAP server). The definition and the associations of the authorizations are not modified, but they can be applied - through the
-usual administration interfaces- to both local and remote users.
+The jpldap plugin is classified as **Modification** because it modifies the user management engine to let Entando authenticate users in a LDAP server. The definition and the associations of the authorizations are not modified, but they can be applied to either local and remote (LDAP) users through the usual administration management interfaces.
 
-The plugin modifies the core user manager engine, namely the UserManager. The UserManager bean injected by the Spring framework is overwritten so to introduce the support for remote authentication (performed by the Authentication Provider service) and to make search
-possible the user search in the LDAP directory.
+The plugin modifies the core user manager engine, namely the UserManager. The UserManager bean of the core is overwritten so to enable complete support for the LDAP services. It is possible to load, search and modify users in the LDAP directory from the administration interface.
 
-> Important: the plugin works in read only mode.
-
-The LDAP Connector plugin neither allows the modification nor the deletion of the objects (users) in the Directory; moreover the structure cannot be changed as well. The Plugin (and so Entando by extension) is not responsible for the administration of the LDAP users: this is a
-responsibility of the LDAP domain administrator.
 
 ### <a id="packages"></a> Packages
 
@@ -118,57 +112,103 @@ Though this plugin has no item in the plugin list, you can verify the correct in
 
 
 [[img/plugin-ldap-connector/Entando_LDAP_Connector_plugin_html_6a5168c2.png]]
-  
- 
+
 
 Not all of the parameters above are mandatory:
 
 -   **Provider URL**
 
-The url of the LDAP server to connect to. This setting is *mandatory*.
+  The url of the LDAP server to connect to. This setting is *mandatory*.
 
-Example of a Provider Url Parameter
+  Example of a Provider Url Parameter
 
-```
+  ```
        ldap://192.168.4.11:389/dc=mydomain,dc=com
-```
+  ```
 
 -   **Security Principal**
 
-This is the username to use to connect the LDAP server. Leave it blank to make an anonymous connection; please note that Microsoft Active Directory does not allow anonymous connections. This parameters corresponds to the *Distinguished Name*: it is formed by the entry name
-itself (named *Relative Distinguished Name*, usually usually derived from some attribute of the entry) followed by the name of the parent entries separated by a comma.
+  This is the username to use to connect the LDAP server. Leave it blank to make an anonymous connection; please note that Microsoft Active Directory does not allow anonymous connections. This parameters corresponds to the *Distinguished Name*: it is formed by the entry name itself (named *Relative Distinguished Name*, usually usually derived from some attribute of the entry) followed by the name of the parent entries separated by a comma.
 
-Example of a possible Security Principal Parameter
+  Example of a possible Security Principal Parameter
 
 
-```
-       cn=admin,dc=mydomain,dc=com
-```
+  ```
+    cn=admin,dc=mydomain,dc=com
+  ```
 
 -   **Security Credentials**
 
-The password associated to the username for the connection to the server. It may be left blank for an anonymous connection (not allowed by a Microsoft Active Directory).
+  The password associated to the username for the connection to the server. It may be left blank for an anonymous connection (not allowed by a Microsoft Active Directory).
 
 -   **User Object Class Name**
 
-Name of the `objectClass` entry used to map users. The specification of this parameter is **mandatory**, and it usually assumes two values: `user` for the Active Directory domains and `posixAccount` for the OpenLDAP domains. Different LDAP server implementations may require different values.
+  Name of the `objectClass` entry used to map users. The specification of this parameter is **mandatory**, and it usually assumes two values: `user` for the Active Directory domains and `posixAccount` for the OpenLDAP domains. Different LDAP server implementations may require different values.
 
 -   **User Id Attribute Name**
 
-Name of the attribute entry that specifies the unique id of the LDAP user. The specification of this parameter is **mandatory**. This parameter usually assumes two values: `sAMAccountName` for the Active Directory domains and `uid` for the OpenLDAP domains. Different LDAP server implementations may require different values.
+  Name of the attribute entry that specifies the unique id of the LDAP user. The specification of this parameter is **mandatory**. This parameter usually assumes two values: `sAMAccountName` for the Active Directory domains and `uid` for the OpenLDAP domains. Different LDAP server implementations may require different values.
 
 -   **Filter Group**
 
-Definition of the name of the LDAP group to which users belong to. If you don't want to filter the users just leave this field blank.
+  Definition of the name of the LDAP group to which users belong to. If you don't want to filter the users just leave this field blank.
 
 -   **Group Attribute Name**
 
-Name of the entry attribute that indicates the belonging to a LDAP group. If you don't want to filter the users just leave this field blank.
+  Name of the entry attribute that indicates the belonging to a LDAP group. If you don't want to filter the users just leave this field blank.
 
 -   **Search Result – Max Size**
 
-If the LDAP Connector plugin is not properly configured the answer from the server may be so huge to result in an excessive slowdown of the system eventually leading to a general failure.
+  If the LDAP Connector plugin is not properly configured the answer from the server may be so huge to result in an excessive slowdown of the system eventually leading to a general failure.
 
-This optional parameter is used to limit the results returned by the LDAP manager so to estimate the performance degradation during the fine-tuning of the system.
+  This optional parameter is used to limit the results returned by the LDAP manager so to estimate the performance degradation during the fine-tuning of the system.
+
+- **Active user Editing** 
+
+  this checkbox lets the plugin write and update entries in the directory
+
+- **User Base DN**
+
+ distinguished name for users. Example
+
+    ```
+      ou=Users
+    ```
+
+- **User object classes** 
+
+  classes used by new entries. The default value, used when the field is left empty, is `top` plus the value inserted in the user object class field; for example, a valid value would be:
+
+  ```
+      top, posixAccount
+  ```
+
+- **OU object classes**
+
+  OU classes used by new entries. The default value, used when the field is left empty, is:
+
+  ```
+  top, organizationalUnit
+  ```
+
+- **User Real attribute**
+
+  Default value
+
+  ```
+    cn
+  ```
+
+- **User password Attribute name**
+
+  Name of the attribute used for the password. The default value is
+
+  ```
+    userPassword
+  ```
+
+- **User password Algorithm**
+
+  this is used to select the desired encryption type. The default value is `plain text`.
 
 [top](#toc)
