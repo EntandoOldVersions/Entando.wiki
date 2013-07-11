@@ -33,7 +33,7 @@ The default DBMS is Derby, if you want to change:
 
 1. Go to Administration Area > Tools > Database and Create a Backup > Execute Backup
 2. Edit the filters configuration (add comments on the rows about "Database Configuration: DERBY" and remove comments on the rows about the DBMS you want)
-3. Create the database tables running the proper ant task e.g. `ant MySQL-db-create` or `PG-db-create`
+3. Create the database tables running the proper ant task e.g. `ant MySQL-db-create` or `ant PG-db-create`
 
 When you are ready to deploy, check and edit `src/main/filters/filter-production.properties` and launch `ant WAR-build`.
 
