@@ -1,5 +1,6 @@
+<!--
 # Entando: an unexpected journey
-
+-->
 <!--
 ## Disclaimer
 This guide is a work in progress.  
