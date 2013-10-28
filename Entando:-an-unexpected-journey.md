@@ -6,7 +6,7 @@ This guide is a work in progress.
 Consider it unstable at least till the release of Entando 3.2.
 -->
 
-## My portal from scratch
+## First Steps: Bootstrap Archetype
 ### Intro
 Hello, Trumbitta here. You can find me on [GitHub](http://github.com/trumbitta) or [Twitter](http://twitter.com/trumbitta).
 
