@@ -59,4 +59,4 @@ The [[introduction page | Introduction]] contains a description of each plugin w
 * [[What if I want to write and test a new feature in my own portal? | What if I want to write and test a new feature in my own portal?]]
 * [[How to port a Plugin from _basic_ Entando to _mavenized_ Entando | How to port a Plugin from basic Entando to mavenized Entando]]
 * [[How to start a brand new Plugin|How to start a brand new Plugin]]
-* [[Checks performed before the release of a new version | Checks performed before the release of a new version]]
+* [[Checks performed before the release of a new version | Checks performed before the release of a new version]] 
