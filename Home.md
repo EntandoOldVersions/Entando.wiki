@@ -3,7 +3,7 @@
 Welcome to the Entando Community docs!
 
 Official website: [http://www.entando.com/portal/](http://www.entando.com/portal/)  
-Community hub: [http://www.entando.com/portal/pages/en/homepage/community/]  (http://www.entando.com/portal/pages/en/homepage/community/) 
+Community hub: [http://www.entando.com/portal/pages/en/homepage/community/]  (http://www.entando.com/portal/pages/en/homepage/community/)  
 Latest release: [[v4.0.0 | latest release]] - [[(notes) | Notes for developers]]
 
 ## Some quick links and use cases:
