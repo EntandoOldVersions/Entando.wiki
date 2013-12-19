@@ -41,24 +41,21 @@ Plugin | Description
 [[Web Dynamic Forms | Entando plugin: Web Dynamic Forms]] | allows administrators create dynamic forms in the portal
 [[Address Book | Entando plugin: Address Book]] | creates an address book using the public users profiles of the portal and lets users add their own
 [[Cas Client | Entando plugin: CAS Client ]] | authenticate users against a CAS server
-
-## Missing docs to date
-
-- **Calendar**
-- **Content Feedback**
-- **Content Workflow**
-- **Fast Content Edit**
-- **My Portal Plus**
-- **Share With**
-- **Showlet Replicator**
-- **Survey - Questionnaire**
-- **Avatar**
-- **Tag Cloud**
-- **Content Types - Categories relations**
-- **Faceted Navigation**
-- **GeoReferenced contents**
-- **Image Map**
-- **Photo gallery**
-- **Statistics**
-- **Token API**
-- **Front Shortcut plugin**
+Calendar |
+Content Feedback | 
+Content Workflow |
+Fast Content Edit | ..
+My Portal Plus | ..
+Share With | ..
+Showlet Replicator | ..
+Survey - Questionnaire | ..
+Avatar | ..
+Tag Cloud | ..
+Content Types - Categories relations | ..
+Faceted Navigation | ..
+GeoReferenced contents | ..
+Image Map | ..
+Photo gallery | ..
+Statistics | ..
+Token API | ..
+Front Shortcut plugin | ..
