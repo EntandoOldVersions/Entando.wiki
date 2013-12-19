@@ -1,17 +1,20 @@
-# Welcome to the Entando wiki on GitHub!
+Official website: [http://www.entando.com/portal/](http://www.entando.com/portal/)  
+Latest release: [[v4.0.0 | latest release]] - [[(notes) | Notes for developers]]
 
-Welcome to the wiki of the [Entando Platform](http://www.entando.com/portal/). Newcomers might want to read a detailed [[introduction | Introduction]] to the material here contained, in a more verbose fashion.  
-The **latest** stable release of Entando is [[version 4.0 | latest release]] released on November 15th, 2013.  
-
-`The wiki is undergoing maintenance and the new contents will be made available asap!`
-
-The quickstart for the impatient [[is here | entando:-an-unexpected-journey]], while developers [[should read carefully these notes | Notes for developers]]!
+## Some quick links and use cases:
+* [[Entando: an unexpected journey. Or, my portal from scratch. | Entando: an unexpected journey]]
+* [[How to start my own portal based on _mavenized_ Entando | How to start my own portal based on mavenized Entando]]
+* [[How to add some Plugins to my own portal based on _mavenized_ Entando | How to add some Plugins to my own portal based on mavenized Entando]]
+* [[What if I want to write and test a new feature in my own portal? | What if I want to write and test a new feature in my own portal?]]
+* [[How to port a Plugin from _basic_ Entando to _mavenized_ Entando | How to port a Plugin from basic Entando to mavenized Entando]]
+* [[How to start a brand new Plugin|How to start a brand new Plugin]]
+* [[Checks performed before the release of a new version | Checks performed before the release of a new version]]
 
 ## General documentation
+* [[Intro | Introduction]]
 * [[Migration from Entando 3.0 to 3.2 | Migration from entando 3.0.0 to 3.2.0]]
 * [[Setup a Java development environment for the Entando Platform]]
 * [[Entando in production: how to prepare a server, how to deploy your Entando based application | Entando in production: how to prepare a server, how to deploy your Entando based application]]
-* [[Entando: an unexpected journey. Or, my portal from scratch. | Entando: an unexpected journey]]
 * [[The Entando Model]]
 * [[Build an Entando portal]]
 * [[Pattern for application services creation and integration]]
@@ -53,13 +56,3 @@ The [[introduction page | Introduction]] contains a description of each plugin w
 - **Statistics**
 - **Token API**
 - **Front Shortcut plugin**
-
-
-## Some quick links and use cases:
-
-* [[How to start my own portal based on _mavenized_ Entando | How to start my own portal based on mavenized Entando]]
-* [[How to add some Plugins to my own portal based on _mavenized_ Entando | How to add some Plugins to my own portal based on mavenized Entando]]
-* [[What if I want to write and test a new feature in my own portal? | What if I want to write and test a new feature in my own portal?]]
-* [[How to port a Plugin from _basic_ Entando to _mavenized_ Entando | How to port a Plugin from basic Entando to mavenized Entando]]
-* [[How to start a brand new Plugin|How to start a brand new Plugin]]
-* [[Checks performed before the release of a new version | Checks performed before the release of a new version]] 
