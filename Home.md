@@ -25,18 +25,22 @@ Latest release: [[v4.0.0 | latest release]] - [[(notes) | Notes for developers]]
 
 ## Community plugins
 The [[introduction page | Introduction]] contains a description of each plugin while the sources are placed [here](https://github.com/entando/entando-plugins-parent)
-* [[Action Logger | Entando plugin: Action Logger]]
-* [[Content Versioning | Entando plugin: Content Versioning]]
-* [[Email Sender | Entando plugin: Email Sender]]
-* [[LDAP | Entando plugin: LDAP Connector]]
-* [[Newsletter | Entando plugin: Newsletter]]
-* [[ RSS Aggregator | Entando plugin: RSS Aggregator]]
-* [[RSS | Entando plugin: RSS]]
-* [[Manage User Profile | Entando plugin: Manage User Profile]]
-* [[User Registration | Entando plugin: User Registration]]
-* [[Web Dynamic Forms | Entando plugin: Web Dynamic Forms]]
-* [[Address Book | Entando plugin: Address Book]]
-* [[Cas Client | Entando plugin: CAS Client ]]
+
+
+Plugin | Description
+-------|-------------
+[[Action Logger | Entando plugin: Action Logger]] | tracks all the operations performed in the administration area.
+[[Content Versioning | Entando plugin: Content Versioning]] | tracks the different versions of a content, allowing the restoration of a previous state
+[[Email Sender | Entando plugin: Email Sender]] | allows system services to send notification by email
+[[LDAP | Entando plugin: LDAP Connector]] | allows to autenticate users from a LDAP server
+[[Newsletter | Entando plugin: Newsletter]] | adds a nice newsletter service to your Entando installation
+[[ RSS Aggregator | Entando plugin: RSS Aggregator]] | converts the feeds of a given URL into portal contents
+[[RSS | Entando plugin: RSS]] | allows to serve the portal contents through RSS channels
+[[Manage User Profile | Entando plugin: Manage User Profile]] | associates a customized profile to a standard Entando user
+[[User Registration | Entando plugin: User Registration]] | let users register themselves to the portal and later to sign in
+[[Web Dynamic Forms | Entando plugin: Web Dynamic Forms]] | allows administrators create dynamic forms in the portal
+[[Address Book | Entando plugin: Address Book]] | creates an address book using the public users profiles of the portal and lets users add their own
+[[Cas Client | Entando plugin: CAS Client ]] | authenticate users against a CAS server
 
 ## Missing docs to date
 
