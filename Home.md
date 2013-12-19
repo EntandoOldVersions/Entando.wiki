@@ -1,4 +1,4 @@
-![Entando CE Logo](http://www.entando.com/portal/resources/static/img/logo-community.png)
+![Entando CE Logo](http://www.entando.com/portal/resources/static/img/logo-community.png?gh_wiki)
 
 Welcome to the Entando Community docs!
 
