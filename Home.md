@@ -57,3 +57,17 @@ Photo gallery | adds a photogallery to the portal
 Statistics | elaborates the statistical figures relative to portal pages and published contents
 Token API | let users access Entando platform REST APIs through a security token
 Front Shortcut | allows portal administrators to edit, configure and manage contents, services and pages directly from the front-end of the portal
+
+## Ok, but I still need help!
+
+Hey, we love to hear from you!  
+**Just [open an issue](https://github.com/entando/Entando/issues)!**
+
+Try to keep your wording clear and concise, and explain as much as you can about the problem you are facing.  
+And please, try to always include useful info such as:
+
+* Operative system name and version
+* Java version
+* Browser name and version
+* IDE name and version
+* Fool-proof description of how to reproduce your problem
