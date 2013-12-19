@@ -23,9 +23,7 @@ Latest release: [[v4.0.0 | latest release]] - [[(notes) | Notes for developers]]
 * [[Plugin Pattern]]
 * [[Entando Rest API Engine|Entando REST API Engine]]
 
-## Community plugins
-The [[introduction page | Introduction]] contains a description of each plugin while the sources are placed [here](https://github.com/entando/entando-plugins-parent)
-
+## Community plugins [(sources)](https://github.com/entando/entando-plugins-parent)
 
 Plugin | Description
 -------|-------------
@@ -41,21 +39,21 @@ Plugin | Description
 [[Web Dynamic Forms | Entando plugin: Web Dynamic Forms]] | allows administrators create dynamic forms in the portal
 [[Address Book | Entando plugin: Address Book]] | creates an address book using the public users profiles of the portal and lets users add their own
 [[Cas Client | Entando plugin: CAS Client ]] | authenticate users against a CAS server
-Calendar |
-Content Feedback | 
-Content Workflow |
-Fast Content Edit | ..
-My Portal Plus | ..
-Share With | ..
-Showlet Replicator | ..
-Survey - Questionnaire | ..
-Avatar | ..
-Tag Cloud | ..
-Content Types - Categories relations | ..
-Faceted Navigation | ..
-GeoReferenced contents | ..
-Image Map | ..
-Photo gallery | ..
-Statistics | ..
-Token API | ..
-Front Shortcut plugin | ..
+Calendar | adds a calendar with the events of the day
+Content Feedback | let users rate and comment portal contents
+Content Workflow | let administrators create a precise process to follow in order to write and approve a new content
+Fast Content Edit | allows administrator edit contents directly from the portal pages
+My Portal Plus | let users arrange the widgets in a page with the drag and drop
+Share With | let visitors share portal contents in their preferred social network
+Widget Replicator | echoes the Widget contained in a given frame of a page in another page of the portal
+Survey - Questionnaire | lets administrator create polls for the portal visitors
+Avatar | let users associate an avatar taken from Gravatar to their portal account
+Tag Cloud | adds a tag-cloud in the portal which contains the categories of the most-viewed contents
+Content Types - Categories relations | establishes a relation between categories of a content and its content types
+Faceted Navigation | enables faceted navigation of the portal contents organized by categories
+GeoReferenced contents | adds geographic reference to portal contents
+Image Map | adds a new attribute to the CMS which allows editors add images with clickable regions in contents
+Photo gallery | adds a photogallery to the portal
+Statistics | elaborates the statistical figures relative to portal pages and published contents
+Token API | let users access Entando platform REST APIs through a security token
+Front Shortcut | allows portal administrators to edit, configure and manage contents, services and pages directly from the front-end of the portal
