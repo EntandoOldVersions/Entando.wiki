@@ -1,3 +1,5 @@
+Welcome to the Entando Community docs!
+
 Official website: [http://www.entando.com/portal/](http://www.entando.com/portal/)  
 Latest release: [[v4.0.0 | latest release]] - [[(notes) | Notes for developers]]
 
@@ -36,7 +38,7 @@ The [[introduction page | Introduction]] contains a description of each plugin w
 * [[Address Book | Entando plugin: Address Book]]
 * [[Cas Client | Entando plugin: CAS Client ]]
 
->The guides of the following plugins have not been yet translated.
+## Missing docs to date
 
 - **Calendar**
 - **Content Feedback**
