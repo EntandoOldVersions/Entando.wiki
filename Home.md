@@ -1,3 +1,5 @@
+![Entando CE Logo](http://www.entando.com/portal/resources/static/img/logo-community.png)
+
 Welcome to the Entando Community docs!
 
 Official website: [http://www.entando.com/portal/](http://www.entando.com/portal/)  
