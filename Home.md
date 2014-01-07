@@ -65,7 +65,7 @@ Front Shortcut | allows portal administrators to edit, configure and manage cont
 ## Ok, but I still need help!
 
 Hey, we love to hear from you!  
-**Just [open an issue](https://github.com/entando/Entando/issues)!**
+**Just open an issue!**
 
 Try to keep your wording clear and concise, and explain as much as you can about the problem you are facing.  
 And please, try to always include useful info such as:
@@ -75,3 +75,13 @@ And please, try to always include useful info such as:
 * Browser name and version
 * IDE name and version
 * Fool-proof description of how to reproduce your problem
+
+Issue topics | Open it here
+-----------------|-------------
+Core: Java, XML, SQL | [entando-core-engine](https://github.com/entando/entando-core-engine/issues)
+Core: Admin UI, Stock Widgets | [entando-core-webapp](https://github.com/entando/entando-core-webapp/issues)
+Your own portals / applications: Bootstrap archetype | [entando-archetype-portal-bootstrap](https://github.com/entando/entando-archetype-portal-bootstrap/issues)
+Your own portals / applications: Generic archetype | [entando-archetype-portal-generic](https://github.com/entando/entando-archetype-portal-generic/issues)
+Plugins | [entando-plugins-parent](https://github.com/entando/entando-plugins-parent/issues)
+Bundles | [entando-bundles-parent](https://github.com/entando/entando-bundles-parent/issues)
+General discussions | [Entando starting point](https://github.com/entando/Entando/issues)
