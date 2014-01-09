@@ -197,7 +197,8 @@ It's there to ease the very first access to the Administration Area, and soon it
 
 But wait, there's another one.
 
-> **Pro Tip**  
+> **Pro Tip**
+>
 > While you are exploring that `My Profile` thingy, insert your full name (yes, *The Boss* is a perfectly fine full name, but your real name might be a better choice) and an email address, then save.
 > If that email address is a real one, and you have a [Gravatar](http://gravatar.com) linked to it, it will show up in various places making your experience with Entando a little more personal.
 >
