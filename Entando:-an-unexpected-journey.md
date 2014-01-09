@@ -1,12 +1,3 @@
-<!--
-# Entando: an unexpected journey
--->
-<!--
-## Disclaimer
-This guide is a work in progress.  
-Consider it unstable at least till the release of Entando 3.2.
--->
-
 ## First Steps: Bootstrap Archetype
 ### Intro
 Hello, Trumbitta here. You can find me on [GitHub](http://github.com/trumbitta) or [Twitter](http://twitter.com/trumbitta).
@@ -24,24 +15,24 @@ Hey! That's **exactly** the reason why I'm writing this guide for you to enjoy!
 ### Get this party started
 Also known as *prerequisites*.
 
-This journey through Entando is exspecially tailored for a Linux development environment but if you know the moves, you could also follow me from a Mac OS X or Windows machine easily enough.
+This journey through Entando is especially tailored for a Linux development environment but if you know the moves, you could also follow me from a Mac OS X or Windows machine easily enough.
 
-We will be using Entando 3.2, which comes with an awesome lot of improvements we'll take advantage of.
+We will be using Entando 4, which comes with an awesome lot of improvements we'll take advantage of.
 
 Also, let me suggest you not to skim through this guide like a squirrel looking for acorns. Take your time, read carefully, relax, and enjoy the ride.  
 There's nothing really difficult on the road ahead.
 
 In your backpack, you will need:
 
-* [Maven 2.2.1](http://maven.apache.org/) 
+* [Maven 2.2.1 or 3.x](http://maven.apache.org/) 
 * [OpenJDK 7](http://openjdk.java.net/)
-* Your favourite text editor and / or IDE
+* Your favorite text editor and / or IDE
 
 I use [Sublime Text 2](http://www.sublimetext.com/) and [Eclipse](http://eclipse.org/), while the lead developer of Entando - [Eugenio Santoboni](http://github.com/trumbitta) - prefers [Netbeans](http://netbeans.org/).
 
 > **Pro Tip**
 >
-> In Ubuntu Linux, you can install Maven and OpenJDK with a simple:  
+> In Ubuntu Linux, you can usually install Maven and OpenJDK with a simple:  
 > `sudo apt-get install openjdk-7-jdk maven2`
 
 ## From the archetype comes life
@@ -49,13 +40,13 @@ Here we go. Go find yourself a comfortable spot in the filesystem, like:
 
     mkdir ~/entando/ && cd ~/entando
 
-And create your new, barebones, portal bundled with the awesome [Twitter Bootstrap](http://getbootstrap.com):
+And create your new, barebones, portal bundled with the awesome [Bootstrap](http://getbootstrap.com), version 2:
 
     mvn archetype:generate -Dfilter=entando
 
 If this is the first time you use Maven, first of all stop reading right now and go read an [intro to Maven](http://maven.apache.org/guides/getting-started/index.html).
 
-Maven will ask you the good 'ole questions, to which you'll answer like:
+Maven will ask you the good 'ole questions, to which you'll answer like so:
 
     Choose archetype:
     1: remote -> org.entando.entando:entando-archetype-portal-bootstrap (Twitter Bootstrap Portal Archetype for Entando: an agile, modern and user-centric open source portal-like platform.)
@@ -94,15 +85,14 @@ mvn clean jetty:run
 ```
 
 Those two lines mean that Entando is up and running and Jetty is now ready to accept connections.  
-That is, point your web browser to `http://localhost:8080/myportal` and behold the almost empty placeholder page, stating that **It Worked!**.
+That is, point your web browser to `http://localhost:8080/myportal` and behold the mostly empty placeholder page, stating that **It Worked!**.
 
 So we are ready to move on to the next checkpoint; but first be sure to stop Jetty:
 
     CTRL C
 
 ## Decide and compose
-`entando-archetype-portal-bootstrap` comes with a handy 
-Page Bundle, some Widget Bundles, and a Content Bundle.
+`entando-archetype-portal-bootstrap` comes with a handy Page Bundle, some Widget Bundles, and a Content Bundle.
 
 We'll see how to activate and use them in a minute, but before that it's now time to stop and think of what you need for `myportal`.
 
@@ -133,7 +123,7 @@ Open `pom.xml`, locate the very top of the `dependencies` section and insert thi
 ```
 
 ### Pages
-So far, the freshly generated `myportal` has already activated in its first run the awesome and flexible `entando-page-bootstrap-hero` Page Model which is loosely based on the famous [Hero Unit example from Twitter Bootstrap](http://twitter.github.com/bootstrap/examples/hero.html).
+So far, the freshly generated `myportal` has already activated in its first run the awesome and flexible `entando-page-bootstrap-hero` Page Model which is loosely based on the famous [Hero Unit example from Twitter Bootstrap](http://getbootstrap.com/2.3.2/examples/hero.html).
 
 Sure enough, you could argue that adding a slightly different Page Model with its default Widgets would be useful.
 
@@ -175,7 +165,7 @@ Time to finalize the work done so far, and activate the newly added Bundles.
 
 Well done! From now on, you will proceed using and customizing `myportal` until it's exactly how you want it.
 
-Ok, actually it will be exactly as **I** want it. But if everything goes as expected, at the end of this journey you will be able to get your own `myportal` up and running and to get it how **you** want it **for real**.
+Ok, actually it will be exactly how **I** want it. But if everything goes as expected, at the end of this journey you will be able to get your own `myportal` up and running and to get it how **you** want it **for real**.
 
 > **Pro Tip**
 >
@@ -195,10 +185,7 @@ It's there to ease the very first access to the Administration Area, and soon it
 >
 > The Administration Area can always be reached from  
 > [http://localhost:8080/myportal/do/login](http://localhost:8080/myportal/do/login)  
-> and it comes in two flavors:
->
-> - Choose `Normal` for a strictly accessible interface
-> - Choose `Advanced` for a more powerful and modern experience
+> and since version 4 it has been renewed, or I should say *rebuilt almost from scratch* and made responsive and &mdash; wherever applicable &mdash; *mobile-first*.
 >
 > The following are the default credentials of the hard-coded admin user:
 ```
@@ -208,8 +195,13 @@ It's there to ease the very first access to the Administration Area, and soon it
 > **PLEASE PLEASE PLEASE change the password before going out in the big scary wild web**!  
 > At any time, you can change the password going in the Administration Area as `admin`, opening the top right dropdown menu, and choosing `My Profile`.
 
+> **Pro Tip**
+> While you are exploring that `My Profile` thingy, insert your full name (yes, *The Boss* is a perfectly fine full name, but your real name might be a better choice) and an email address, then save.
+> If that email address is a real one, and you have a [Gravatar](http://gravatar.com) linked to it, it will show up in various places making your experience with Entando a little more personal.
+>
+
 Proceed to the `Pages` section, select `Home` from the Page Tree and then `Edit`.  
-Change the Page Model to one of the two coming from the installed Bundles: `Bootstrap - Hero Unit`, check `Apply default Widgets`, then `Save`.
+Change the Page Model to one of the two coming from the installed Bundles: `Bootstrap - Hero Unit`, check `Apply default widgets`, then `Save`.
 
 In another browser tab, go back to `http://localhost:8080/myportal` to see what has changed.
 
