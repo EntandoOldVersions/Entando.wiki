@@ -446,7 +446,7 @@ Enter the even more amazing [Bootswatch CDN](http://www.bootstrapcdn.com/#bootsw
 Choose one swatch from the Bootswatch CDN, say `Cerulean`, and copy its **URL for Bootstrap 2**:  
 `//netdna.bootstrapcdn.com/bootswatch/2.3.0/cerulean/bootstrap.min.css`
 
-Now open `/src/main/webapp/WEB-INF/aps/jsp/models/entando-page-bootstrap-hero.jsp` and place a new link to that stylesheet right before the closing `</head>`, just like this:
+Now open `src/main/webapp/WEB-INF/aps/jsp/models/entando-page-bootstrap-hero.jsp` and place a new link to that stylesheet right before the closing `</head>`, just like this:
 
 ```html
 ...
@@ -469,7 +469,7 @@ That's because the best place where to put the new stylesheet is not the file we
 Try this instead:
 >
 > 1. Delete the new `<link>` element from `entando-page-bootstrap-hero.jsp`
-> 2. Open all the `lesscss.jsp` files you find in `/src/main/webapp/WEB-INF/aps/jsp/models/inc/lesscss-active` and `/src/main/webapp/WEB-INF/aps/jsp/models/inc/lesscss-available` and subdirectories.  
+> 2. Open all the `lesscss.jsp` files you find in `src/main/webapp/WEB-INF/aps/jsp/models/inc/lesscss-active` and `src/main/webapp/WEB-INF/aps/jsp/models/inc/lesscss-available` and subdirectories.  
 There must be a total of 5 files to edit.
 > 3. Put the new `<link>` element inside each of those files, just between the `<link>` for `bootstrap` and the one for `bootstrap-responsive` (or just `responsive`).  
 That will override the look and feel of Bootstrap, while preserving the responsive part.
