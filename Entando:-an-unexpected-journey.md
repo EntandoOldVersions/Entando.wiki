@@ -195,7 +195,9 @@ It's there to ease the very first access to the Administration Area, and soon it
 > **PLEASE PLEASE PLEASE change the password before going out in the big scary wild web**!  
 > At any time, you can change the password going in the Administration Area as `admin`, opening the top right dropdown menu, and choosing `My Profile`.
 
-> **Pro Tip**
+But wait, there's another one.
+
+> **Pro Tip**  
 > While you are exploring that `My Profile` thingy, insert your full name (yes, *The Boss* is a perfectly fine full name, but your real name might be a better choice) and an email address, then save.
 > If that email address is a real one, and you have a [Gravatar](http://gravatar.com) linked to it, it will show up in various places making your experience with Entando a little more personal.
 >
