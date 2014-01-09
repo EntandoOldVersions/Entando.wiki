@@ -212,17 +212,17 @@ But don't linger there too much because we are not yet done with the Home.
 #### How to publish a Content
 Go back to the Administration Area, `Pages`, select `Home` again but this time choose `Configure`.
 
-See that fairly long table? It sports all the positions available in the current Page Model, and some of them are already filled with the Widgets you placed when you checked `Apply default Widgets`.
+See that fairly long panel? It sports all the positions available in the current Page Model, and some of them are already filled with the Widgets you placed when you checked `Apply default widgets`.
 
 One of those is described as `Hero Unit`. Follow its link.  
 Still with me? It gets easier, just follow these steps:
 
 - Choose the Widget `Contents - Publish a Content`
 - `Confirm`
-- `Choose` the Content to publish  
+- `Choose` the Content to publish:  
 You have two sample Contents of type Generic Content, thanks to `entando-content-generic` being a dependency of `entando-page-bootstrap-hero` which comes with the archetype you used to create `myportal`.  
 Long story short, choose `Sample - Hero Unit` and `Confirm`
-- As the Content Model, choose `Hero Unit + Picture` and `Confirm`
+- Under `Publishing settings`, as the Content model, choose `Hero Unit + Picture` and `Save`
 
 See? That's how you deal with Widgets on a Page:
 
@@ -230,27 +230,29 @@ See? That's how you deal with Widgets on a Page:
 2. Choose a Widget
 3. Configure the Widget
 
-Some Widgets don't even have to be configured!
+Some Widgets don't even need to be configured!
 
 Anyway. Time to go back to the public side of `myportal` and bask in the light of the freshly published Content.
+
+Do it now, then come back for the next step.
 
 > **Pro Tip**
 >
 > From the Administration Area, you can reach the public side in three major ways:
 >
-> 1. The general utility dropdown menu in the header of every section (which at this time should read "*Welcome* **admin**!") has a handy `GO TO PORTAL` link
+> 1. The general utility dropdown menu in the header of every section (which at this time should read "**The Boss** [you avatar]") has a handy `Go to the portal` link
 >
-> 2. When managing Pages: `Edit`, `Details`, and `Configure` interfaces have a breadcrumbs recap of where the current Page is in the Page Tree; in that recap, next to every public Page in the path from Home to the current one, there's a planet-shaped icon which links to the public side of that Page
+> 2. When managing Pages: the `Configure`, `Details`, and `Edit` interfaces have a breadcrumbs recap of where the current Page is in the Page Tree; in that recap, next to every public Page in the path from Home to the current one, there's a planet-shaped icon which links to the public side of that Page
 >
 > 3. Of course, you can always use the address bar of your browser and point it to `http://localhost:8080/myportal`
 
 #### How to publish a list of Contents
-Now that you know how to publish a Content, and you also just learned how to put a Widget on a Page, it's time to go the extra mile and use that knowledge to get a fancy `Latest News` on the Homepage of `myportal`.
+Now that you know how to publish a Content, and you also just learned how to put a Widget on a Page, it's time to go for the extra mile and use that knowledge to get a fancy `Latest News` on the homepage of `myportal`.
 
 I'll keep it straight and short this time, to help you feel like you really just learned something valuable and are able to accomplish the new mission.
 
-1. Administration Area → `Pages`
-2. Home → `Configure`
+1. Administration Area --> `Pages`
+2. Home --> `Configure`
 3. Put the Widget `News - Latest News` in `Side 1`
 4. Beer
 
@@ -285,30 +287,37 @@ Check:
 `SEO: When available, use extra titles`  
 4. `Save`
 
-If you want, take a look at `Configure` on the new Page and you'll see that by checking `Configure for on-the-fly publishing` you told Entando to put a specially pre-configured `Contents - Publish a Content` in the Main Position marked by an orange exclamation mark icon.  
+If you want, take a look at `Configure` on the new Page and you'll see that by checking `Configure for on-the-fly publishing` you told Entando to put a specially pre-configured `Contents - Publish a Content` in the Main Position marked by a different "gears" icon and colored in green.  
 And this is exactly how you prepare a Page for the ever honorable job of being a Page for on-the-fly publishing.
 
 Now, instruct the `News` Content Type on how to use it.
 
-1. Administration Area → `Content Types` → `News`
+But first, a detour.
+
+1. Administration Area --> `Settings` --> `General`
+2. Check `Content types`
+3. Save 
+
+Going back on the main road:
+
+1. Administration Area --> `Contents` --> `Content types` --> `News` --> `Edit`
 2. Make sure that `Page for on-the-fly publishing` is pointing to `Read the News` (given it's the only page properly configured for the job so far, you should find it selected as expected when you arrive there)
-3. While you are here, also change the `Default Content Model` to `Full - Default`
-4. `Save`
+3. `Save`
 
 Hey, done!  
 Go back to the public side of `myportal`, reload the Home to let Entando update the links for the `View Details` buttons, and try to use one.
 
-You'll be in a Page with the following interesting characteristics:
+You'll end up in a Page with the following interesting characteristics:
 - Page Model `2 Columns - Left` with proper default Widgets such as `Navigation - Breadcrumbs` and `Navigation - Vertical Menu`
-- The Content you wanted to publish on-the-fly, rendered with the `Default Content Model` selected a few lines ago
-- Document `<title>` (it was `Read the News`, remember) overriden on-the-fly by the title of the Content, thanks to `SEO: When available, use extra titles`
+- The Content you wanted to publish on-the-fly, rendered with the `Default content model`
+- Document `<title>` (it was `Read the News`, remember) overridden on-the-fly by the title of the Content, thanks to `SEO: When available, use extra titles`
 
 #### News archive
-One down, one left.
+One button down, one left to go.
 
 Go take a look at the configuration of `News - Latest News`, in order to get the expected code for the Page you are going to create:
 
-1. Administration Area → `Widgets`
+1. Administration Area --> `Widgets`
 2. Follow the link on `News - Latest News`
 3. Search until you spot `pageLink` and copy the value (it should be `news`)
 
@@ -316,8 +325,8 @@ That's the expected code for the Page to which the `Archive` button from `News -
 
 So, now create the Page:
 
-1. Administration Area → `Pages`
-2. Home → `New`
+1. Administration Area --> `Pages`
+2. Home --> `New`
 3. Code: `news`  
 Title: `News Archive` (repeat at will for each configured language)  
 Model: `2 Columns - Left`  
@@ -327,23 +336,23 @@ Check:
 4. `Save`
 
 That's it. 
-Just go back to the public Home, reload, and use the `Archive` button... 
+Just go back to the public **Home**, reload, and use the `Archive` button... 
 
 *Bummer!* The Page is empty!
 
 Fret not, my dear, for you have to go and configure your own luck!
 
-1. Administration Area → `Pages`
-2. Home → News Archive → `Configure`
-3. Put the Widget `News - Archive` in `Content 1` (it is almost always a very good idea to save `Top Story` for a possible future introductory Content)
-4. `Save`
+1. Administration Area --> `Pages`
+2. Home --> News Archive --> `Configure`
+3. Put the Widget `News - Archive` in `Content 1` (because it is often a very good idea to save `Top Story` for a possible future introductory Content)
+4. `Confirm`
 
 Go back to that ugly empty page, reload & rejoice for its new fulfillment.
 
 > **Pro Tip**
 >
 > Looking lazily at the Breadcrumbs, you may have noticed that `Read the News` and `News Archive` are sister Pages living in the same level of the Page Tree.  
-You may also have started wondering if having `Home` → `News Archive` → `Read the News` wouldn't have been a better choice.
+You may also have started wondering if having `Home` --> `News Archive` --> `Read the News` wouldn't have been a better choice.
 >
 > Well, as it happens, you are right.  
 It **is** better and much more clean and elegant; also, it is even better to change the title `News Archive` to just `News`, thus ending up with:  
@@ -352,41 +361,40 @@ It **is** better and much more clean and elegant; also, it is even better to cha
 > So - if you're feeling brave - it's now up to you as an exercise to delete those two sister Pages (check the Page Tree for the `Delete` option on a Page) and re-do the steps described in this section applying the proper tiny modifications in order to get that fancier Page Tree layout.
 
 ### Taking care of the Contents
-In the previous section you learned how to take care of a Content Type: you created, configured, and set a Page for on-the-fly publishing, and also set the default Content Model for the News.
+In the previous section you learned how to take care of a Content Type (News): you created, configured, and set a Page for on-the-fly publishing.
 
 Cool. Now go and do it all also for the Generic Content.  
 No need to hurry, take your time.  
-I'll still be here when you come back.
+You'll find me here when you come back.
 
-Seriously :) this is not optional.
+Seriously :) this is not optional. Laters.
 
 #### WYSIWYG,IYAI (What You See Is What You Get, If You Activate It)
-Entando has always cared about Web Accessibility, and that is expecially true when you take a good look at its Administration Area, *Normal* flavor.
-
+Entando has always cared about Web Accessibility.  
 This is why we chose not to activate the great [CKEditor](http://ckeditor.com/) by default.
 
 But it is just a few clicks away. Go ahead and activated it now:  
-* `Administration Area` → `Settings` 
-* `Miscellaneous` → `Choose the Hypertext Editor:` → `CKEditor`
+* Administration Area --> `Settings` --> `General`
+* `Miscellaneous` --> `Choose the Hypertext Editor:` --> `CKEditor`
 * `Save`
 
 #### Strippers gonna strip
 As you may have noticed wandering through the public side of `myportal`, when you are logged in and a Content is directly or on-the-fly published via `Contents - Publish a Content`, a nice purple `Edit` button appears on the top left of the Content.  
-Using it, will gracefully land you in `Administration Area` → `Contents` → `Edit Content`, where you can - wait for it - edit that Content.
+Using it, will gracefully land you in Administration Area --> `Contents` --> `Edit`, where you can - wait for it - edit that Content.
 
 > **Pro Tip**
 >
 > That happens because you are in as `admin`, also known as **The Almighty Superuser**.
 > In real world scenarios, it's not unusual to have some `Editor` role assigned to users who can only access the Administration Area and edit Contents.  
-Check `Administration Area` → `Accounts` and experiment for a while, if you want.
+Check Administration Area --> `Settings` --> `Users` and `User Roles` and experiment for a while, if you want.
 
 Now to the real job.  
 We all know those News have way too long texts when they're grouped in lists, right?
 
 That's because their `Abstract` is too long.  
 Go on, edit some of the sample News and strip down their `Abstract` until you are fine with their length.  
-You'll find the button for saving your modifications on the bottom of the edit interface; it's the one with the *Sun* icon.  
-While you are there, it's a good idea to hover over each button and wait for the tooltip to show up and describe what that button is for.
+You'll find the button for saving your modifications on the bottom of the edit interface; it's the one labeled as `Save and approve`.  
+While you are there, it's not a bad idea to also try what the other buttons do.
 
 When you are done, you will have a much nicer `News - Latest News` and `News Archive`.
 
@@ -394,11 +402,11 @@ When you are done, you will have a much nicer `News - Latest News` and `News Arc
 One my favorite features in Entando is the embedded Search Engine.  
 Now that you got the basics, putting it up and running is a matter of three simple steps:
 
-1. Place a `Search Form` in a suitable position (and this is already done by the Page Bundles in use)
-2. Create a new Page with code `search_result` and put a `Search - Search Result` in the Main Position (remember? Orange exclamation mark icon...)  
+1. Place a `Search Form` in a suitable position (and this is already done by the Page Bundles in use, so nothing to do for you)
+2. Create a new Page with code `search_result` and put a `Search - Search Result` in the Main Position (remember? different "gears" icon and colored in green...)  
 Also remember to always choose one of the Page Models coming from the Page Bundles: `Bootstrap - Hero Unit` or `2 Columns - Left`
 3. Initialize the search index:  
-`Administration Area` → `Contents` → `Reload Contents` → `Reload references` & `Reload indexes`
+Administration Area --> `Settings` --> `Reload the content indexes` --> `Reload contents` & `Reload indexes`
 
 Go back to the Homepage and try a search.  
 If you didn't edit the sample Contents that much, `news` could be a good test word.
@@ -420,9 +428,9 @@ There are a bunch of ways to accomplish this. Here's the easiest one:
 
 1. Launch `myportal` with Jetty
 2. Copy  
-`/target/tmp/entando-page-bootstrap-hero-3_2_0_war/WEB-INF/aps/jsp/models/entando-page-bootstrap-hero.jsp`  
+`target/tmp/entando-page-bootstrap-hero-4_0_0_war/WEB-INF/aps/jsp/models/entando-page-bootstrap-hero.jsp`  
 into  
-`/src/main/webapp/WEB-INF/aps/jsp/models/entando-page-bootstrap-hero.jsp`
+`src/main/webapp/WEB-INF/aps/jsp/models/entando-page-bootstrap-hero.jsp`
 3. Stop and relaunch Jetty to make it aware of the new file
 4. Edit the new file at will and you will see the changes as expected
 
@@ -432,9 +440,9 @@ Do it now, because in the next section you'll be customizing that very file.
 [Yo Dawg, I herd you like Bootstrap in your portal, so I put a portal in your Bootstrap so you can swatch it while you swatch it.](http://knowyourmeme.com/photos/176526-xzibit-yo-dawg)
 
 Enter the amazing [Bootswatch](http://bootswatch.com/).  
-Enter the even more amazing [Bootswatch CDN](http://www.bootstrapcdn.com/#tab_bootswatch).
+Enter the even more amazing [Bootswatch CDN](http://www.bootstrapcdn.com/#bootswatch_tab).
 
-Choose one swatch from the Bootswatch CDN, say `Cerulean`, and copy its URL:  
+Choose one swatch from the Bootswatch CDN, say `Cerulean`, and copy its **URL for Bootstrap 2**:  
 `//netdna.bootstrapcdn.com/bootswatch/2.3.0/cerulean/bootstrap.min.css`
 
 Now open `/src/main/webapp/WEB-INF/aps/jsp/models/entando-page-bootstrap-hero.jsp` and place a new link to that stylesheet right before the closing `</head>`, just like this:
