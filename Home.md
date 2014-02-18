@@ -19,7 +19,7 @@ Latest release: [[v4.0.0 | latest release]] - [[(notes) | Notes for developers]]
 Document | Description
 ---------|------------
 [[Migration from Entando 3.0 to 3.2 | Migration from entando 3.0.0 to 3.2.0]] | This step by step guide shows the procedure to port the core of your Entando 3.0 installation to version 3.2
-[[Setup a Java development environment for the Entando Platform]] | This document explains how to setup a development environment for Java developers. Those who are approaching "Entando" for the first time will find all the software needed in the first place to _run_, and then a few configuration hints to develop _on_ the Entando platform.
+[[Setup a Java development environment for the Entando Platform]] | The minimum hardware and software requirements
 [[Entando in production: how to prepare a server, how to deploy your Entando based application]] | This step-by-step guide shows to system or network administrators how to setup a _basic_ server where to deploy your project.
 [[The Entando model]] | This is an overall view of the model of the platform. Users, Groups, Contents etc. are introduced from an high level perspective, without going too deep in the subject.
 [[Build an Entando portal]] | The material contained in this page resumes some of the concepts already seen in the Entando Model, to deepen subjects such as Pages, Contents and Widgets; the aim is to provide quick information to build a portal.
