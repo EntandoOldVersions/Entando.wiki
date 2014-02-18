@@ -1,4 +1,3 @@
-
 *Note to Linux users*: though this document shows where to download and how to install the required software, packages from your distribution might still suit your needs. Just be sure to check the versions.
 
 ## Hardware for a development environment
@@ -8,8 +7,6 @@ The following hardware configuration is suitable for a wide range of projects:
 * 4 GB of RAM
 * Dual core CPU ~ 2.2 Ghz
 * ~ 1Gb of free space on disk (the vast majority of the disk space is for Maven dependencies!)
-
-[top](#toc)
 
 ## Baseline software
 
