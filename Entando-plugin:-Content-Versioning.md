@@ -1,4 +1,4 @@
-# Entando plugin: Content Versioning
+
 <!--
 >WARNING: this guide is currently under revision for the release of Entando 3.2
 -->
