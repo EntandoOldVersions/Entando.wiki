@@ -1,72 +1,8 @@
-
 <!--
->WARNING: this guide is currently under revision for the release of Entando 3.2
+>WARNING: this guide is currently under revision for the release of Entando 4.1.1
 -->
 
-***Installation and configuration of the plugin jpversioning***
-
-<a id="toc"></a> ***Table of Contents***
-
-- [Introduction](#intro)
-  - [Target Audience](#target)
-  - [Prerequisites](#prereq)
-  - [Resources](#resources)
-- [Overview](#oview)
-  - [Technical specification](#specs)
-  - [Packages](#packages)
-  - [Installation in a development environment](#installdev)
-  - [Installation in a production environment](#installprod)
-- [Content tracing](#tracing)
-  - [Content revisions](#revisions)
-  - [Resources](#resources)
-
-
-##  <a id="intro"></a> Introduction
-
-
-The purpose of this document is to provide a complete description of the  **Content Versioning Plugin** whose code is **jpversioning** for the Entando platform.
-
-###  <a id="target"></a> Target Audience
-
-This document is intended for both administrators and developers who wish to explore the capabilities of the Entando Plugin Content Versioning and are considering a possible integration into a running production environment or in a Development Environment.
-
-###  <a id="prereq"></a> Prerequisites
-
-In order to take maximum advantage from the present document, it is necessary to have basic knowledge of the Java platform, the servlet engine Apache Tomcat, PostgreSQL (or MySQL) DBMS and the Entando platform.
-
-Moreover, it's necessary to have read the [[Plugin Pattern]] document for the installation procedure and an explanation of the standard directory layout.
-
-[top](#toc)
-
-## <a id="oview"></a> Overview
-
-The jpversioning allows to trace, and restore selectively, the versions of single contents. This plugin adds new administration interfaces related to the content tracking; the resources - here intended as attachments and images – receive a slightly different treatment: changes across the same element are not traced, instead a backup of all the deleted resources is kept.
-
-Please also be aware that a resource referenced by older versions of the content cannot be deleted to avoid inconsistency on restore.
-
-Though the plugin installation is not difficult at all, we are going to modify the system tables, so a backup of your database is highly recommended. Furthermore, you may be required to customize the scripts to your needs before installation.
-
-For the purpose of the current document, a few Maven and Ant commands are shown: your IDE has probably the ability to execute those commands for you in background.
-
-### <a id="specs"></a> Technical specification
-
-
-jpversioning is a **pure** plugin, thus it neither affects the core of the system nor the existing functionality.
-
-### <a id="packages"></a> Packages
-
-
-jpversioning directories are organized following the [Maven Standard Directory
-Layout](http://maven.apache.org/guides/introduction/introduction-to-the-standard-directory-layout.html) as shown in the [[Plugin Pattern]].
-
-### <a id="installdev"></a> Installation in a development environment
-
-It is worth noting that the plugin installation is greatly changed from the previous releases (thank you, Maven!).
-
-> As always when it comes down to install new things, stop your servlet container before moving on.
-
-
-Open the `pom.xml` of your project: locate the `<dependencies>` tag toward the end of the file, after the `<build>` tag; if the tag dependencies doesn't exist just create a new one just after the closure of the build tag.
+***This plugin track the different versions of a content, allowing the restoration of a previous state***
 
 Add the following snippet inside the dependencies:
 
@@ -80,30 +16,6 @@ Add the following snippet inside the dependencies:
 ```
 
 You are done! You can verify the correct installation of the plugin going to the administration area and checking for the new item in the *Plugins* menu.
-
-### <a id="installprod"></a> Installation in a production environment
-
-From now we will use the name *myPortal* when referring to your deployed Entando application or, in other words, to the artifact ID of the deployed portal.
-
-All Entando plugins can be downloaded from the [Maven Central repository](http://search.maven.org/#search|ga|1|entando%20plugin), just filter by code and by version.
-
-To install jpversioning in a production environment the file
-[entando-plugin-jpversioning-3.2.0.war](http://search.maven.org/remotecontent?filepath=org/entando/entando/plugins/entando-plugin-jpversioning/3.2.0/entando-plugin-jpversioning-3.2.0.war) is needed; we will refer to this file as WAR package.
-
-The WAR package might contain the dependencies of other plugins; when performing copy operations you may accidentally overwrite your previous customizations of the JSP files, so you are warmly recommended to create a backup of your installation.
-
-> The integration activity must be performed after the servlet container has been stopped.
-
--  copy the content of `WEB-INF/lib` directory of the WAR package, to `myportal/WEB-INF/lib/` directory
-
--  create the directory `myportal/WEB-INF/plugins/` if it does not exist.
-  Copy the content of `WEB-INF/plugins/` directory of the WAR package, to `myportal/**WEB-INF/plugins/`
-
--  create the directory `myportal/resources/plugins/` if it does not exist. Copy the content of the directory `resources/plugins` of the WAR package into `myportal/resources/plugins/` within the servlet container
-
-Now the servlet container can be restarted.
-
-[top](#toc)
 
 ## <a id="tracing"></a> Content tracing
 
