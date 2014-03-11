@@ -4,7 +4,7 @@
 
 ***This plugin track the different versions of a content, allowing the restoration of a previous state***
 
-Add the following snippet inside the dependencies:
+Add the following snippet inside the dependencies tag on the pom.xml:
 
 ```xml
     <dependency>
@@ -15,12 +15,7 @@ Add the following snippet inside the dependencies:
     </dependency>
 ```
 
-You are done! You can verify the correct installation of the plugin going to the administration area and checking for the new item in the *Plugins* menu.
-
-## <a id="tracing"></a> Content tracing
-
-
-As stated before, this plugin does not have an administration interface by itself because its aim is to provide new options in the administration interfaces. However we access to its functionality through the usual left menu *Plugins* → *Versioning*
+You can verify the correct installation of the plugin going to the administration area and checking for the new item in the *Plugins* menu.
 
 ### <a id="revisions"></a> Content revisions
 
