@@ -43,7 +43,7 @@ You can restore the content to the wanted version by clicking the arrow icon, or
 
 The administrator can visualize the content of a given version simply by clicking on the description.
 
-[[/img/plugin-content-versioning/Entando_Content_Versioning_plugin_html_m738fb568.png]]
+[[/img/plugin-content-versioning/versioning_contents_details.png]]
 
 
 This plugin adds the *History* section to the *Content Editing* page of the content administration interface:
