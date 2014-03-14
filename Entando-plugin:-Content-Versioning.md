@@ -22,7 +22,7 @@ You can verify the correct installation of the plugin going to the administratio
 
 Selecting Content from the plugin menu we access to the history management
 
-[[/img/plugin-content-versioning/Entando_Content_Versioning_plugin_html_m3329cc7b.png]]  
+[[/img/plugin-content-versioning/versioning_contents.png]]  
   
   
 
@@ -33,7 +33,7 @@ modification the user which made the changes.
 Clicking on the content description we access to the history of that
 content
 
-[[/img/plugin-content-versioning/Entando_Content_Versioning_plugin_html_458ceb0c.png]]  
+[[/img/plugin-content-versioning/versioning_contents_history.png]]  
 
 
 A note on the version number: provided that the content version has the pattern \<major\_number\>.\<minor\_number\>, a new version of the content always increases the minor number. The major number is incremented (and the minor number is set to zero) only when a content is
