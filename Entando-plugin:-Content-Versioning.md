@@ -41,7 +41,7 @@ published.
 
 You can restore the content to the wanted version by clicking the arrow icon, or delete the record (version numbers don't change in this case)
 
-The administrator can visualize the content of a given version simply by clicking on the description.
+The administrator can visualize the content of a given version simply by clicking on the icon *i*, as information.
 
 [[/img/plugin-content-versioning/versioning_contents_details.png]]
 
@@ -55,21 +55,18 @@ Newest versions are listed first. You can restore a previous version by clicking
 Naturally the version replaced is tracked by the plugin.
 
 
-### <a id="resources"></a> Resources
+### <a id="resources"></a> Resources 
 
 
-Resource and Images are traced only when deleted. That is, if you edit a resource and change the file or the description your changes are not saved.
+Resource, Attaches and Images, are traced only when deleted.
 
 Resources are placed in a “recycle bin” so that they can be later restored only when deleted.
 
-This recycle bin can be access from the left menu *Plugins* → *Versioning* → *Images* or *Attachments*
+This recycle bin can be access from the left menu *Plugins* → *Versioning* → *Images* or *Attaches*
 
 You can restore and delete permanently the resources using the arrow and the remove icons
 
 [[/img/plugin-content-versioning/Entando_Content_Versioning_plugin_html_5ee1ba9.png]]
   
-  
-
-The same concepts apply for the deleted attachments, whose management page is nearly identical to the image management page shown above.
 
 [top](#toc)
