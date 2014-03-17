@@ -58,7 +58,7 @@ Naturally the version replaced is tracked by the plugin.
 ### <a id="resources"></a> Resources 
 
 
-Resource, Attaches and Images, are traced only when deleted.
+Resources, Attaches and Images, are traced only when deleted.
 
 Resources are placed in a “recycle bin” so that they can be later restored only when deleted.
 
