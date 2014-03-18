@@ -45,7 +45,7 @@ The administrator can visualize the content of a given version simply by clickin
 
 This plugin adds the *History* section to the *Content Editing* page of the content administration interface:
 
-[[/img/plugin-content-versioning/Entando_Content_Versioning_plugin_html_50562f29.png]]
+[[/img/plugin-content-versioning/versioning_contents_hook.png]]
 
 
 Newest versions are listed first. You can restore a previous version by clicking the yellow arrow. Please note that the restore action when confirmed, loads only a previous version of the content. You have to save your changes with the Save button to finalize the restore process. 
@@ -63,7 +63,7 @@ This recycle bin can be access from the left menu *Plugins* → *Versioning* →
 
 You can restore and delete permanently the resources using the arrow and the remove icons
 
-[[/img/plugin-content-versioning/Entando_Content_Versioning_plugin_html_5ee1ba9.png]]
+[[/img/plugin-content-versioning/versioning_images.png]]
   
 
 [top](#toc)
