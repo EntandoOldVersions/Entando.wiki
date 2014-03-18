@@ -15,29 +15,26 @@ Add the following snippet inside the dependencies tag on the pom.xml:
     </dependency>
 ```
 
-You can verify the correct installation of the plugin going to the administration area and checking for the new item in the *Plugins* menu.
+You can verify the correct installation of the plugin going to the administration area and checking for the new item in the *Plugins* menu. The voices of the menu are: Contents, Images and Attaches.
 
-### <a id="revisions"></a> Content revisions
+### <a id="revisions"></a> Contents revisions
 
 
-Selecting Content from the plugin menu we access to the history management
+Selecting Contents from the plugin menu we access to the history management
 
 [[/img/plugin-content-versioning/versioning_contents.png]]  
   
   
 
-What we have here is the usual search facility that allows the user to quickly locate the content of interest. For each content we are given the possibility to manage the various version by clicking on the description as well as some information, such as the date of the
-modification the user which made the changes.
+What we have here is the usual search facility that allows the user to quickly locate the content of interest. For each content we are given the possibility to manage the various version by clicking on the description as well as some information, such as the date of the modification the user which made the changes.
 
 
-Clicking on the content description we access to the history of that
-content
+Clicking on the content description we access to the history of that content
 
 [[/img/plugin-content-versioning/versioning_contents_history.png]]  
 
 
-A note on the version number: provided that the content version has the pattern \<major\_number\>.\<minor\_number\>, a new version of the content always increases the minor number. The major number is incremented (and the minor number is set to zero) only when a content is
-published.
+A note on the version number: provided that the content version has the pattern \<major\_number\>.\<minor\_number\>, a new version of the content always increases the minor number. The major number is incremented (and the minor number is set to zero) only when a content is published.
 
 You can restore the content to the wanted version by clicking the arrow icon, or delete the record (version numbers don't change in this case)
 
