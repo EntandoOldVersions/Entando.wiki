@@ -63,7 +63,7 @@ This recycle bin can be access from the left menu *Plugins* → *Versioning* →
 
 You can restore and delete permanently the resources using the arrow and the remove icons
 
-[[/img/plugin-content-versioning/versioning_images.png]]
+[[/img/plugin-content-versioning/versioning_resources.png]]
   
 
 [top](#toc)
