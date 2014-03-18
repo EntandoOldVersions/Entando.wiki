@@ -20,7 +20,7 @@ You can verify the correct installation of the plugin going to the administratio
 ### <a id="revisions"></a> Contents revisions
 
 
-Selecting Contents from the plugin menu we access to the history management
+Selecting Contents from the plugin menu we access to the history management, the list shows till the last but one version, you can find the last version on Content List.  
 
 [[/img/plugin-content-versioning/versioning_contents.png]]  
   
