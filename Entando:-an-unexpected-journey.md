@@ -1,4 +1,4 @@
-## First Steps: Bootstrap Archetype
+## My portal from scratch
 ### Intro
 Hello, Trumbitta here. You can find me on [GitHub](http://github.com/trumbitta) or [Twitter](http://twitter.com/trumbitta).
 
