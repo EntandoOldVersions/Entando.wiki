@@ -1,6 +1,8 @@
 ![Entando CE Logo](http://www.entando.com/portal/resources/static/img/logo-community.png?gh_wiki)
 
-Welcome to the Entando Community docs!
+[**Start here with Entando**](http://entando.github.io/) *because the rest of this WiKi is deprecated, unmaintained, and will be soon deleted.*
+
+--
 
 Official website: [http://www.entando.com/portal/](http://www.entando.com/portal/)  
 Community hub: [http://www.entando.com/portal/pages/en/homepage/community/]  (http://www.entando.com/portal/pages/en/homepage/community/)  
