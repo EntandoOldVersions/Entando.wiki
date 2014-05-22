@@ -1,6 +1,6 @@
 ![Entando CE Logo](http://www.entando.com/portal/resources/static/img/logo-community.png?gh_wiki)
 
-[**Start here with Entando**](http://entando.github.io/) *because the rest of this WiKi is deprecated, unmaintained, and will be soon deleted.*
+[**Start here with Entando**](www.entando.com/portal/en/start_here.page) *because the rest of this WiKi is deprecated, unmaintained, and will be soon deleted.*
 
 --
 
