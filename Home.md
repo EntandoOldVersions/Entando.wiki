@@ -1,5 +1,7 @@
 ![Entando Logo](http://www.entando.com/portal/resources/static/img/v5/logo.png?gh_wiki)
 
+## ATTENTION! This wiki is useful up to version v.4.0 of Entando portal. If you wish to use  Entando v.4.2-TP1, our latest installment containing brand new features, you should refer to our newest wiki: [New Wiki](https://github.com/entando/entando-core/wiki)
+
 [**Start here with Entando**](http://www.entando.com/portal/en/start_here.page)
 
 --
